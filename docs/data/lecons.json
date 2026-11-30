@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "themes": [
     "Organes et anatomie",
     "Symptômes",
@@ -623,6 +623,48 @@
           "paquets-années"
         ]
       ]
+    },
+    {
+      "id": "balutat-ha-tris",
+      "he": "בַּלּוּטַת הַתְּרִיס",
+      "tr": "balutat ha-tris",
+      "fr": "glande thyroïde",
+      "note": "בַּלּוּטָה f., pl. בַּלּוּטוֹת ; smikhout",
+      "theme": null,
+      "added": "2026-11-30",
+      "ex": [
+        [
+          "תִּפְקוּדֵי בַּלּוּטַת הַתְּרִיס",
+          "tifkudei balutat ha-tris",
+          "bilan thyroïdien"
+        ],
+        [
+          "תַּת־פְּעִילוּת שֶׁל בַּלּוּטַת הַתְּרִיס",
+          "tat-pe'ilut shel balutat ha-tris",
+          "hypothyroïdie"
+        ]
+      ]
+    },
+    {
+      "id": "hadar-miyun",
+      "he": "חֲדַר מִיּוּן",
+      "tr": "hadar miyun",
+      "fr": "urgences (service)",
+      "note": "racine מ-י-ן (trier) ; nom officiel : מַחְלָקָה לִרְפוּאָה דְּחוּפָה",
+      "theme": null,
+      "added": "2026-11-30",
+      "ex": [
+        [
+          "לְהַפְנוֹת לַמִּיּוּן",
+          "lehafnot la-miyun",
+          "adresser aux urgences"
+        ],
+        [
+          "הוּא הִגִּיעַ לַמִּיּוּן עִם כְּאֵב בֶּחָזֶה",
+          "hu higia la-miyun im ke'ev be-haze",
+          "il est arrivé aux urgences avec une douleur thoracique"
+        ]
+      ]
     }
   ],
   "grammar": [
@@ -710,6 +752,16 @@
         "Dans l'anamnèse, « nie » = שָׁלַל / שָׁלְלָה + nom, sans préposition : שָׁלַל חֹם וּכְאֵבִים בַּחָזֶה (nie fièvre et douleur thoracique). Au présent : שוֹלֵל / שוֹלֶלֶת.",
         "Dans les conclusions, לְלֹא + nom remplace « pas de » : לְלֹא עֵדוּת לְשֶׁבֶר (pas de signe de fracture). L'oral אֵין שֶׁבֶר reste correct, mais ~~לֹא שֶׁבֶר~~ est fautif."
       ]
+    },
+    {
+      "id": "hifil",
+      "title": "Hif'il : causatif et changement d'état",
+      "added": "2026-11-30",
+      "body": [
+        "Le hif'il exprime d'abord la cause : נָשַׁם (respirer) → הִנְשִׁים (ventiler), נִרְדַּם (s'endormir) → הִרְדִּים (endormir, anesthésier). Au passif huf'al, formule type : הַמְּטֻפָּל הוּרְדַּם וְהוּנְשַׁם (patient intubé-ventilé).",
+        "Il exprime aussi un changement d'état, sans complément : הַמַּצָּב הֶחֱמִיר (l'état s'est aggravé), הָעוֹר הֶאֱדִים (la peau a rougi), הַכְּאֵב הֶחְרִיף (la douleur s'est intensifiée).",
+        "Verbes de la prise en charge : הִמְלִיץ עַל (recommander), הִפְנָה לְ (adresser à). Au compte-rendu : הוּמְלַץ עַל מְנוּחָה (repos recommandé), הוּפְנָה לַמִּיּוּן (adressé aux urgences)."
+      ]
     }
   ],
   "lessons": [
@@ -752,6 +804,14 @@
         "ishun"
       ],
       "grammar": "negation-ecrite"
+    },
+    {
+      "date": "2026-11-30",
+      "words": [
+        "balutat-ha-tris",
+        "hadar-miyun"
+      ],
+      "grammar": "hifil"
     }
   ],
   "quizzes": [
