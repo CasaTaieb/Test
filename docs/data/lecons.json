@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "themes": [
     "Organes et anatomie",
     "Symptômes",
@@ -665,6 +665,48 @@
           "il est arrivé aux urgences avec une douleur thoracique"
         ]
       ]
+    },
+    {
+      "id": "bdikat-sheten",
+      "he": "בְּדִיקַת שֶׁתֶן",
+      "tr": "bdikat sheten",
+      "fr": "analyse d'urine",
+      "note": "שֶׁתֶן m. ; racine ש-ת-ן (cf. הַשְׁתָּנָה, miction)",
+      "theme": null,
+      "added": "2026-12-01",
+      "ex": [
+        [
+          "תַּרְבִּית שֶׁתֶן",
+          "tarbit sheten",
+          "uroculture (ECBU)"
+        ],
+        [
+          "סְטִיק שֶׁתֶן",
+          "stik sheten",
+          "bandelette urinaire"
+        ]
+      ]
+    },
+    {
+      "id": "antibiyotika",
+      "he": "אַנְטִיבְּיוֹטִיקָה",
+      "tr": "antibiyotika",
+      "fr": "antibiotiques",
+      "note": "f. sg., collectif ; adj. אַנְטִיבְּיוֹטִי",
+      "theme": null,
+      "added": "2026-12-01",
+      "ex": [
+        [
+          "לְהַתְחִיל טִפּוּל אַנְטִיבְּיוֹטִי",
+          "lehathil tipul antibiyoti",
+          "débuter une antibiothérapie"
+        ],
+        [
+          "אַנְטִיבְּיוֹטִיקָה בַּוְּרִיד",
+          "antibiyotika ba-vrid",
+          "antibiotiques IV"
+        ]
+      ]
     }
   ],
   "grammar": [
@@ -762,6 +804,16 @@
         "Il exprime aussi un changement d'état, sans complément : הַמַּצָּב הֶחֱמִיר (l'état s'est aggravé), הָעוֹר הֶאֱדִים (la peau a rougi), הַכְּאֵב הֶחְרִיף (la douleur s'est intensifiée).",
         "Verbes de la prise en charge : הִמְלִיץ עַל (recommander), הִפְנָה לְ (adresser à). Au compte-rendu : הוּמְלַץ עַל מְנוּחָה (repos recommandé), הוּפְנָה לַמִּיּוּן (adressé aux urgences)."
       ]
+    },
+    {
+      "id": "nom-action",
+      "title": "Noms d'action (שֵׁם פְּעוּלָה) : le style nominal des comptes-rendus",
+      "added": "2026-12-01",
+      "body": [
+        "Chaque binyan a son nom d'action : pa'al → בְּדִיקָה, נְשִׁימָה ; pi'el → טִפּוּל, אִשְׁפּוּז ; hif'il → הַפְנָיָה, הַרְדָּמָה, הַחְמָרָה ; hitpa'el → הִתְעַלְּפוּת (évanouissement), הִתְכַּוְּצוּת (contraction).",
+        "Le compte-rendu remplace le verbe conjugué par le nom : הוּחְלַט עַל אִשְׁפּוּז (hospitalisation décidée) plutôt que הֶחְלַטְנוּ לְאַשְׁפֵּז ; חָלָה הַחְמָרָה בְּמַצָּבוֹ (aggravation de son état) plutôt que מַצָּבוֹ הֶחֱמִיר.",
+        "Le nom d'action se met en smikhout avec son objet : הַשְׁלָמַת בֵּרוּר (compléter le bilan), הַפְסָקַת טִפּוּל (arrêt du traitement), הַפְנָיָה לְמִיּוּן (adressage aux urgences)."
+      ]
     }
   ],
   "lessons": [
@@ -812,6 +864,14 @@
         "hadar-miyun"
       ],
       "grammar": "hifil"
+    },
+    {
+      "date": "2026-12-01",
+      "words": [
+        "bdikat-sheten",
+        "antibiyotika"
+      ],
+      "grammar": "nom-action"
     }
   ],
   "quizzes": [
