@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "themes": [
     "Organes et anatomie",
     "Symptômes",
@@ -707,6 +707,48 @@
           "antibiotiques IV"
         ]
       ]
+    },
+    {
+      "id": "atsirut",
+      "he": "עֲצִירוּת",
+      "tr": "atsirut",
+      "fr": "constipation",
+      "note": "n. f. — racine ע-צ-ר (arrêter, retenir)",
+      "theme": null,
+      "added": "2026-12-02",
+      "ex": [
+        [
+          "סוֹבֵל מֵעֲצִירוּת",
+          "sovel me-atsirut",
+          "souffre de constipation"
+        ],
+        [
+          "עֲצִירַת שֶׁתֶן",
+          "atsirat sheten",
+          "rétention urinaire"
+        ]
+      ]
+    },
+    {
+      "id": "tishkav-al-ha-gav",
+      "he": "תִּשְׁכַּב / תִּשְׁכְּבִי עַל הַגַּב",
+      "tr": "tishkav / tishkevi al ha-gav",
+      "fr": "allongez-vous sur le dos (m. / f.)",
+      "note": "futur d'injonction de שָׁכַב, racine ש-כ-ב",
+      "theme": null,
+      "added": "2026-12-02",
+      "ex": [
+        [
+          "תִּשְׁכַּב עַל הַצַּד",
+          "tishkav al ha-tsad",
+          "allongez-vous sur le côté"
+        ],
+        [
+          "תּוֹרִיד אֶת הַחֻלְצָה",
+          "torid et ha-khultsa",
+          "enlevez votre chemise"
+        ]
+      ]
     }
   ],
   "grammar": [
@@ -814,6 +856,16 @@
         "Le compte-rendu remplace le verbe conjugué par le nom : הוּחְלַט עַל אִשְׁפּוּז (hospitalisation décidée) plutôt que הֶחְלַטְנוּ לְאַשְׁפֵּז ; חָלָה הַחְמָרָה בְּמַצָּבוֹ (aggravation de son état) plutôt que מַצָּבוֹ הֶחֱמִיר.",
         "Le nom d'action se met en smikhout avec son objet : הַשְׁלָמַת בֵּרוּר (compléter le bilan), הַפְסָקַת טִפּוּל (arrêt du traitement), הַפְנָיָה לְמִיּוּן (adressage aux urgences)."
       ]
+    },
+    {
+      "id": "infinitif-construit-suffixe",
+      "title": "Infinitif construit + suffixe : בְּהַגִּיעוֹ, עִם הִתְקַבְּלוֹ",
+      "added": "2026-12-02",
+      "body": [
+        "Registre écrit des comptes-rendus : préposition (בְּ, כְּ, עִם, לִפְנֵי, לְאַחַר) + infinitif sans לְ + suffixe pronominal = subordonnée temporelle. À l'oral : כְּשֶׁ + verbe conjugué.",
+        "בְּהַגִּיעוֹ לַמִּיּוּן הָיָה בְּהַכָּרָה מְלֵאָה (be-hagi'o la-miyun haya be-hakara mle'a) : à son arrivée aux urgences, il était pleinement conscient.",
+        "עִם הִתְקַבְּלוֹ לַמַּחְלָקָה הֻחְלַט עַל טִפּוּל אַנְטִיבְּיוֹטִי (im hitkabelo la-makhlaka hukhlat al tipul antibiyoti) : dès son admission, on a décidé d'une antibiothérapie. בְּצֵאתָהּ מֵהַבַּיִת הִתְעַלְּפָה (be-tseta me-ha-bayit hit'alfa) : en sortant de chez elle, elle a fait un malaise."
+      ]
     }
   ],
   "lessons": [
@@ -872,6 +924,14 @@
         "antibiyotika"
       ],
       "grammar": "nom-action"
+    },
+    {
+      "date": "2026-12-02",
+      "words": [
+        "atsirut",
+        "tishkav-al-ha-gav"
+      ],
+      "grammar": "infinitif-construit-suffixe"
     }
   ],
   "quizzes": [
