@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "themes": [
     "Organes et anatomie",
     "Symptômes",
@@ -749,6 +749,48 @@
           "enlevez votre chemise"
         ]
       ]
+    },
+    {
+      "id": "nituah",
+      "he": "נִתּוּחַ",
+      "tr": "nitua'h",
+      "fr": "opération chirurgicale",
+      "note": "m., pl. נִתּוּחִים ; racine נ-ת-ח (disséquer, analyser)",
+      "theme": null,
+      "added": "2026-12-03",
+      "ex": [
+        [
+          "עָבַר נִתּוּחַ לִכְרִיתַת תּוֹסֶפְתָּן",
+          "avar nitua'h li-khritat toseftan",
+          "il a été opéré de l'appendicite (appendicectomie)"
+        ],
+        [
+          "מֻעֲמָד לְנִתּוּחַ",
+          "mu'amad le-nitua'h",
+          "candidat à la chirurgie"
+        ]
+      ]
+    },
+    {
+      "id": "hithayvut",
+      "he": "הִתְחַיְּבוּת",
+      "tr": "hit'hayvut",
+      "fr": "engagement de prise en charge (de la caisse)",
+      "note": "f., racine ח-י-ב ; = טֹפֶס 17",
+      "theme": null,
+      "added": "2026-12-03",
+      "ex": [
+        [
+          "טֹפֶס 17",
+          "tofes shva-esre",
+          "formulaire 17 : bon de prise en charge pour un acte à l'hôpital"
+        ],
+        [
+          "צָרִיךְ הִתְחַיְּבוּת מֵהַקֻּפָּה",
+          "tsarikh hit'hayvut me-ha-kupa",
+          "il faut un bon de prise en charge de la caisse"
+        ]
+      ]
     }
   ],
   "grammar": [
@@ -866,6 +908,16 @@
         "בְּהַגִּיעוֹ לַמִּיּוּן הָיָה בְּהַכָּרָה מְלֵאָה (be-hagi'o la-miyun haya be-hakara mle'a) : à son arrivée aux urgences, il était pleinement conscient.",
         "עִם הִתְקַבְּלוֹ לַמַּחְלָקָה הֻחְלַט עַל טִפּוּל אַנְטִיבְּיוֹטִי (im hitkabelo la-makhlaka hukhlat al tipul antibiyoti) : dès son admission, on a décidé d'une antibiothérapie. בְּצֵאתָהּ מֵהַבַּיִת הִתְעַלְּפָה (be-tseta me-ha-bayit hit'alfa) : en sortant de chez elle, elle a fait un malaise."
       ]
+    },
+    {
+      "id": "possessif-synthetique",
+      "title": "Possessif synthétique (כִּנּוּי קִנְיָן) : מַצָּבוֹ, לַחַץ דָּמָהּ",
+      "added": "2026-12-03",
+      "body": [
+        "Registre écrit : le suffixe possessif se colle au nom au lieu de שֶׁלּוֹ / שֶׁלָּהּ. Dans une smikhout, il se place sur le dernier nom : לַחַץ דָּמוֹ, jamais ~~לַחְצוֹ דָּם~~. Au pluriel : תְּלוּנָה → תְּלוּנוֹתָיו / תְּלוּנוֹתֶיהָ.",
+        "מַצָּבוֹ הַכְּלָלִי טוֹב (matsavo ha-klali tov) : son état général est bon — à l'oral : הַמַּצָּב הַכְּלָלִי שֶׁלּוֹ.",
+        "לַחַץ דָּמָהּ 140/90 (lahats damah) : sa tension est à 14/9. אִשְׁתּוֹ מְדַוַּחַת עַל בִּלְבּוּל (ishto medava'hat al bilbul) : sa femme rapporte une confusion."
+      ]
     }
   ],
   "lessons": [
@@ -932,6 +984,14 @@
         "tishkav-al-ha-gav"
       ],
       "grammar": "infinitif-construit-suffixe"
+    },
+    {
+      "date": "2026-12-03",
+      "words": [
+        "nituah",
+        "hithayvut"
+      ],
+      "grammar": "possessif-synthetique"
     }
   ],
   "quizzes": [
