@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "themes": [
     "Organes et anatomie",
     "Symptômes",
@@ -630,7 +630,7 @@
       "tr": "balutat ha-tris",
       "fr": "glande thyroïde",
       "note": "בַּלּוּטָה f., pl. בַּלּוּטוֹת ; smikhout",
-      "theme": null,
+      "theme": "Organes et anatomie",
       "added": "2026-11-30",
       "ex": [
         [
@@ -651,7 +651,7 @@
       "tr": "hadar miyun",
       "fr": "urgences (service)",
       "note": "racine מ-י-ן (trier) ; nom officiel : מַחְלָקָה לִרְפוּאָה דְּחוּפָה",
-      "theme": null,
+      "theme": "Système de santé israélien",
       "added": "2026-11-30",
       "ex": [
         [
@@ -672,7 +672,7 @@
       "tr": "bdikat sheten",
       "fr": "analyse d'urine",
       "note": "שֶׁתֶן m. ; racine ש-ת-ן (cf. הַשְׁתָּנָה, miction)",
-      "theme": null,
+      "theme": "Examens",
       "added": "2026-12-01",
       "ex": [
         [
@@ -693,7 +693,7 @@
       "tr": "antibiyotika",
       "fr": "antibiotiques",
       "note": "f. sg., collectif ; adj. אַנְטִיבְּיוֹטִי",
-      "theme": null,
+      "theme": "Soignants, patients, traitements",
       "added": "2026-12-01",
       "ex": [
         [
@@ -714,7 +714,7 @@
       "tr": "atsirut",
       "fr": "constipation",
       "note": "n. f. — racine ע-צ-ר (arrêter, retenir)",
-      "theme": null,
+      "theme": "Symptômes",
       "added": "2026-12-02",
       "ex": [
         [
@@ -735,7 +735,7 @@
       "tr": "tishkav / tishkevi al ha-gav",
       "fr": "allongez-vous sur le dos (m. / f.)",
       "note": "futur d'injonction de שָׁכַב, racine ש-כ-ב",
-      "theme": null,
+      "theme": "En consultation",
       "added": "2026-12-02",
       "ex": [
         [
@@ -756,7 +756,7 @@
       "tr": "nitua'h",
       "fr": "opération chirurgicale",
       "note": "m., pl. נִתּוּחִים ; racine נ-ת-ח (disséquer, analyser)",
-      "theme": null,
+      "theme": "Soignants, patients, traitements",
       "added": "2026-12-03",
       "ex": [
         [
@@ -777,7 +777,7 @@
       "tr": "hit'hayvut",
       "fr": "engagement de prise en charge (de la caisse)",
       "note": "f., racine ח-י-ב ; = טֹפֶס 17",
-      "theme": null,
+      "theme": "Système de santé israélien",
       "added": "2026-12-03",
       "ex": [
         [
@@ -789,6 +789,48 @@
           "צָרִיךְ הִתְחַיְּבוּת מֵהַקֻּפָּה",
           "tsarikh hit'hayvut me-ha-kupa",
           "il faut un bon de prise en charge de la caisse"
+        ]
+      ]
+    },
+    {
+      "id": "shavats",
+      "he": "שָׁבָץ",
+      "tr": "shavats",
+      "fr": "AVC (accident vasculaire cérébral)",
+      "note": "m., racine ש-ב-ץ ; à l'hôpital on dit souvent אֵרוּעַ מוֹחִי",
+      "theme": "Maladies et diagnostics",
+      "added": "2026-12-04",
+      "ex": [
+        [
+          "אֵרוּעַ מוֹחִי חָרִיף",
+          "eru'a mohi harif",
+          "AVC aigu"
+        ],
+        [
+          "אֵרוּעַ מוֹחִי חוֹלֵף (TIA)",
+          "eru'a mohi holef",
+          "accident ischémique transitoire (AIT)"
+        ]
+      ]
+    },
+    {
+      "id": "bdika-gufanit",
+      "he": "בְּדִיקָה גּוּפָנִית",
+      "tr": "bdika gufanit",
+      "fr": "examen clinique",
+      "note": "f. ; גּוּף (corps) → adj. גּוּפָנִי",
+      "theme": "Examens",
+      "added": "2026-12-04",
+      "ex": [
+        [
+          "בִּבְדִיקָה גּוּפָנִית: לְלֹא מִמְצָאִים מְיֻחָדִים",
+          "bi-vdika gufanit: lelo mimtsa'im meyuhadim",
+          "examen clinique sans particularité"
+        ],
+        [
+          "סִימָנִים חִיּוּנִיִּים",
+          "simanim hiyuniyim",
+          "constantes vitales"
         ]
       ]
     }
@@ -918,6 +960,16 @@
         "מַצָּבוֹ הַכְּלָלִי טוֹב (matsavo ha-klali tov) : son état général est bon — à l'oral : הַמַּצָּב הַכְּלָלִי שֶׁלּוֹ.",
         "לַחַץ דָּמָהּ 140/90 (lahats damah) : sa tension est à 14/9. אִשְׁתּוֹ מְדַוַּחַת עַל בִּלְבּוּל (ishto medava'hat al bilbul) : sa femme rapporte une confusion."
       ]
+    },
+    {
+      "id": "rashei-tevot",
+      "title": "Abréviations (רָאשֵׁי תֵּבוֹת) des comptes-rendus : ל״ד, אק״ג, ע״י",
+      "added": "2026-12-04",
+      "body": [
+        "Un sigle prend des guerchayim (״) avant la dernière lettre ; une abréviation tronquée prend un guérech (׳) : ד״ר, מס׳. Certains se lisent comme un mot (אק״ג : ekag), d'autres en entier (ל״ד : lahats dam). Les préfixes se collent directement : בְּאק״ג.",
+        "ל״ד 130/80, דֹּפֶק 72 : TA 13/8, pouls 72. בְּאק״ג: קֶצֶב סִינוּס סָדִיר (be-ekag: ketsev sinus sadir) : ECG en rythme sinusal régulier.",
+        "הֻפְנָה ע״י רוֹפֵא הַמִּשְׁפָּחָה (hufna al-yedei rofe ha-mishpakha) : adressé par le médecin traitant. בד״כ (bederekh klal) : habituellement ; מ״ג : mg."
+      ]
     }
   ],
   "lessons": [
@@ -992,6 +1044,14 @@
         "hithayvut"
       ],
       "grammar": "possessif-synthetique"
+    },
+    {
+      "date": "2026-12-04",
+      "words": [
+        "shavats",
+        "bdika-gufanit"
+      ],
+      "grammar": "rashei-tevot"
     }
   ],
   "quizzes": [
@@ -1265,6 +1325,141 @@
           "a": 0,
           "r": true,
           "x": "Huf'al, passif du hif'il הִפְנָה. הִפְנָה = il a adressé quelqu'un ; הִתְפַּנָּה = il s'est libéré."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "questions": [
+        {
+          "k": "QCM hébreu → français",
+          "p": "Que signifie :",
+          "he": "תִּפְקוּדֵי בַּלּוּטַת הַתְּרִיס",
+          "o": [
+            "bilan thyroïdien",
+            "hypothyroïdie",
+            "goitre",
+            "thyroïdite"
+          ],
+          "a": 0,
+          "x": "תִּפְקוּדִים = fonctions ; בַּלּוּטַת הַתְּרִיס = thyroïde. Hypothyroïdie = תַּת־פְּעִילוּת שֶׁל בַּלּוּטַת הַתְּרִיס."
+        },
+        {
+          "k": "QCM hébreu → français",
+          "p": "Que signifie :",
+          "he": "יֶתֶר לַחַץ דָּם",
+          "o": [
+            "hypertension artérielle",
+            "hypotension",
+            "tachycardie",
+            "insuffisance cardiaque"
+          ],
+          "a": 0,
+          "x": "יֶתֶר = excès ; לַחַץ דָּם = pression sanguine."
+        },
+        {
+          "k": "Traduire une phrase de consultation",
+          "p": "« Allongez-vous sur le dos » (à une femme)",
+          "o": [
+            "תִּשְׁכְּבִי עַל הַגַּב",
+            "תִּשְׁכַּב עַל הַגַּב",
+            "תִּשְׁכְּבִי עַל הַצַּד",
+            "שָׁכְבָה עַל הַגַּב"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "Futur d'injonction, 2e pers. f. : תִּשְׁכְּבִי. תִּשְׁכַּב = masculin ; עַל הַצַּד = sur le côté ; שָׁכְבָה = elle s'est allongée."
+        },
+        {
+          "k": "Repérer la forme correcte",
+          "p": "« Sa tension (à lui) », style compte-rendu",
+          "o": [
+            "לַחַץ דָּמוֹ",
+            "לַחְצוֹ דָּם",
+            "הַלַּחַץ דָּמוֹ",
+            "לַחַץ הַדָּמוֹ"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "Dans une smikhout, le suffixe possessif va sur le dernier nom, sans article : לַחַץ דָּמוֹ."
+        },
+        {
+          "k": "Repérer la phrase correcte",
+          "p": "« Le traitement a fait baisser la fièvre »",
+          "o": [
+            "הַטִּפּוּל הוֹרִיד אֶת הַחֹם",
+            "הַטִּפּוּל יָרַד אֶת הַחֹם",
+            "הַטִּפּוּל הוּרַד אֶת הַחֹם",
+            "הַטִּפּוּל נוֹרַד אֶת הַחֹם"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "Hif'il causatif de י-ר-ד : הוֹרִיד = faire descendre. יָרַד est intransitif, הוּרַד est le passif (huf'al)."
+        },
+        {
+          "k": "QCM hébreu → français",
+          "p": "Dans un compte-rendu :",
+          "he": "ל״ד 130/80",
+          "o": [
+            "tension artérielle 13/8",
+            "pouls 130 à 80",
+            "glycémie 1,30 g/l",
+            "fréquence respiratoire"
+          ],
+          "a": 0,
+          "x": "ל״ד = לַחַץ דָּם, lu en entier. Pouls = דֹּפֶק."
+        },
+        {
+          "k": "Compléter une smikhout",
+          "p": "« Douleurs articulaires » :",
+          "he": "___ מִפְרָקִים",
+          "o": [
+            "כְּאֵבֵי",
+            "כְּאֵבִים",
+            "הַכְּאֵבִים",
+            "כְּאֵבוֹת"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "Pluriel masculin construit : ־ִים → ־ֵי. כְּאֵבוֹת n'existe pas ; pas d'article sur le 1er mot."
+        },
+        {
+          "k": "QCM français → hébreu",
+          "p": "« AVC » :",
+          "o": [
+            "שָׁבָץ",
+            "שֶׁבֶר",
+            "שִׁלְשׁוּל",
+            "שִׁעוּל"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "שָׁבָץ (ou אֵרוּעַ מוֹחִי). שֶׁבֶר = fracture, שִׁלְשׁוּל = diarrhée, שִׁעוּל = toux."
+        },
+        {
+          "k": "QCM hébreu → français",
+          "p": "« צָרִיךְ הִתְחַיְּבוּת מֵהַקֻּפָּה » : il faut…",
+          "o": [
+            "un bon de prise en charge de la caisse",
+            "une lettre d'adressage",
+            "un compte-rendu de sortie",
+            "une ordonnance"
+          ],
+          "a": 0,
+          "x": "הִתְחַיְּבוּת (טֹפֶס 17) = engagement de paiement. Adressage = הַפְנָיָה, sortie = מִכְתַּב שִׁחְרוּר, ordonnance = מִרְשָׁם."
+        },
+        {
+          "k": "Traduire une phrase de consultation",
+          "p": "« Êtes-vous allergique à des médicaments ? » (à une femme)",
+          "o": [
+            "יֵשׁ לָךְ אַלֶּרְגְּיָה לִתְרוּפוֹת?",
+            "יֵשׁ לְךָ אַלֶּרְגְּיָה לִתְרוּפוֹת?",
+            "יֵשׁ לָךְ אַלֶּרְגְּיָה עַל תְּרוּפוֹת?",
+            "אַתְּ אַלֶּרְגְּיָה לִתְרוּפוֹת?"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "לָךְ (f.) et non לְךָ (m.) ; אַלֶּרְגְּיָה se construit avec לְ־."
         }
       ]
     }
