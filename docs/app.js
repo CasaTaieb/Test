@@ -329,7 +329,7 @@
       '<div class="progress" aria-hidden="true"><i style="width:' + pct + '%"></i></div>' +
       '<p class="muted small" style="margin:-12px 0 14px;text-align:right">' + (session.done + 1) + " / " + session.total + "</p>" +
       '<article class="card flash">' + front + back + "</article>" +
-      '<div style="margin-top:16px">' + (session.shown
+      '<div class="actions">' + (session.shown
         ? '<div class="btn-row"><button class="btn bad" data-grade="0">À revoir</button><button class="btn ok" data-grade="1">Je savais</button></div>'
         : '<button class="btn" data-show>Afficher la réponse</button>') + "</div>";
   }
@@ -379,6 +379,15 @@
       try { history.replaceState(null, "", "#/lexique" + (input.value ? "?q=" + encodeURIComponent(input.value) : "")); } catch (e) {}
     });
   }
+  var NEW_GROUP = "Nouveautés de la semaine";
+  // Remember which lexicon groups are open (only when not searching: search opens everything)
+  view.addEventListener("toggle", function (e) {
+    var d = e.target;
+    if (!d.classList || !d.classList.contains("lex-group")) return;
+    var input = view.querySelector(".search");
+    if (input && input.value.trim()) return;
+    var m = load("hm.lex.open", {}); m[d.getAttribute("data-group")] = d.open; save("hm.lex.open", m);
+  }, true);
   function lexResults(q) {
     var nq = norm(q).trim();
     var match = function (v) {
@@ -386,7 +395,8 @@
       return [v.fr, v.tr, v.he, v.note].concat((v.ex || []).map(function (e) { return e.join(" "); }))
         .some(function (s) { return norm(s).indexOf(nq) >= 0; });
     };
-    var groups = [{ name: "Nouveautés de la semaine", items: DATA.vocab.filter(function (v) { return !v.theme; }) }];
+    var openMap = load("hm.lex.open", {});
+    var groups = [{ name: NEW_GROUP, items: DATA.vocab.filter(function (v) { return !v.theme; }) }];
     var themes = DATA.themes.slice();
     DATA.vocab.forEach(function (v) { if (v.theme && themes.indexOf(v.theme) < 0) themes.push(v.theme); });
     themes.forEach(function (t) { groups.push({ name: t, items: DATA.vocab.filter(function (v) { return v.theme === t; }) }); });
@@ -395,9 +405,11 @@
       var items = g.items.filter(match);
       if (!items.length) return;
       total += items.length;
-      html += "<h2>" + esc(g.name) + '</h2><ul class="list">' + items.map(function (v) {
+      var open = nq || (g.name in openMap ? openMap[g.name] : g.name === NEW_GROUP);
+      html += '<details class="lex-group" data-group="' + esc(g.name) + '"' + (open ? " open" : "") + "><summary><span>" + esc(g.name) +
+        '</span><span class="count">' + items.length + "</span>" + ICON.chev + '</summary><ul class="list">' + items.map(function (v) {
         return '<li><a class="row" href="#/mot/' + encodeURIComponent(v.id) + '"><span class="fr-s">' + esc(v.fr) + "</span>" + heSpan(v.he) + "</a></li>";
-      }).join("") + "</ul>";
+      }).join("") + "</ul></details>";
     });
     return total ? html : '<div class="empty muted"><p>Aucun résultat.</p></div>';
   }
@@ -528,6 +540,16 @@
     .catch(function () {
       view.innerHTML = '<h1>Hébreu médical</h1><div class="card empty"><p>Impossible de charger les leçons.</p><p class="muted small" style="margin-top:6px">Vérifiez la connexion puis rouvrez l\'app.</p></div>';
     });
+
+  // Exact tab bar height -> CSS var, so content and sticky buttons never sit under it
+  (function () {
+    var bar = document.querySelector(".tabs");
+    if (!bar) return;
+    var set = function () { document.documentElement.style.setProperty("--tabs-h", bar.getBoundingClientRect().height + "px"); };
+    set();
+    window.addEventListener("resize", set);
+    if (window.ResizeObserver) new ResizeObserver(set).observe(bar);
+  })();
 
   if ("serviceWorker" in navigator && location.protocol === "https:") {
     navigator.serviceWorker.register("sw.js").catch(function () {});
