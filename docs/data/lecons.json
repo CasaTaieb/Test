@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "themes": [
     "Organes et anatomie",
     "Symptômes",
@@ -833,6 +833,48 @@
           "constantes vitales"
         ]
       ]
+    },
+    {
+      "id": "amud-shidra",
+      "he": "עַמּוּד שִׁדְרָה",
+      "tr": "amud shidra",
+      "fr": "colonne vertébrale, rachis",
+      "note": "m. ; pl. עַמּוּדֵי שִׁדְרָה ; עַמּוּד (colonne) + שִׁדְרָה (épine)",
+      "theme": null,
+      "added": "2026-12-07",
+      "ex": [
+        [
+          "כְּאֵבִים בְּעַמּוּד הַשִּׁדְרָה הַמָּתְנִי",
+          "ke'evim be-amud ha-shidra ha-matni",
+          "douleurs du rachis lombaire"
+        ],
+        [
+          "עַמּוּד שִׁדְרָה צַוָּארִי",
+          "amud shidra tsavari",
+          "rachis cervical"
+        ]
+      ]
+    },
+    {
+      "id": "sal-ha-briut",
+      "he": "סַל הַבְּרִיאוּת",
+      "tr": "sal ha-bri'ut",
+      "fr": "panier de soins (soins et médicaments remboursés)",
+      "note": "m. ; סַל = panier ; révisé chaque année par וַעֲדַת הַסַּל",
+      "theme": null,
+      "added": "2026-12-07",
+      "ex": [
+        [
+          "הַתְּרוּפָה כְּלוּלָה בְּסַל הַבְּרִיאוּת",
+          "ha-trufa klula be-sal ha-bri'ut",
+          "le médicament est pris en charge (inclus dans le panier)"
+        ],
+        [
+          "תְּרוּפָה מִחוּץ לַסַּל",
+          "trufa mi-huts la-sal",
+          "médicament hors panier (non remboursé)"
+        ]
+      ]
     }
   ],
   "grammar": [
@@ -970,6 +1012,16 @@
         "ל״ד 130/80, דֹּפֶק 72 : TA 13/8, pouls 72. בְּאק״ג: קֶצֶב סִינוּס סָדִיר (be-ekag: ketsev sinus sadir) : ECG en rythme sinusal régulier.",
         "הֻפְנָה ע״י רוֹפֵא הַמִּשְׁפָּחָה (hufna al-yedei rofe ha-mishpakha) : adressé par le médecin traitant. בד״כ (bederekh klal) : habituellement ; מ״ג : mg."
       ]
+    },
+    {
+      "id": "conditionnel-irreel",
+      "title": "Conditionnel : הָיָה + participe, אִם / אִלּוּ / אִלְמָלֵא",
+      "added": "2026-12-07",
+      "body": [
+        "Condition réelle : אִם + futur → futur. אִם הַחֹם יַעֲלֶה, תַּחֲזֹר אֵלַי (si la fièvre monte, reviens me voir).",
+        "Irréel ou politesse : הָיָה conjugué + participe accordé, dans les deux propositions. אִם/אִלּוּ הָיִיתָ מַגִּיעַ קֹדֶם, הָיִינוּ מְאַבְחֲנִים אֶת זֶה מֻקְדָּם יוֹתֵר. Politesse : הָיִיתִי מַמְלִיץ לְהַפְסִיק לְעַשֵּׁן.",
+        "Négatif écrit (« sans… ») : אִלְמָלֵא / לוּלֵא + nom. אִלְמָלֵא הַהַחְיָאָה, הוּא לֹא הָיָה שׂוֹרֵד. Erreur fréquente : ~~אִם הָיִיתָ בָּא, אָז יִהְיֶה~~ — ne pas mélanger irréel et futur."
+      ]
     }
   ],
   "lessons": [
@@ -1052,6 +1104,14 @@
         "bdika-gufanit"
       ],
       "grammar": "rashei-tevot"
+    },
+    {
+      "date": "2026-12-07",
+      "words": [
+        "amud-shidra",
+        "sal-ha-briut"
+      ],
+      "grammar": "conditionnel-irreel"
     }
   ],
   "quizzes": [
