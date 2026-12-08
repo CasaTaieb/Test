@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "themes": [
     "Organes et anatomie",
     "Symptômes",
@@ -875,6 +875,48 @@
           "médicament hors panier (non remboursé)"
         ]
       ]
+    },
+    {
+      "id": "ilafon",
+      "he": "עִלָּפוֹן",
+      "tr": "ilafon",
+      "fr": "évanouissement, syncope",
+      "note": "m. ; racine ע-ל-ף ; verbe הִתְעַלֵּף (s'évanouir)",
+      "theme": null,
+      "added": "2026-12-08",
+      "ex": [
+        [
+          "הוּא הִתְעַלֵּף בַּבַּיִת",
+          "hu hit'alef ba-bayit",
+          "il s'est évanoui à la maison"
+        ],
+        [
+          "הַאִם אִבַּדְתָּ הַכָּרָה?",
+          "ha-im ibadta hakara?",
+          "avez-vous perdu connaissance ?"
+        ]
+      ]
+    },
+    {
+      "id": "sfirat-dam",
+      "he": "סְפִירַת דָּם",
+      "tr": "sfirat dam",
+      "fr": "numération formule sanguine (NFS)",
+      "note": "f. (smikhout) ; racine ס-פ-ר (compter)",
+      "theme": null,
+      "added": "2026-12-08",
+      "ex": [
+        [
+          "סְפִירַת דָּם וְכִימְיָה",
+          "sfirat dam ve-khimya",
+          "NFS et biochimie (bilan standard)"
+        ],
+        [
+          "הֶמוֹגְלוֹבִּין נָמוּךְ בִּסְפִירַת הַדָּם",
+          "hemoglobin namukh bi-sfirat ha-dam",
+          "hémoglobine basse à la NFS"
+        ]
+      ]
     }
   ],
   "grammar": [
@@ -1022,6 +1064,16 @@
         "Irréel ou politesse : הָיָה conjugué + participe accordé, dans les deux propositions. אִם/אִלּוּ הָיִיתָ מַגִּיעַ קֹדֶם, הָיִינוּ מְאַבְחֲנִים אֶת זֶה מֻקְדָּם יוֹתֵר. Politesse : הָיִיתִי מַמְלִיץ לְהַפְסִיק לְעַשֵּׁן.",
         "Négatif écrit (« sans… ») : אִלְמָלֵא / לוּלֵא + nom. אִלְמָלֵא הַהַחְיָאָה, הוּא לֹא הָיָה שׂוֹרֵד. Erreur fréquente : ~~אִם הָיִיתָ בָּא, אָז יִהְיֶה~~ — ne pas mélanger irréel et futur."
       ]
+    },
+    {
+      "id": "rection-verbale",
+      "title": "Rection verbale : סוֹבֵל מִ־, מִתְלוֹנֵן עַל, מֵגִיב לְ־",
+      "added": "2026-12-08",
+      "body": [
+        "Beaucoup de verbes imposent leur préposition, souvent différente du français : סוֹבֵל מִכְּאֵבֵי רֹאשׁ (souffre de céphalées), מִתְלוֹנֵן עַל קֹצֶר נְשִׁימָה (se plaint de dyspnée), מֵגִיב לְטִפּוּל (répond au traitement), רָגִישׁ לְפֵּנִיצִילִין.",
+        "Pièges : מִשְׁתַּמֵּשׁ בְּ־ (utiliser), חוֹשֵׁשׁ מִ־ (craindre), תָּלוּי בְּ־ (dépendre de). Erreurs fréquentes : ~~מִתְלוֹנֵן מִכְּאֵבִים~~ → מִתְלוֹנֵן עַל כְּאֵבִים ; ~~מִשְׁתַּמֵּשׁ אֶת הַמַּשְׁאֵף~~ → מִשְׁתַּמֵּשׁ בַּמַּשְׁאֵף.",
+        "En relative, la préposition reste et porte un suffixe de rappel : הַתְּרוּפָה שֶׁהוּא רָגִישׁ לָהּ ; הַכְּאֵב שֶׁהוּא סוֹבֵל מִמֶּנּוּ."
+      ]
     }
   ],
   "lessons": [
@@ -1112,6 +1164,14 @@
         "sal-ha-briut"
       ],
       "grammar": "conditionnel-irreel"
+    },
+    {
+      "date": "2026-12-08",
+      "words": [
+        "ilafon",
+        "sfirat-dam"
+      ],
+      "grammar": "rection-verbale"
     }
   ],
   "quizzes": [
