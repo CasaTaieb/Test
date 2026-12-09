@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "themes": [
     "Organes et anatomie",
     "Symptômes",
@@ -917,6 +917,48 @@
           "hémoglobine basse à la NFS"
         ]
       ]
+    },
+    {
+      "id": "i-sfikat-lev",
+      "he": "אִי סְפִיקַת לֵב",
+      "tr": "i sfikat lev",
+      "fr": "insuffisance cardiaque",
+      "note": "f. (smikhout) ; racine ס-פ-ק (suffire), אִי = préfixe de négation",
+      "theme": null,
+      "added": "2026-12-09",
+      "ex": [
+        [
+          "אִי סְפִיקַת לֵב גּוֹדֶשֶׁת",
+          "i sfikat lev godeshet",
+          "insuffisance cardiaque congestive"
+        ],
+        [
+          "אִי סְפִיקַת כִּלְיוֹת כְּרוֹנִית",
+          "i sfikat klayot khronit",
+          "insuffisance rénale chronique"
+        ]
+      ]
+    },
+    {
+      "id": "tofaot-levay",
+      "he": "תּוֹפָעוֹת לְוַאי",
+      "tr": "tofaot levay",
+      "fr": "effets secondaires, effets indésirables",
+      "note": "f. pl. ; sing. תּוֹפָעַת לְוַאי ; racine י-פ-ע (apparaître)",
+      "theme": null,
+      "added": "2026-12-09",
+      "ex": [
+        [
+          "יֵשׁ לְךָ תּוֹפָעוֹת לְוַאי מֵהַתְּרוּפָה?",
+          "yesh lekha tofaot levay me-ha-trufa?",
+          "avez-vous des effets secondaires avec ce médicament ?"
+        ],
+        [
+          "הַפְסָקַת טִפּוּל עֵקֶב תּוֹפָעוֹת לְוַאי",
+          "hafsakat tipul ekev tofaot levay",
+          "arrêt du traitement pour effets indésirables"
+        ]
+      ]
     }
   ],
   "grammar": [
@@ -1074,6 +1116,16 @@
         "Pièges : מִשְׁתַּמֵּשׁ בְּ־ (utiliser), חוֹשֵׁשׁ מִ־ (craindre), תָּלוּי בְּ־ (dépendre de). Erreurs fréquentes : ~~מִתְלוֹנֵן מִכְּאֵבִים~~ → מִתְלוֹנֵן עַל כְּאֵבִים ; ~~מִשְׁתַּמֵּשׁ אֶת הַמַּשְׁאֵף~~ → מִשְׁתַּמֵּשׁ בַּמַּשְׁאֵף.",
         "En relative, la préposition reste et porte un suffixe de rappel : הַתְּרוּפָה שֶׁהוּא רָגִישׁ לָהּ ; הַכְּאֵב שֶׁהוּא סוֹבֵל מִמֶּנּוּ."
       ]
+    },
+    {
+      "id": "cause-concession",
+      "title": "Cause et concession : עֵקֶב, בְּשֶׁל, לַמְרוֹת, עַל אַף",
+      "added": "2026-12-09",
+      "body": [
+        "Cause : devant un nom, l'écrit préfère עֵקֶב ou בְּשֶׁל à בִּגְלַל (oral) ; devant une proposition : מִכֵּיוָן שֶׁ / כֵּיוָן שֶׁ. Ex. : אֻשְׁפַּז עֵקֶב חֹם גָּבוֹהַ (hospitalisé pour fièvre élevée) ; הוּפְנָה לְמִיּוּן מִכֵּיוָן שֶׁהַכְּאֵב הֶחְמִיר.",
+        "Concession : לַמְרוֹת / עַל אַף + nom ; לַמְרוֹת שֶׁ / אַף עַל פִּי שֶׁ + proposition. Ex. : לַמְרוֹת טִפּוּל אַנְטִיבְּיוֹטִי, לְלֹא שִׁפּוּר (malgré l'antibiothérapie, pas d'amélioration).",
+        "Piège : pas de שֶׁ après עֵקֶב ou לַמְרוֹת devant un nom : ~~לַמְרוֹת שֶׁהַטִּפּוּל~~ → לַמְרוֹת הַטִּפּוּל."
+      ]
     }
   ],
   "lessons": [
@@ -1172,6 +1224,14 @@
         "sfirat-dam"
       ],
       "grammar": "rection-verbale"
+    },
+    {
+      "date": "2026-12-09",
+      "words": [
+        "i-sfikat-lev",
+        "tofaot-levay"
+      ],
+      "grammar": "cause-concession"
     }
   ],
   "quizzes": [
