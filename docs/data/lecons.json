@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "themes": [
     "Organes et anatomie",
     "Symptômes",
@@ -959,6 +959,48 @@
           "arrêt du traitement pour effets indésirables"
         ]
       ]
+    },
+    {
+      "id": "or",
+      "he": "עוֹר",
+      "tr": "or",
+      "fr": "peau",
+      "note": "m. ; pl. rare עוֹרוֹת",
+      "theme": null,
+      "added": "2026-12-10",
+      "ex": [
+        [
+          "פְּרִיחָה בָּעוֹר",
+          "prikha ba-or",
+          "éruption cutanée"
+        ],
+        [
+          "רוֹפֵא עוֹר",
+          "rofe or",
+          "dermatologue"
+        ]
+      ]
+    },
+    {
+      "id": "rofe-mishpakha",
+      "he": "רוֹפֵא מִשְׁפָּחָה",
+      "tr": "rofe mishpakha",
+      "fr": "médecin de famille (généraliste)",
+      "note": "f. רוֹפְאַת מִשְׁפָּחָה ; la spécialité : רְפוּאַת הַמִּשְׁפָּחָה",
+      "theme": null,
+      "added": "2026-12-10",
+      "ex": [
+        [
+          "כְּדַאי לִפְנוֹת לְרוֹפֵא הַמִּשְׁפָּחָה",
+          "kedai lifnot le-rofe ha-mishpakha",
+          "il faut consulter le médecin de famille"
+        ],
+        [
+          "מֻמְחֶה בִּרְפוּאַת הַמִּשְׁפָּחָה",
+          "mumkhe bi-refuat ha-mishpakha",
+          "spécialiste en médecine de famille (titre officiel)"
+        ]
+      ]
     }
   ],
   "grammar": [
@@ -1126,6 +1168,16 @@
         "Concession : לַמְרוֹת / עַל אַף + nom ; לַמְרוֹת שֶׁ / אַף עַל פִּי שֶׁ + proposition. Ex. : לַמְרוֹת טִפּוּל אַנְטִיבְּיוֹטִי, לְלֹא שִׁפּוּר (malgré l'antibiothérapie, pas d'amélioration).",
         "Piège : עֵקֶב et בְּשֶׁל se construisent avec un nom, pas avec שֶׁ : ~~עֵקֶב שֶׁהַכְּאֵב הֶחְמִיר~~ → עֵקֶב הַחְמָרַת הַכְּאֵב, ou עֵקֶב כָּךְ שֶׁהַכְּאֵב הֶחְמִיר."
       ]
+    },
+    {
+      "id": "discours-indirect",
+      "title": "Discours indirect : pas de concordance des temps",
+      "added": "2026-12-10",
+      "body": [
+        "Au discours indirect, l'hébreu garde le temps de la phrase d'origine : présent si c'est simultané, futur si c'est postérieur. Le français, lui, passe à l'imparfait ou au conditionnel.",
+        "הַמְּטֻפֶּלֶת סִפְּרָה שֶׁהִיא מְעַשֶּׁנֶת מִגִּיל 20 : elle a dit qu'elle fumait depuis l'âge de 20 ans (et fume toujours). Avec עִשְּׁנָה, on comprend qu'elle avait fumé, donc qu'elle a arrêté.",
+        "הוּא אָמַר שֶׁיַּגִּיעַ לְבִקֹּרֶת : il a dit qu'il viendrait au contrôle. Question indirecte : אִם (à l'écrit הַאִם), jamais שֶׁ — הִיא שָׁאֲלָה אִם הַתְּרוּפָה תַּשְׁפִּיעַ עַל הַהֵרָיוֹן."
+      ]
     }
   ],
   "lessons": [
@@ -1232,6 +1284,14 @@
         "tofaot-levay"
       ],
       "grammar": "cause-concession"
+    },
+    {
+      "date": "2026-12-10",
+      "words": [
+        "or",
+        "rofe-mishpakha"
+      ],
+      "grammar": "discours-indirect"
     }
   ],
   "quizzes": [
