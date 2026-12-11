@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "themes": [
     "Organes et anatomie",
     "Symptômes",
@@ -840,7 +840,7 @@
       "tr": "amud shidra",
       "fr": "colonne vertébrale, rachis",
       "note": "m. ; pl. עַמּוּדֵי שִׁדְרָה ; עַמּוּד (colonne) + שִׁדְרָה (épine)",
-      "theme": null,
+      "theme": "Organes et anatomie",
       "added": "2026-12-07",
       "ex": [
         [
@@ -861,7 +861,7 @@
       "tr": "sal ha-bri'ut",
       "fr": "panier de soins (soins et médicaments remboursés)",
       "note": "m. ; סַל = panier ; révisé chaque année par וַעֲדַת הַסַּל",
-      "theme": null,
+      "theme": "Système de santé israélien",
       "added": "2026-12-07",
       "ex": [
         [
@@ -882,7 +882,7 @@
       "tr": "ilafon",
       "fr": "évanouissement, syncope",
       "note": "m. ; racine ע-ל-ף ; verbe הִתְעַלֵּף (s'évanouir)",
-      "theme": null,
+      "theme": "Symptômes",
       "added": "2026-12-08",
       "ex": [
         [
@@ -903,7 +903,7 @@
       "tr": "sfirat dam",
       "fr": "numération formule sanguine (NFS)",
       "note": "f. (smikhout) ; racine ס-פ-ר (compter)",
-      "theme": null,
+      "theme": "Examens",
       "added": "2026-12-08",
       "ex": [
         [
@@ -924,7 +924,7 @@
       "tr": "i sfikat lev",
       "fr": "insuffisance cardiaque",
       "note": "f. (smikhout) ; racine ס-פ-ק (suffire), אִי = préfixe de négation",
-      "theme": null,
+      "theme": "Maladies et diagnostics",
       "added": "2026-12-09",
       "ex": [
         [
@@ -945,7 +945,7 @@
       "tr": "tofaot levay",
       "fr": "effets secondaires, effets indésirables",
       "note": "f. pl. ; sing. תּוֹפָעַת לְוַאי ; racine י-פ-ע (apparaître)",
-      "theme": null,
+      "theme": "Soignants, patients, traitements",
       "added": "2026-12-09",
       "ex": [
         [
@@ -966,7 +966,7 @@
       "tr": "or",
       "fr": "peau",
       "note": "m. ; pl. rare עוֹרוֹת",
-      "theme": null,
+      "theme": "Organes et anatomie",
       "added": "2026-12-10",
       "ex": [
         [
@@ -987,7 +987,7 @@
       "tr": "rofe mishpakha",
       "fr": "médecin de famille (généraliste)",
       "note": "f. רוֹפְאַת מִשְׁפָּחָה ; la spécialité : רְפוּאַת הַמִּשְׁפָּחָה",
-      "theme": null,
+      "theme": "Système de santé israélien",
       "added": "2026-12-10",
       "ex": [
         [
@@ -999,6 +999,48 @@
           "מֻמְחֶה בִּרְפוּאַת הַמִּשְׁפָּחָה",
           "mumkhe bi-refuat ha-mishpakha",
           "spécialiste en médecine de famille (titre officiel)"
+        ]
+      ]
+    },
+    {
+      "id": "astma",
+      "he": "אַסְתְּמָה",
+      "tr": "astma",
+      "fr": "asthme",
+      "note": "f. ; mot d'emprunt, pas de racine",
+      "theme": "Maladies et diagnostics",
+      "added": "2026-12-11",
+      "ex": [
+        [
+          "הֶתְקֵף אַסְתְּמָה",
+          "hetkef astma",
+          "crise d'asthme"
+        ],
+        [
+          "מַשְׁאֵף לְפִי הַצֹּרֶךְ",
+          "mashef lefi ha-tsorekh",
+          "inhalateur à la demande"
+        ]
+      ]
+    },
+    {
+      "id": "tiftakh-et-ha-pe",
+      "he": "תִּפְתַּח / תִּפְתְּחִי אֶת הַפֶּה",
+      "tr": "tiftakh / tiftekhi et ha-pe",
+      "fr": "ouvrez la bouche (m. / f.)",
+      "note": "racine פ-ת-ח, futur pa'al à valeur d'injonction",
+      "theme": "En consultation",
+      "added": "2026-12-11",
+      "ex": [
+        [
+          "תַּגִּיד / תַּגִּידִי אָה",
+          "tagid / tagidi a",
+          "dites « Aaah » (m. / f.)"
+        ],
+        [
+          "תּוֹצִיא / תּוֹצִיאִי אֶת הַלָּשׁוֹן",
+          "totsi / totsi'i et ha-lashon",
+          "tirez la langue (m. / f.)"
         ]
       ]
     }
@@ -1178,6 +1220,16 @@
         "הַמְּטֻפֶּלֶת סִפְּרָה שֶׁהִיא מְעַשֶּׁנֶת מִגִּיל 20 : elle a dit qu'elle fumait depuis l'âge de 20 ans (et fume toujours). Avec עִשְּׁנָה, on comprend qu'elle avait fumé, donc qu'elle a arrêté.",
         "הוּא אָמַר שֶׁיַּגִּיעַ לְבִקֹּרֶת : il a dit qu'il viendrait au contrôle. Question indirecte : אִם (à l'écrit הַאִם), jamais שֶׁ — הִיא שָׁאֲלָה אִם הַתְּרוּפָה תַּשְׁפִּיעַ עַל הַהֵרָיוֹן."
       ]
+    },
+    {
+      "id": "holekh-ve",
+      "title": "הוֹלֵךְ וּ־ + participe : évolution progressive",
+      "added": "2026-12-11",
+      "body": [
+        "Pour une évolution graduelle (« de plus en plus ») : הוֹלֵךְ + וְ־ + participe, les deux accordés au sujet. הַכְּאֵב הוֹלֵךְ וּמַחְמִיר : la douleur s'aggrave progressivement.",
+        "Féminin et pluriel : הַפְּרִיחָה הוֹלֶכֶת וּמִתְפַּשֶּׁטֶת (l'éruption s'étend peu à peu) ; הַהֶתְקֵפִים הוֹלְכִים וְנַעֲשִׂים תְּכוּפִים יוֹתֵר (les crises sont de plus en plus fréquentes).",
+        "Au passé, style compte-rendu : מַצָּבוֹ הָלַךְ וְהִשְׁתַּפֵּר (son état s'est progressivement amélioré). Le ו devient וּ devant ב, מ, פ et devant shva : וּמַחְמִיר, et non ~~וְמַחְמִיר~~."
+      ]
     }
   ],
   "lessons": [
@@ -1292,6 +1344,14 @@
         "rofe-mishpakha"
       ],
       "grammar": "discours-indirect"
+    },
+    {
+      "date": "2026-12-11",
+      "words": [
+        "astma",
+        "tiftakh-et-ha-pe"
+      ],
+      "grammar": "holekh-ve"
     }
   ],
   "quizzes": [
@@ -1700,6 +1760,143 @@
           "a": 0,
           "r": true,
           "x": "לָךְ (f.) et non לְךָ (m.) ; אַלֶּרְגְּיָה se construit avec לְ־."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "questions": [
+        {
+          "k": "QCM hébreu → français",
+          "p": "Que signifie :",
+          "he": "אִי סְפִיקַת לֵב",
+          "o": [
+            "insuffisance cardiaque",
+            "infarctus du myocarde",
+            "trouble du rythme cardiaque",
+            "hypertension artérielle"
+          ],
+          "a": 0,
+          "x": "אִי = non-, absence ; סְפִיקָה = suffisance (smikhout : סְפִיקַת). Infarctus = אֹטֶם שְׁרִיר הַלֵּב."
+        },
+        {
+          "k": "QCM français → hébreu",
+          "p": "Comment dit-on « effets secondaires » ?",
+          "o": [
+            "תּוֹפָעוֹת לְוַאי",
+            "תְּגוּבָה אַלֶּרְגִּית",
+            "מִנּוּן יֶתֶר",
+            "הוֹרָאוֹת שִׁמּוּשׁ"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "תּוֹפָעוֹת לְוַאי, littéralement « phénomènes d'accompagnement ». Les autres : réaction allergique, surdosage, mode d'emploi."
+        },
+        {
+          "k": "Compléter la smikhout",
+          "p": "Numération formule sanguine :",
+          "he": "___ דָּם",
+          "o": [
+            "סְפִירַת",
+            "סְפִירָה",
+            "סְפִירוֹת",
+            "הַסְּפִירָה"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "À l'état construit, le ־ָה final devient ־ַת : סְפִירָה → סְפִירַת דָּם. L'article ne se met jamais sur le premier terme."
+        },
+        {
+          "k": "Rection verbale",
+          "p": "« Le patient souffre de maux de tête » :",
+          "he": "הַמְּטֻפָּל סוֹבֵל ___ כְּאֵבֵי רֹאשׁ",
+          "o": [
+            "מִ־",
+            "עַל",
+            "בְּ־",
+            "אֶת"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "סוֹבֵל מִ־ : souffrir de. En revanche מִתְלוֹנֵן עַל = se plaindre de."
+        },
+        {
+          "k": "Repérer la phrase correcte",
+          "p": "« L'éruption s'étend progressivement » :",
+          "o": [
+            "הַפְּרִיחָה הוֹלֶכֶת וּמִתְפַּשֶּׁטֶת",
+            "הַפְּרִיחָה הוֹלֵךְ וּמִתְפַּשֶּׁטֶת",
+            "הַפְּרִיחָה הוֹלֶכֶת וּמִתְפַּשֵּׁט",
+            "הַפְּרִיחָה הוֹלְכִים וּמִתְפַּשְּׁטִים"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "Dans הוֹלֵךְ וּ־ + participe, les deux formes s'accordent avec le sujet : פְּרִיחָה est féminin → הוֹלֶכֶת וּמִתְפַּשֶּׁטֶת."
+        },
+        {
+          "k": "Discours indirect",
+          "p": "« Il a dit qu'il avait de la fièvre » (au moment où il parlait) :",
+          "he": "הוּא אָמַר שֶׁ___ לוֹ חֹם",
+          "o": [
+            "יֵשׁ",
+            "הָיָה",
+            "יִהְיֶה",
+            "הָיְתָה"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "Pas de concordance des temps : on garde le temps du discours direct (« j'ai de la fièvre » → יֵשׁ). הָיָה voudrait dire qu'il en avait avant."
+        },
+        {
+          "k": "QCM hébreu → français",
+          "p": "Que signifie :",
+          "he": "הֶתְקֵף אַסְתְּמָה",
+          "o": [
+            "crise d'asthme",
+            "asthme chronique",
+            "inhalateur pour l'asthme",
+            "bronchite asthmatiforme"
+          ],
+          "a": 0,
+          "x": "הֶתְקֵף = crise, accès (aussi הֶתְקֵף לֵב = crise cardiaque). L'inhalateur = מַשְׁאֵף."
+        },
+        {
+          "k": "QCM hébreu → français",
+          "p": "Que signifie :",
+          "he": "הִתְחַיְּבוּת",
+          "o": [
+            "engagement de prise en charge",
+            "lettre d'adressage",
+            "ordonnance",
+            "compte-rendu de sortie"
+          ],
+          "a": 0,
+          "x": "הִתְחַיְּבוּת (טֹפֶס 17) : la caisse s'engage à payer. Adressage = הַפְנָיָה, ordonnance = מִרְשָׁם, sortie = מִכְתַּב שִׁחְרוּר."
+        },
+        {
+          "k": "Traduire une phrase de consultation",
+          "p": "« Allongez-vous sur le dos » (à une patiente) :",
+          "o": [
+            "תִּשְׁכְּבִי עַל הַגַּב",
+            "תִּשְׁכַּב עַל הַגַּב",
+            "תִּשְׁכְּבִי עַל הַבֶּטֶן",
+            "תִּשְׁכְּבוּ עַל הַגַּב"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "Futur 2e pers. fém. sing. : תִּשְׁכְּבִי. עַל הַבֶּטֶן = sur le ventre ; תִּשְׁכְּבוּ = pluriel."
+        },
+        {
+          "k": "Abréviations",
+          "p": "Dans un compte-rendu, ל״ד signifie :",
+          "o": [
+            "tension artérielle",
+            "fréquence cardiaque",
+            "température",
+            "saturation en oxygène"
+          ],
+          "a": 0,
+          "x": "ל״ד = לַחַץ דָּם. Fréquence cardiaque = דֹּפֶק, saturation = סָטוּרַצְיָה."
         }
       ]
     }
