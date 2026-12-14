@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "themes": [
     "Organes et anatomie",
     "Symptômes",
@@ -1043,6 +1043,48 @@
           "tirez la langue (m. / f.)"
         ]
       ]
+    },
+    {
+      "id": "tarbit",
+      "he": "תַּרְבִּית",
+      "tr": "tarbit",
+      "fr": "culture (bactériologique)",
+      "note": "n.f., pl. תַּרְבִּיּוֹת ; racine ר-ב-ה (multiplier) ; ne pas confondre avec תַּרְבּוּת (culture, civilisation)",
+      "theme": null,
+      "added": "2026-12-14",
+      "ex": [
+        [
+          "לִשְׁלֹחַ תַּרְבִּית שֶׁתֶן",
+          "lishloah tarbit sheten",
+          "envoyer un ECBU (culture d'urine)"
+        ],
+        [
+          "תַּרְבִּיּוֹת דָּם חִיּוּבִיּוֹת",
+          "tarbiyot dam hiyuviyot",
+          "hémocultures positives"
+        ]
+      ]
+    },
+    {
+      "id": "nefihut",
+      "he": "נְפִיחוּת",
+      "tr": "nefihut",
+      "fr": "gonflement, enflure",
+      "note": "n.f. ; racine נ-פ-ח (gonfler) ; terme technique : בַּצֶּקֶת (œdème)",
+      "theme": null,
+      "added": "2026-12-14",
+      "ex": [
+        [
+          "יֵשׁ לְךָ נְפִיחוּת בָּרַגְלַיִם?",
+          "yesh lekha nefihut ba-raglayim?",
+          "avez-vous les jambes gonflées ?"
+        ],
+        [
+          "נְפִיחוּת וְאֹדֶם בַּמִּפְרָק",
+          "nefihut ve-odem ba-mifrak",
+          "gonflement et rougeur de l'articulation"
+        ]
+      ]
     }
   ],
   "grammar": [
@@ -1230,6 +1272,16 @@
         "Féminin et pluriel : הַפְּרִיחָה הוֹלֶכֶת וּמִתְפַּשֶּׁטֶת (l'éruption s'étend peu à peu) ; הַהֶתְקֵפִים הוֹלְכִים וְנַעֲשִׂים תְּכוּפִים יוֹתֵר (les crises sont de plus en plus fréquentes).",
         "Au passé, style compte-rendu : מַצָּבוֹ הָלַךְ וְהִשְׁתַּפֵּר (son état s'est progressivement amélioré). Le ו devient וּ devant ב, מ, פ et devant shva : וּמַחְמִיר, et non ~~וְמַחְמִיר~~."
       ]
+    },
+    {
+      "id": "modalite-impersonnelle",
+      "title": "Modalité impersonnelle : יֵשׁ לְ־, אֵין לְ־, מוּמְלָץ לְ־",
+      "added": "2026-12-14",
+      "body": [
+        "Dans les recommandations d'un מִכְתַּב שִׁחְרוּר, on ne s'adresse pas au patient : יֵשׁ לְ־ + infinitif (il faut), אֵין לְ־ + infinitif (il ne faut pas), מוּמְלָץ לְ־ (il est recommandé). Sujet implicite, aucun accord en genre ni en nombre.",
+        "יֵשׁ לְהַמְשִׁיךְ טִפּוּל אַנְטִיבְּיוֹטִי 7 יָמִים (poursuivre l'antibiothérapie 7 jours) ; אֵין לִנְהֹג 24 שָׁעוֹת (ne pas conduire pendant 24 h) ; מוּמְלָץ לַחֲזֹר לְבִקֹּרֶת אֵצֶל רוֹפֵא הַמִּשְׁפָּחָה (contrôle conseillé chez le médecin de famille).",
+        "La négation est אֵין לְ־, jamais ~~לֹא יֵשׁ לְ־~~. À l'oral, on dit plutôt צָרִיךְ / אָסוּר : אָסוּר לִנְהֹג הַיּוֹם."
+      ]
     }
   ],
   "lessons": [
@@ -1352,6 +1404,14 @@
         "tiftakh-et-ha-pe"
       ],
       "grammar": "holekh-ve"
+    },
+    {
+      "date": "2026-12-14",
+      "words": [
+        "tarbit",
+        "nefihut"
+      ],
+      "grammar": "modalite-impersonnelle"
     }
   ],
   "quizzes": [
