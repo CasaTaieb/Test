@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "themes": [
     "Organes et anatomie",
     "Symptômes",
@@ -1085,6 +1085,48 @@
           "gonflement et rougeur de l'articulation"
         ]
       ]
+    },
+    {
+      "id": "mei",
+      "he": "מְעִי",
+      "tr": "me'i",
+      "fr": "intestin",
+      "note": "n.m. ; pl. מֵעַיִם (me'ayim), les intestins",
+      "theme": null,
+      "added": "2026-12-15",
+      "ex": [
+        [
+          "מְעִי גַּס / מְעִי דַּק",
+          "me'i gas / me'i dak",
+          "côlon / intestin grêle"
+        ],
+        [
+          "חֲסִימַת מְעִי",
+          "hasimat me'i",
+          "occlusion intestinale"
+        ]
+      ]
+    },
+    {
+      "id": "mishkha",
+      "he": "מִשְׁחָה",
+      "tr": "mishkha",
+      "fr": "pommade, crème",
+      "note": "n.f. ; pl. מְשָׁחוֹת ; racine מ-שׁ-ח (oindre)",
+      "theme": null,
+      "added": "2026-12-15",
+      "ex": [
+        [
+          "לִמְרֹחַ אֶת הַמִּשְׁחָה פַּעֲמַיִם בְּיוֹם",
+          "limroah et ha-mishkha pa'amayim be-yom",
+          "appliquer la pommade deux fois par jour"
+        ],
+        [
+          "מִשְׁחָה אַנְטִיבְּיוֹטִית",
+          "mishkha antibiyotit",
+          "pommade antibiotique"
+        ]
+      ]
     }
   ],
   "grammar": [
@@ -1282,6 +1324,16 @@
         "יֵשׁ לְהַמְשִׁיךְ טִפּוּל אַנְטִיבְּיוֹטִי 7 יָמִים (poursuivre l'antibiothérapie 7 jours) ; אֵין לִנְהֹג 24 שָׁעוֹת (ne pas conduire pendant 24 h) ; מוּמְלָץ לַחֲזֹר לְבִקֹּרֶת אֵצֶל רוֹפֵא הַמִּשְׁפָּחָה (contrôle conseillé chez le médecin de famille).",
         "La négation est אֵין לְ־, jamais ~~לֹא יֵשׁ לְ־~~. À l'oral, on dit plutôt צָרִיךְ / אָסוּר : אָסוּר לִנְהֹג הַיּוֹם."
       ]
+    },
+    {
+      "id": "pa-ul",
+      "title": "Participe passif pa'ul (בֵּינוֹנִי פָּעוּל) : l'état résultant",
+      "added": "2026-12-15",
+      "body": [
+        "Le pa'ul (schème קָטוּל, f. קְטוּלָה) est le participe passif du pa'al. Il décrit un état acquis, là où le nif'al décrit l'événement : הָעֶצֶם נִשְׁבְּרָה (l'os s'est cassé) → הָעֶצֶם שְׁבוּרָה (l'os est cassé).",
+        "הַתְּרוּפָה אֲסוּרָה בְּהֵרָיוֹן (médicament contre-indiqué pendant la grossesse) ; הַמְּטֻפָּל רָשׁוּם בִּכְלָלִית (le patient est inscrit à Clalit) ; נָשׂוּי, אָב לִשְׁנַיִם (marié, père de deux enfants : début classique d'anamnèse).",
+        "Il s'accorde comme un adjectif. Ne pas confondre avec le passif pu'al/huf'al (מְטֻפָּל, מֻכָּר), qui sert pour les autres binyanim."
+      ]
     }
   ],
   "lessons": [
@@ -1412,6 +1464,14 @@
         "nefihut"
       ],
       "grammar": "modalite-impersonnelle"
+    },
+    {
+      "date": "2026-12-15",
+      "words": [
+        "mei",
+        "mishkha"
+      ],
+      "grammar": "pa-ul"
     }
   ],
   "quizzes": [
