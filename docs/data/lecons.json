@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "themes": [
     "Organes et anatomie",
     "Symptômes",
@@ -1127,6 +1127,48 @@
           "pommade antibiotique"
         ]
       ]
+    },
+    {
+      "id": "dikaon",
+      "he": "דִּכָּאוֹן",
+      "tr": "dikaon",
+      "fr": "dépression",
+      "note": "m. ; racine ד־כ־א (opprimer, abattre)",
+      "theme": null,
+      "added": "2026-12-16",
+      "ex": [
+        [
+          "נוֹגְדֵי דִּכָּאוֹן",
+          "nogdei dikaon",
+          "antidépresseurs"
+        ],
+        [
+          "דִּכָּאוֹן לְאַחַר לֵדָה",
+          "dikaon le-ahar leda",
+          "dépression du post-partum"
+        ]
+      ]
+    },
+    {
+      "id": "ishur-mahala",
+      "he": "אִשּׁוּר מַחֲלָה",
+      "tr": "ishur mahala",
+      "fr": "arrêt maladie (certificat)",
+      "note": "m., pl. אִשּׁוּרֵי מַחֲלָה ; racine א־שׁ־ר ; terme officiel : תְּעוּדַת מַחֲלָה",
+      "theme": null,
+      "added": "2026-12-16",
+      "ex": [
+        [
+          "אֶתֵּן לְךָ אִשּׁוּר מַחֲלָה לִשְׁלוֹשָׁה יָמִים",
+          "eten lekha ishur mahala li-shlosha yamim",
+          "je vous fais un arrêt de trois jours"
+        ],
+        [
+          "אֲנִי צָרִיךְ אִשּׁוּר מַחֲלָה לָעֲבוֹדָה",
+          "ani tsarikh ishur mahala la-avoda",
+          "il me faut un arrêt pour le travail"
+        ]
+      ]
     }
   ],
   "grammar": [
@@ -1334,6 +1376,16 @@
         "הַתְּרוּפָה אֲסוּרָה בְּהֵרָיוֹן (médicament contre-indiqué pendant la grossesse) ; הַמְּטֻפָּל רָשׁוּם בִּכְלָלִית (le patient est inscrit à Clalit) ; נָשׂוּי, אָב לִשְׁנַיִם (marié, père de deux enfants : début classique d'anamnèse).",
         "Il s'accorde comme un adjectif. Ne pas confondre avec le passif pu'al/huf'al (מְטֻפָּל, מֻכָּר), qui sert pour les autres binyanim."
       ]
+    },
+    {
+      "id": "adverbes-maniere",
+      "title": "Adverbes de manière : בְּאֹפֶן + adjectif, בְּ־ + nom, forme en ־ִית",
+      "added": "2026-12-16",
+      "body": [
+        "Le « -ment » français se rend par בְּאֹפֶן + adjectif masc. sing. (écrit, neutre) ou par בְּ־ + nom abstrait (plus idiomatique). L'oral se contente souvent de l'adjectif masc. sing. seul : נוֹשֵׁם עָמֹק, מַרְגִּישׁ טוֹב.",
+        "יֵשׁ לִטֹּל אֶת הַתְּרוּפָה בְּאֹפֶן קָבוּעַ (yesh litol et ha-trufa be-ofen kavua) : prendre le traitement régulièrement ; הַמַּצָּב הִשְׁתַּפֵּר בְּהַדְרָגָה (ha-matsav hishtaper be-hadraga) : l'état s'est amélioré progressivement ; הֻפְנָה בִּדְחִיפוּת (hufna bi-dhifut) : adressé en urgence.",
+        "Adverbes en ־ִית, fréquents dans les comptes-rendus : חֶלְקִית (partiellement), זְמַנִּית (temporairement), סוֹפִית (définitivement) : הַכְּאֵב חָלַף חֶלְקִית (ha-keev halaf helkit) : la douleur a partiellement cédé."
+      ]
     }
   ],
   "lessons": [
@@ -1472,6 +1524,14 @@
         "mishkha"
       ],
       "grammar": "pa-ul"
+    },
+    {
+      "date": "2026-12-16",
+      "words": [
+        "dikaon",
+        "ishur-mahala"
+      ],
+      "grammar": "adverbes-maniere"
     }
   ],
   "quizzes": [
