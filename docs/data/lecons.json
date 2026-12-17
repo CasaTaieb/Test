@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "themes": [
     "Organes et anatomie",
     "Symptômes",
@@ -1169,6 +1169,48 @@
           "il me faut un arrêt pour le travail"
         ]
       ]
+    },
+    {
+      "id": "dofek",
+      "he": "דֹּפֶק",
+      "tr": "dofek",
+      "fr": "pouls",
+      "note": "m. ; racine ד־פ־ק (frapper, battre)",
+      "theme": null,
+      "added": "2026-12-17",
+      "ex": [
+        [
+          "הַדֹּפֶק סָדִיר",
+          "ha-dofek sadir",
+          "le pouls est régulier"
+        ],
+        [
+          "דֹּפֶק מָהִיר שֶׁל 120 לְדַקָּה",
+          "dofek mahir shel me'a ve-esrim le-daka",
+          "pouls rapide à 120/min"
+        ]
+      ]
+    },
+    {
+      "id": "garon",
+      "he": "גָּרוֹן",
+      "tr": "garon",
+      "fr": "gorge",
+      "note": "m., pl. גְּרוֹנוֹת",
+      "theme": null,
+      "added": "2026-12-17",
+      "ex": [
+        [
+          "יֵשׁ לִי כְּאֵב גָּרוֹן",
+          "yesh li keev garon",
+          "j'ai mal à la gorge"
+        ],
+        [
+          "נִקַּח מִשְׁטָח גָּרוֹן",
+          "nikakh mishtakh garon",
+          "on va faire un prélèvement de gorge"
+        ]
+      ]
     }
   ],
   "grammar": [
@@ -1386,6 +1428,16 @@
         "יֵשׁ לִטֹּל אֶת הַתְּרוּפָה בְּאֹפֶן קָבוּעַ (yesh litol et ha-trufa be-ofen kavua) : prendre le traitement régulièrement ; הַמַּצָּב הִשְׁתַּפֵּר בְּהַדְרָגָה (ha-matsav hishtaper be-hadraga) : l'état s'est amélioré progressivement ; הֻפְנָה בִּדְחִיפוּת (hufna bi-dhifut) : adressé en urgence.",
         "Adverbes en ־ִית, fréquents dans les comptes-rendus : חֶלְקִית (partiellement), זְמַנִּית (temporairement), סוֹפִית (définitivement) : הַכְּאֵב חָלַף חֶלְקִית (ha-keev halaf helkit) : la douleur a partiellement cédé."
       ]
+    },
+    {
+      "id": "expression-but",
+      "title": "Expression du but : כְּדֵי, כְּדֵי שֶׁ, עַל מְנָת, לְשֵׁם",
+      "added": "2026-12-17",
+      "body": [
+        "Même sujet : כְּדֵי + infinitif (neutre) ou עַל מְנָת + infinitif (écrit, comptes-rendus). Devant un nom : לְשֵׁם + nom. Sujet différent : כְּדֵי שֶׁ + futur (jamais d'infinitif).",
+        "הֻפְנָה לְחַדַר מִיּוּן לְשֵׁם הֶמְשֵׁךְ בֵּרוּר (hufna le-hadar miyun le-shem hemshekh berur) : adressé aux urgences pour suite du bilan ; יֵשׁ לְהַמְשִׁיךְ אַנְטִיבְּיוֹטִיקָה עַל מְנָת לִמְנֹעַ הִשָּׁנוּת (yesh lehamshikh antibiyotika al menat limnoa hishanut) : poursuivre l'antibiotique pour éviter une récidive.",
+        "קַח אֶת הַתְּרוּפָה עִם אֹכֶל, כְּדֵי שֶׁלֹּא תִּכְאַב לְךָ הַבֶּטֶן (kakh et ha-trufa im okhel, kedei she-lo tikhav lekha ha-beten) : avec le repas, pour ne pas avoir mal au ventre. Sujet = הַבֶּטֶן (fém.) → תִּכְאַב, pas ~~יִכְאַב~~."
+      ]
     }
   ],
   "lessons": [
@@ -1532,6 +1584,14 @@
         "ishur-mahala"
       ],
       "grammar": "adverbes-maniere"
+    },
+    {
+      "date": "2026-12-17",
+      "words": [
+        "dofek",
+        "garon"
+      ],
+      "grammar": "expression-but"
     }
   ],
   "quizzes": [
