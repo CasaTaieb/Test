@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "themes": [
     "Organes et anatomie",
     "Symptômes",
@@ -1050,7 +1050,7 @@
       "tr": "tarbit",
       "fr": "culture (bactériologique)",
       "note": "n.f., pl. תַּרְבִּיּוֹת ; racine ר-ב-ה (multiplier) ; ne pas confondre avec תַּרְבּוּת (culture, civilisation)",
-      "theme": null,
+      "theme": "Examens",
       "added": "2026-12-14",
       "ex": [
         [
@@ -1071,7 +1071,7 @@
       "tr": "nefihut",
       "fr": "gonflement, enflure",
       "note": "n.f. ; racine נ-פ-ח (gonfler) ; terme technique : בַּצֶּקֶת (œdème)",
-      "theme": null,
+      "theme": "Symptômes",
       "added": "2026-12-14",
       "ex": [
         [
@@ -1092,7 +1092,7 @@
       "tr": "me'i",
       "fr": "intestin",
       "note": "n.m. ; pl. מֵעַיִם (me'ayim), les intestins",
-      "theme": null,
+      "theme": "Organes et anatomie",
       "added": "2026-12-15",
       "ex": [
         [
@@ -1113,7 +1113,7 @@
       "tr": "mishkha",
       "fr": "pommade, crème",
       "note": "n.f. ; pl. מְשָׁחוֹת ; racine מ-שׁ-ח (oindre)",
-      "theme": null,
+      "theme": "Soignants, patients, traitements",
       "added": "2026-12-15",
       "ex": [
         [
@@ -1134,7 +1134,7 @@
       "tr": "dikaon",
       "fr": "dépression",
       "note": "m. ; racine ד־כ־א (opprimer, abattre)",
-      "theme": null,
+      "theme": "Maladies et diagnostics",
       "added": "2026-12-16",
       "ex": [
         [
@@ -1155,7 +1155,7 @@
       "tr": "ishur mahala",
       "fr": "arrêt maladie (certificat)",
       "note": "m., pl. אִשּׁוּרֵי מַחֲלָה ; racine א־שׁ־ר ; terme officiel : תְּעוּדַת מַחֲלָה",
-      "theme": null,
+      "theme": "Système de santé israélien",
       "added": "2026-12-16",
       "ex": [
         [
@@ -1176,7 +1176,7 @@
       "tr": "dofek",
       "fr": "pouls",
       "note": "m. ; racine ד־פ־ק (frapper, battre)",
-      "theme": null,
+      "theme": "Examens",
       "added": "2026-12-17",
       "ex": [
         [
@@ -1197,7 +1197,7 @@
       "tr": "garon",
       "fr": "gorge",
       "note": "m., pl. גְּרוֹנוֹת",
-      "theme": null,
+      "theme": "Organes et anatomie",
       "added": "2026-12-17",
       "ex": [
         [
@@ -1209,6 +1209,48 @@
           "נִקַּח מִשְׁטָח גָּרוֹן",
           "nikakh mishtakh garon",
           "on va faire un prélèvement de gorge"
+        ]
+      ]
+    },
+    {
+      "id": "shever",
+      "he": "שֶׁבֶר",
+      "tr": "shever",
+      "fr": "fracture",
+      "note": "m., pl. שְׁבָרִים ; racine שׁ־ב־ר (casser)",
+      "theme": "Maladies et diagnostics",
+      "added": "2026-12-18",
+      "ex": [
+        [
+          "חֲשַׁד לְשֶׁבֶר בְּפֶרֶק כַּף הַיָּד",
+          "hashad le-shever be-perek kaf ha-yad",
+          "suspicion de fracture du poignet"
+        ],
+        [
+          "לְלֹא עֵדוּת לְשֶׁבֶר",
+          "lelo edut le-shever",
+          "pas de fracture visible (compte-rendu de radio)"
+        ]
+      ]
+    },
+    {
+      "id": "trufot-kvuot",
+      "he": "אַתָּה לוֹקֵחַ / אַתְּ לוֹקַחַת תְּרוּפוֹת קְבוּעוֹת?",
+      "tr": "ata lokeakh / at lokakhat trufot kvuot?",
+      "fr": "vous avez un traitement de fond ? (m. / f.)",
+      "note": "תְּרוּפוֹת קְבוּעוֹת = traitement chronique ; racine ל־ק־ח",
+      "theme": "En consultation",
+      "added": "2026-12-18",
+      "ex": [
+        [
+          "אֵילוּ תְּרוּפוֹת אַתָּה לוֹקֵחַ?",
+          "eilu trufot ata lokeakh?",
+          "quels médicaments prenez-vous ?"
+        ],
+        [
+          "לְלֹא תְּרוּפוֹת קְבוּעוֹת",
+          "lelo trufot kvuot",
+          "sans traitement chronique (dossier)"
         ]
       ]
     }
@@ -1438,6 +1480,16 @@
         "הֻפְנָה לְחַדַר מִיּוּן לְשֵׁם הֶמְשֵׁךְ בֵּרוּר (hufna le-hadar miyun le-shem hemshekh berur) : adressé aux urgences pour suite du bilan ; יֵשׁ לְהַמְשִׁיךְ אַנְטִיבְּיוֹטִיקָה עַל מְנָת לִמְנֹעַ הִשָּׁנוּת (yesh lehamshikh antibiyotika al menat limnoa hishanut) : poursuivre l'antibiotique pour éviter une récidive.",
         "קַח אֶת הַתְּרוּפָה עִם אֹכֶל, כְּדֵי שֶׁלֹּא תִּכְאַב לְךָ הַבֶּטֶן (kakh et ha-trufa im okhel, kedei she-lo tikhav lekha ha-beten) : avec le repas, pour ne pas avoir mal au ventre. Sujet = הַבֶּטֶן (fém.) → תִּכְאַב, pas ~~יִכְאַב~~."
       ]
+    },
+    {
+      "id": "subordonnees-temporelles",
+      "title": "Subordonnées temporelles : כְּשֶׁ / כַּאֲשֶׁר, לִפְנֵי שֶׁ, לְאַחַר שֶׁ, טֶרֶם",
+      "added": "2026-12-18",
+      "body": [
+        "Oral → écrit : כְּשֶׁ → כַּאֲשֶׁר ; אַחֲרֵי שֶׁ → לְאַחַר שֶׁ ; לִפְנֵי שֶׁ → בְּטֶרֶם. Toujours suivis d'un verbe conjugué, au temps réel de l'action (futur pour ce qui est à venir).",
+        "לְאַחַר שֶׁנִּשְׁלַל שֶׁבֶר, שֻׁחְרַר לְבֵיתוֹ (le-akhar she-nishlal shever, shuhrar le-veito) : après exclusion d'une fracture, retour à domicile ; קַח אֶת הַכַּדּוּר לִפְנֵי שֶׁתֵּלֵךְ לִישֹׁן (kakh et ha-kadur lifnei she-telekh lishon) : prenez le comprimé avant d'aller dormir.",
+        "טֶרֶם + passé = « pas encore » (écrit) : הַמְּטֻפָּל טֶרֶם נִבְדַּק עַל יְדֵי אוֹרְתּוֹפֵּד (ha-metupal terem nivdak al yedei ortoped) : pas encore vu par l'orthopédiste. Ne pas confondre avec בְּטֶרֶם = avant que."
+      ]
     }
   ],
   "lessons": [
@@ -1592,6 +1644,14 @@
         "garon"
       ],
       "grammar": "expression-but"
+    },
+    {
+      "date": "2026-12-18",
+      "words": [
+        "shever",
+        "trufot-kvuot"
+      ],
+      "grammar": "subordonnees-temporelles"
     }
   ],
   "quizzes": [
@@ -2137,6 +2197,143 @@
           ],
           "a": 0,
           "x": "ל״ד = לַחַץ דָּם. Fréquence cardiaque = דֹּפֶק, saturation = סָטוּרַצְיָה."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "questions": [
+        {
+          "k": "QCM hébreu → français",
+          "p": "Que signifie :",
+          "he": "תַּרְבִּיּוֹת דָּם חִיּוּבִיּוֹת",
+          "o": [
+            "hémocultures positives",
+            "hémocultures négatives",
+            "numération sanguine anormale",
+            "culture d'urine positive"
+          ],
+          "a": 0,
+          "x": "תַּרְבִּית = culture (racine ר־ב־ה), pl. תַּרְבִּיּוֹת. Culture d'urine = תַּרְבִּית שֶׁתֶן ; NFS = סְפִירַת דָּם."
+        },
+        {
+          "k": "QCM français → hébreu",
+          "p": "Comment dit-on « arrêt maladie » ?",
+          "o": [
+            "אִשּׁוּר מַחֲלָה",
+            "מִכְתַּב שִׁחְרוּר",
+            "הַפְנָיָה",
+            "הִתְחַיְּבוּת"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "אִשּׁוּר מַחֲלָה (officiel : תְּעוּדַת מַחֲלָה). Les autres : compte-rendu de sortie, adressage, engagement de prise en charge."
+        },
+        {
+          "k": "Compléter la smikhout",
+          "p": "Occlusion intestinale :",
+          "he": "___ מְעִי",
+          "o": [
+            "חֲסִימַת",
+            "חֲסִימָה",
+            "הַחֲסִימָה",
+            "חֲסִימוֹת"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "À l'état construit, ־ָה devient ־ַת : חֲסִימָה → חֲסִימַת מְעִי. Jamais d'article sur le premier terme."
+        },
+        {
+          "k": "Repérer la phrase correcte",
+          "p": "« Le médicament est contre-indiqué pendant la grossesse » :",
+          "o": [
+            "הַתְּרוּפָה אֲסוּרָה בְּהֵרָיוֹן",
+            "הַתְּרוּפָה אָסוּר בְּהֵרָיוֹן",
+            "הַתְּרוּפָה אֲסוּרוֹת בְּהֵרָיוֹן",
+            "הַתְּרוּפָה אֲסוּרִים בְּהֵרָיוֹן"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "Le pa'ul s'accorde comme un adjectif : תְּרוּפָה est f. sing. → אֲסוּרָה."
+        },
+        {
+          "k": "Style compte-rendu",
+          "p": "« Ne pas conduire pendant 24 h » (recommandation impersonnelle) :",
+          "o": [
+            "אֵין לִנְהֹג 24 שָׁעוֹת",
+            "לֹא יֵשׁ לִנְהֹג 24 שָׁעוֹת",
+            "יֵשׁ לֹא לִנְהֹג 24 שָׁעוֹת",
+            "אֵין נוֹהֵג 24 שָׁעוֹת"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "La négation de יֵשׁ לְ־ + infinitif est אֵין לְ־ + infinitif, jamais לֹא יֵשׁ."
+        },
+        {
+          "k": "Compléter",
+          "p": "« Pour ne pas avoir mal au ventre » :",
+          "he": "כְּדֵי שֶׁלֹּא ___ לְךָ הַבֶּטֶן",
+          "o": [
+            "תִּכְאַב",
+            "יִכְאַב",
+            "לִכְאֹב",
+            "כּוֹאֵב"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "Sujet différent → כְּדֵי שֶׁ + futur. Le sujet est הַבֶּטֶן (fém.) → תִּכְאַב."
+        },
+        {
+          "k": "QCM hébreu → français",
+          "p": "Dans un compte-rendu de radio :",
+          "he": "לְלֹא עֵדוּת לְשֶׁבֶר",
+          "o": [
+            "pas de fracture visible",
+            "suspicion de fracture",
+            "fracture déplacée",
+            "fracture ancienne consolidée"
+          ],
+          "a": 0,
+          "x": "לְלֹא = sans ; עֵדוּת = témoignage, signe. Suspicion de fracture = חֲשַׁד לְשֶׁבֶר."
+        },
+        {
+          "k": "QCM français → hébreu",
+          "p": "Comment dit-on « constipation » ?",
+          "o": [
+            "עֲצִירוּת",
+            "שִׁלְשׁוּל",
+            "בְּחִילָה",
+            "נְפִיחוּת"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "עֲצִירוּת (racine ע־צ־ר, arrêter). Les autres : diarrhée, nausée, gonflement."
+        },
+        {
+          "k": "Traduire une phrase de consultation",
+          "p": "« Qu'est-ce qui vous amène aujourd'hui ? » (à un homme) :",
+          "o": [
+            "מַה הֵבִיא אוֹתְךָ הַיּוֹם?",
+            "מָה הֵבֵאתָ הַיּוֹם?",
+            "מִי הֵבִיא אוֹתְךָ הַיּוֹם?",
+            "לָמָּה בָּאתָ אֶתְמוֹל?"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "Sujet = מַה (« quoi »), verbe הֵבִיא au hif'il (amener). מָה הֵבֵאתָ = qu'as-tu apporté ?"
+        },
+        {
+          "k": "QCM hébreu → français",
+          "p": "Que signifie :",
+          "he": "בַּלּוּטַת הַתְּרִיס",
+          "o": [
+            "glande thyroïde",
+            "glande surrénale",
+            "hypophyse",
+            "glande parotide"
+          ],
+          "a": 0,
+          "x": "תְּרִיס = bouclier : la « glande bouclier ». Surrénale = בַּלּוּטַת הָאַדְרֶנָל."
         }
       ]
     }
