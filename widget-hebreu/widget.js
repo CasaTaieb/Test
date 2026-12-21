@@ -1,13 +1,14 @@
-// La garde : un quiz d'hébreu médical. 10 patients, 3 vies, 4 niveaux par mot. Les mots viennent de la webapp (docs/data/lecons.json).
+// La garde : un quiz d'hébreu médical. 10 patients, 3 vies, 4 niveaux par carte (mot ou expression). Les cartes viennent de la webapp (docs/data/lecons.json).
+// Une nouvelle carte arrive au niveau 4. Juste : elle attend 3, 7, 16 puis 35 jours. Ratée : elle descend d'un niveau, revient dans la garde, puis le lendemain.
 const SRC = "https://raw.githubusercontent.com/CasaTaieb/Test/main/docs/data/lecons.json";
 const APP = "https://casataieb.github.io/Test/";
-const SHIFT = 10, LIVES = 3, START = 2;
+const SHIFT = 10, LIVES = 3, START = 4;
 const LEVELS = ["", "Externe", "Interne", "Chef", "Professeur"];   // 1: avec translittération. 2: sans. 3: sans voyelles. 4: français vers hébreu
-const WAIT = [0, 3, 8, 14, 30];   // dans combien de questions un mot revient, selon son niveau
+const GAP = [3, 7, 16, 35];   // jours avant de revoir une carte sue au niveau 4
 
 // L'orthographe courante sans voyelles, quand il ne suffit pas d'enlever les points.
 const PLAIN = { rosh: "ראש", "eifo-koev": "איפה כואב לך?", reot: "ריאות", hom: "חום", "kotser-neshima": "קוצר נשימה", sharharoret: "סחרחורת", shiul: "שיעול", metupal: "מטופל", tinshom: "תנשום עמוק", "kupat-holim": "קופת חולים", tsilum: "צילום", keva: "קיבה", hisun: "חיסון", ishun: "עישון", nituah: "ניתוח", hithayvut: "התחייבות", ilafon: "עילפון", "tofaot-levay": "תופעות לוואי", "balutat-ha-tris": "בלוטת התריס", "hadar-miyun": "חדר מיון", kilya: "כליה", sukeret: "סוכרת", "sal-ha-briut": "סל הבריאות", trufa: "תרופה", antibiyotika: "אנטיביוטיקה" };
-const SHORT = { "mahalot-reka": "antécédents", hithayvut: "prise en charge", "amud-shidra": "colonne vertébrale", "sfirat-dam": "numération sanguine", "kupat-holim": "caisse maladie" };
+const SHORT = { "yeter-lahats-dam": "hypertension", "mahalot-reka": "antécédents", hithayvut: "prise en charge", "amud-shidra": "colonne vertébrale", "sfirat-dam": "numération sanguine", "kupat-holim": "caisse maladie" };
 const THEME = { tarbit: "Examens", nefihut: "Symptômes", mei: "Organes et anatomie", mishkha: "Soignants, patients, traitements" };
 const TWINS = [["hole", "metupal"], ["alergya", "regishut-litrufot"]];   // trop proches pour être proposés ensemble
 
@@ -53,37 +54,48 @@ function wordsOf(data, today) {
 }
 
 const lexicon = () => storage.get("words", []);   // la liste vient de load(), l'état ne garde que les niveaux
-
-// 3 mauvaises réponses : même thème, mots qui se ressemblent, longueur proche. La plus dure d'abord.
-function decoys(all, it, hard) {
-  const asks = /\?$/.test(it.fr), out = [];
-  const near = all.filter(o => o.fr !== it.fr && o.plain !== it.plain && !twins(o.id, it.id)).map(o => ({ o, v: (o.th === it.th ? 1 : 0) + (/\?$/.test(o.fr) === asks ? 1 : 0) + (hard ? 1.6 : 0.5) * alike(bare(o.plain), bare(it.plain)) - Math.abs(o.fr.length - it.fr.length) / 25 + Math.random() * 0.8 })).sort((a, b) => b.v - a.v);
-  for (const { o } of near) if (out.length < 3 && !out.some(x => x.fr === o.fr || x.plain === o.plain || twins(x.id, o.id))) out.push(o);
+// Les cartes : chaque mot, suivi de ses expressions. Deux cartes n'ont jamais le même texte.
+function cardsOf(words) {
+  const used = new Set(words.flatMap(v => [bare(v.he), v.fr])), out = [];
+  for (const v of words) {
+    out.push({ ...v, ex: undefined, x: false, root: v.id });
+    for (const [he, tr, fr] of v.ex) if (!used.has(bare(he)) && !used.has(fr)) { used.add(bare(he)); used.add(fr); out.push({ id: v.id + "#" + tr, he, tr, fr, plain: safe(he) ? bare(he) : he, th: v.th, x: true, root: v.id }); }
+  }
   return out;
 }
-function ask(s) {
-  const g = s.g, now = s.asked, last = s.last, seen = v => s.lv[v.id];
-  const words = lexicon();
-  let it, lv, pool = words, grave = g.res.length === SHIFT - 1;
-  if (grave) {   // le 10e patient : une expression, d'abord d'un mot déjà vu
-    pool = words.flatMap(v => v.ex.map(e => ({ id: v.id, he: e[0], tr: e[1], fr: e[2], plain: e[0], th: v.th })));
-    const known = pool.filter(seen), from = known.length ? known : pool;
-    it = from[Math.floor(Math.random() * from.length)]; lv = 2;
-  }
-  if (!it) {
-    grave = false; pool = words;
-    const due = words.filter(v => seen(v) && v.id !== last && seen(v)[1] <= now).sort((a, b) => seen(a)[1] - seen(b)[1]), fresh = words.filter(v => !seen(v) && v.id !== last);
-    const later = words.filter(v => seen(v) && v.id !== last).sort((a, b) => seen(a)[1] - seen(b)[1]);
-    it = due.length && (!fresh.length || Math.random() < 0.6) ? due[0] : fresh.length ? fresh[Math.floor(Math.random() * Math.min(6, fresh.length))] : later[0];
-    if (!it) { g.q = null; return; }
-    lv = seen(it) ? seen(it)[0] : START;
-  }
-  const wrong = decoys(pool, it, lv > 1), order = [it, ...wrong].map((_, k) => k).sort(() => Math.random() - 0.5), opts = {};   // 0 est la bonne réponse
-  order.forEach((k, place) => { const o = [it, ...wrong][k]; opts["abcd"[place]] = { k, plain: o.plain, fr: o.fr }; });
-  s.last = it.id;
-  g.q = { id: it.id, n: now, lv, grave, he: it.he, tr: it.tr, fr: it.fr, plain: it.plain, opts, bad: -1 };
+const rootOf = id => id.split("#")[0], anyOf = list => list[Math.floor(Math.random() * list.length)];
+const step = (lv, up, x) => { const n = Math.min(4, Math.max(1, lv + (up ? 1 : -1))); return x && n === 3 ? (up ? 4 : 2) : n; };   // une expression n'a pas de niveau 3
+const parts = s => bare(s).toLowerCase().split(/[\s'’־]+/).filter(w => w.length > 2 && !["des", "les", "une", "sur"].includes(w));
+const clash = (a, b) => a.root === b.root || parts(a.fr).some(w => parts(b.fr).includes(w)) || parts(a.plain).some(w => parts(b.plain).includes(w));
+
+// 3 mauvaises réponses : d'abord le mot déjà confondu, puis même thème, mots qui se ressemblent, longueur proche.
+function decoys(all, it, hard, mixed, strict) {
+  const dots = bare(it.plain) !== it.plain;   // toutes les réponses avec voyelles, ou toutes sans : sinon la forme trahit la bonne
+  const asks = /\?$/.test(it.fr), out = [];
+  const near = all.filter(o => (dots || bare(o.plain) === o.plain) && o.fr !== it.fr && o.plain !== it.plain && !twins(o.root, it.root) && !(strict && clash(o, it))).map(o => ({ o, v: (o.id === mixed ? 9 : 0) + (o.th === it.th ? 1 : 0) + (o.x === it.x ? 1 : 0) + (/\?$/.test(o.fr) === asks ? 1 : 0) + (hard ? 1.6 : 0.5) * alike(bare(o.plain), bare(it.plain)) - Math.abs(o.fr.length - it.fr.length) / 25 + Math.random() * 0.8 })).sort((a, b) => b.v - a.v);
+  for (const { o } of near) if (out.length < 3 && !out.some(x => x.fr === o.fr || x.plain === o.plain || twins(x.root, o.root))) out.push(o);
+  return out;
 }
-const newShift = s => { s.g = { res: [], lives: LIVES, combo: 0, pts: 0, q: null, over: false }; ask(s); };
+const NONE = { id: "", plain: "Aucun de ces mots", fr: "Aucun de ces mots" };
+function ask(s, today) {
+  const g = s.run, cards = cardsOf(lexicon()), known = c => !!s.lv[c.id], day = c => (s.rv[c.id] || [0, 0])[1], roots = g.log.map(rootOf);
+  const idle = cards.filter(c => !g.log.includes(c.id) && !(g.log.length < 2 && g.prev.includes(c.id))), apart = list => { const far = list.filter(c => !roots.includes(c.root)); return far.length ? far : list; };
+  const due = apart(idle.filter(c => known(c) && day(c) <= today)).sort((a, b) => day(a) - day(b)), fresh = apart(idle.filter(c => !known(c) && (!c.x || s.lv[c.root])));
+  const grave = g.res.length === SHIFT - 1;   // le 10e patient : une expression
+  const retry = cards.find(c => g.again.includes(c.id) && g.log.length - g.log.lastIndexOf(c.id) > 2);   // ratée il y a au moins 2 patients
+  let it = grave ? anyOf([...due, ...fresh].filter(c => c.x)) : retry || (due.length && (!fresh.length || Math.random() < 0.7) ? due[0] : anyOf(fresh.slice(0, 8)));
+  const free = !it;   // rien à revoir aujourd'hui : on joue sans toucher aux niveaux
+  if (free) { const all = apart(idle.length ? idle : cards), ex = all.filter(c => c.x); it = anyOf(grave && ex.length ? ex : all); }
+  if (!it) { g.q = null; return; }
+  const lv = free || !known(it) ? START : it.x && s.lv[it.id][0] === 3 ? 2 : s.lv[it.id][0];
+  const dice = known(it) && lv > 1 && !grave && !free ? Math.random() : 1, none = dice < 0.15;   // « Aucune » : juste 1 fois sur 2 quand elle paraît, et jamais pour une carte nouvelle
+  const wrong = decoys(cards, it, lv > 1, s.mix[it.id], none), all = none ? [NONE, ...wrong] : dice < 0.3 ? [it, NONE, ...wrong.slice(0, 2)] : [it, ...wrong], opts = {};   // 0 est la bonne réponse
+  all.map((_, k) => k).sort(() => Math.random() - 0.5).sort((a, b) => (all[a] === NONE) - (all[b] === NONE)).forEach((k, place) => { opts["abcd"[place]] = { k, id: all[k].id, plain: bare(it.plain) !== it.plain ? all[k].he || all[k].plain : all[k].plain, fr: all[k].fr }; });
+  g.log.push(it.id); s.asked++;
+  g.q = { id: it.id, x: it.x, n: s.asked, lv, grave, free, none, show: false, he: it.he, tr: it.tr, fr: it.fr, plain: it.plain, opts, bad: -1 };
+}
+const newShift = (s, today) => { s.run = { prev: s.run ? s.run.log.slice(-2) : [], res: [], lives: LIVES, combo: 0, pts: 0, q: null, over: false, log: [], again: [], miss: {} }; ask(s, today); };
+const open = q => q.bad >= 0 || q.show;   // la solution est à l'écran
 const times = combo => (combo >= 6 ? 3 : combo >= 3 ? 2 : 1);
 
 // ---------- Les dessins
@@ -109,7 +121,7 @@ const life = (n, font = 13) => HStack({ spacing: 2, label: n + " vies" }, Icon("
 const key = (label, action, args, o = {}) => Button({ action, args }, t(label, 15, "semibold", { color: KEYINK, height: 36, ...WIDE, background: KEY, cornerRadius: 12, ...o }));
 
 // Une question : ce que l'on lit, et ce que l'on touche
-const prompt = q => (q.bad >= 0 ? q.he : q.lv === 4 ? q.fr : q.lv === 3 ? q.plain : q.he);
+const prompt = q => (open(q) ? q.he : q.lv === 4 ? q.fr : q.lv === 3 ? q.plain : q.he);
 const big = (s, top, two, o = {}) => { const n = bare(s).length; return n <= two[0] ? t(s, top, "bold", { accentable: true, minScale: 0.8, ...LEFT, ...o }) : n <= two[1] ? t(s, 20, "bold", { accentable: true, minScale: 0.8, ...LEFT, ...o }) : t(s, 15, "bold", { accentable: true, lineLimit: 2, minScale: 0.8, ...LEFT, ...o }); };
 const choices = q => "abcd".split("").map(c => q.opts[c]).filter(Boolean);
 function answers(q, h, font, few) {
@@ -119,40 +131,45 @@ function answers(q, h, font, few) {
   return VStack({ spacing: 8, margin: OUT }, HStack({ spacing: 8 }, opts.slice(0, 2).map(b)), HStack({ spacing: 8 }, opts.slice(2).map(b)));
 }
 const nextLabel = g => (g.lives <= 0 || g.res.length >= SHIFT ? "Fin de garde" : "Suivant");
-const lesson = (q, ...kids) => Link(APP + "#/mot/" + encodeURIComponent(q.id), ...kids);
+const lesson = (q, ...kids) => Link(APP + "#/mot/" + encodeURIComponent(rootOf(q.id)), ...kids);
 // Après une erreur : la bonne réponse, puis le sens de celle qui a été touchée
 function mended(q, font) {
   const bad = choices(q).find(o => o.k === q.bad), line = (icon, s, weight, color) => HStack({ spacing: 6, align: "top", ...LEFT }, Icon(icon, { font: 17, style: "bold", color }), t(s, font, weight, { lineLimit: 2, lineGap: 0, ...LEFT }));
-  return VStack({ align: "leading", spacing: 4, ...LEFT }, line("check", q.fr, "bold", SUN), bad ? line("x", (bad.fr + bad.plain).length <= 30 ? bad.fr + " = " + bad.plain : q.lv === 4 ? bad.fr : bad.plain, "regular", GRAY) : null);
+  return VStack({ align: "leading", spacing: 4, ...LEFT }, line("check", q.fr, "bold", SUN), bad && bad.id ? line("x", (bad.fr + bad.plain).length <= 30 ? bad.fr + " = " + bad.plain : q.lv === 4 ? bad.fr : bad.plain, "regular", GRAY) : null);
 }
+// Le bilan : les cartes ratées, 3 au plus
+const missed = (g, font, w) => VStack({ align: "leading", spacing: 6, width: w, frameAlign: "leading" }, ["a", "b", "c"].map(k => g.miss[k]).filter(Boolean).map(m => t(m.fr + " = " + m.he, font, "semibold", { minScale: 0.85, ...LEFT })));
 const daysOf = ctx => { const days = new Set(ctx.state.days); return streak(d => days.has(d) || undefined, dayOf(ctx.now, ctx.timeZone)); };
 const healed = g => g.res.filter(Boolean).length;
 const plural = (n, one, many = one + "s") => n + " " + (n > 1 ? many : one);
 
-function levelsBlock(s, w) {   // tous les mots, 1 point chacun : plus il est vif, plus son niveau est haut
+function levelsBlock(s, w) {   // toutes les cartes, 1 point chacune : plus il est vif, plus son niveau est haut
   const n = s.count, seen = Object.values(s.lv).map(v => v[0]).sort((a, b) => b - a).slice(0, n), lv = [...seen, ...Array(n - seen.length).fill(0)], cols = Math.max(17, Math.ceil(n / 5));
   return VStack({ align: "leading", spacing: 12, ...LEFT },
-    t(plural(lv.filter(Boolean).length, "mot vu", "mots vus") + " sur " + n, 15, "semibold"),
-    Dots({ data: lv.map(x => x / 4), columns: cols, gap: 0.3, color: SUN, empty: TRACK, width: w, height: Math.ceil(n / cols) * w / cols, label: "Niveau de chaque mot" }),
+    t(plural(lv.filter(Boolean).length, "carte vue", "cartes vues") + " sur " + n, 15, "semibold"),
+    Dots({ data: lv.map(x => x / 4), columns: cols, gap: 0.3, color: SUN, empty: TRACK, width: w, height: Math.ceil(n / cols) * w / cols, label: "Niveau de chaque carte" }),
     HStack({ spacing: 8, ...WIDE }, [1, 2, 3, 4].map(k => VStack({ align: "leading", spacing: 6, ...LEFT }, t(lv.filter(x => x === k).length, 15, "semibold"), t(LEVELS[k], 13, "regular", { color: GRAY })))));
 }
 
 function small(s, g) {
   const q = g.q;
-  if (g.over) return VStack({ ...root, align: "leading", spacing: 4 }, HStack({ spacing: 8, ...LEFT }, face(g.lives > 0 ? "well" : "ill", 40), t("Garde finie", 13, "semibold")), t(healed(g) + " sur " + g.res.length, 28, "bold", { accentable: true }), Spacer({ minLength: 0 }), VStack({ margin: OUT }, key("Rejouer", "again")));
+  if (g.over) return VStack({ ...root, align: "leading", spacing: 4 }, HStack({ spacing: 8, ...LEFT }, face(g.lives > 0 ? "well" : "ill", 40), t("Garde finie", 13, "semibold")), t(healed(g) + "/" + g.res.length, 28, "bold", { accentable: true }), Spacer({ minLength: 0 }), VStack({ margin: OUT }, key("Rejouer", "again")));
   const long = bare(prompt(q)).length > 9, tr = t(q.tr, 15, "regular", { color: GRAY, minScale: 0.6, ...LEFT }), line = o => t(prompt(q), long ? 15 : 20, "bold", { accentable: true, minScale: 0.7, ...LEFT, ...o });
-  if (q.bad >= 0) return VStack({ ...root, align: "leading", spacing: 5 }, line(), tr, t(q.fr, 13, "bold", { color: SUN, lineLimit: 2, lineGap: 0, minScale: 0.8, ...LEFT }), Spacer({ minLength: 0 }), VStack({ margin: OUT }, key(nextLabel(g), "next")));
+  if (open(q)) return VStack({ ...root, align: "leading", spacing: 5 }, line(), tr, t(q.fr, 13, "bold", { color: SUN, lineLimit: 2, lineGap: 0, minScale: 0.8, ...LEFT }), Spacer({ minLength: 0 }), VStack({ margin: OUT }, key(nextLabel(g), "next")));
   const status = HStack({ spacing: 6, height: 21, ...WIDE }, q.lv === 1 ? tr : t(q.grave ? "Cas grave" : "Patient " + (g.res.length + 1), 15, "regular", { color: GRAY, ...LEFT }), life(g.lives, 15));
   return VStack({ ...root, align: "leading", spacing: 2 }, long && q.lv !== 1 ? line({ lineLimit: 2, lineGap: 0, height: 40 }) : [status, line()], Spacer({ minLength: 0 }), answers(q, 32, 13, true));
 }
 function medium(s, g, w, ctx) {
   const q = g.q, side = 118;
+  if (g.over && g.miss.a) return VStack({ ...root, align: "leading", spacing: 0 },
+    HStack({ spacing: 12, margin: { trailing: -4 } }, face(g.lives > 0 ? "well" : "ill", 40), VStack({ align: "leading", spacing: 6, ...LEFT }, t(healed(g) + " sur " + g.res.length, 20, "bold", { accentable: true }), t(g.pts + " points", 15, "regular", { color: GRAY })), key("Rejouer", "again", undefined, { width: 104, maxWidth: undefined })),
+    Spacer({ minLength: 8 }), missed(g, 13, w));
   if (g.over) return VStack({ ...root, align: "leading", spacing: 0 },
     HStack({ spacing: 12, ...WIDE }, face(g.lives > 0 ? "well" : "ill", 56), VStack({ align: "leading", spacing: 6, ...LEFT }, t(healed(g) + " soignés sur " + g.res.length, 20, "bold", { accentable: true }), t(g.pts + " points · record " + s.best, 15, "regular", { color: GRAY }), t(plural(daysOf(ctx), "jour") + " d'affilée", 15, "regular", { color: GRAY }))),
     Spacer({ minLength: 8 }), HStack({ spacing: 16, margin: { trailing: -4, bottom: -4 } }, monitor(g, w - 150, 36), key("Nouvelle garde", "again")));
-  const status = VStack({ align: "trailing", spacing: 4, width: side }, monitor(g, side, 20), HStack({ spacing: 6, width: side }, t(q.grave ? "Cas grave" : LEVELS[q.lv], 13, "semibold", LEFT), life(g.lives)));
-  if (q.bad >= 0) return VStack({ ...root, align: "leading", spacing: 0 },
-    HStack({ spacing: 10, height: 50, ...WIDE }, face("ill", 40), lesson(q, VStack({ align: "leading", spacing: 8, height: 50, ...LEFT }, big(q.he, 20, [14, 14], { lineLimit: 1 }), t(q.tr, 15, "regular", { color: GRAY, minScale: 0.7, ...LEFT }))), life(g.lives)),
+  const status = VStack({ align: "trailing", spacing: 4, width: side }, monitor(g, side, 20), HStack({ spacing: 6, width: side }, t(q.grave ? "Cas grave" : q.free ? "Libre" : LEVELS[q.lv], 13, "semibold", LEFT), life(g.lives)));
+  if (open(q)) return VStack({ ...root, align: "leading", spacing: 0 },
+    HStack({ spacing: 10, height: 50, ...WIDE }, face(moodOf(g), 40), lesson(q, VStack({ align: "leading", spacing: 8, height: 50, ...LEFT }, big(q.he, 20, [14, 14], { lineLimit: 1 }), t(q.tr, 15, "regular", { color: GRAY, minScale: 0.7, ...LEFT }))), life(g.lives)),
     Spacer({ minLength: 6 }), HStack({ spacing: 12, align: "bottom", margin: { trailing: -4 } }, mended(q, 13), VStack({ margin: { bottom: -4 } }, key(nextLabel(g), "next", undefined, { width: 112, maxWidth: undefined }))));
   return VStack({ ...root, align: "leading", spacing: 0 },
     HStack({ spacing: 10, height: 42, ...WIDE }, face(moodOf(g), 40), VStack({ align: "leading", spacing: 0, ...LEFT }, big(prompt(q), q.lv === 1 ? 20 : 28, [6, 10], q.lv === 1 ? { lineLimit: 1, minScale: 0.65 } : {}), q.lv === 1 ? t(q.tr, 15, "regular", { color: GRAY, minScale: 0.7, ...LEFT }) : null), status),
@@ -160,11 +177,11 @@ function medium(s, g, w, ctx) {
 }
 function large(s, g, w, ctx) {
   const q = g.q, xl = ctx.family === "extraLarge", more = xl ? [levelsBlock(s, w)] : [];
-  if (g.over) return VStack({ ...root, align: "leading", spacing: xl ? 12 : 16 }, HStack({ ...WIDE }, t("Garde terminée", 17, "semibold", LEFT), hearts(g.lives)),
-    HStack({ spacing: 16, ...WIDE }, face(g.lives > 0 ? "well" : "ill", 84), VStack({ align: "leading", spacing: 4, ...LEFT }, t(healed(g) + " sur " + g.res.length, 34, "bold", { accentable: true }), t("patients soignés", 15, "regular", { color: GRAY }))),
-    monitor(g, w, 52), HStack({ spacing: 8, ...WIDE }, [[g.pts, "points"], [s.best, "record"], [daysOf(ctx), daysOf(ctx) > 1 ? "jours d'affilée" : "jour d'affilée"]].map(([v, l]) => VStack({ align: "leading", spacing: 6, ...LEFT }, t(v, 15, "semibold"), t(l, 13, "regular", { color: GRAY })))),
-    more, Spacer({ minLength: 0 }), VStack({ margin: OUT }, key("Nouvelle garde", "again", undefined, { height: 44 })));
-  const bad = q.bad >= 0, sub = bad || q.lv === 1 ? q.tr : q.grave ? "Compte double" : "Niveau " + LEVELS[q.lv], x = times(g.combo);
+  if (g.over) return VStack({ ...root, align: "leading", spacing: xl || g.miss.a ? 12 : 16 }, HStack({ ...WIDE }, t("Garde terminée", 17, "semibold", LEFT), hearts(g.lives)),
+    HStack({ spacing: 16, ...WIDE }, face(g.lives > 0 ? "well" : "ill", g.miss.a ? 64 : 84), VStack({ align: "leading", spacing: 4, ...LEFT }, t(healed(g) + " sur " + g.res.length, 34, "bold", { accentable: true }), t("patients soignés", 15, "regular", { color: GRAY }))),
+    g.miss.a ? null : monitor(g, w, 52), HStack({ spacing: 8, ...WIDE }, [[g.pts, "points"], [s.best, "record"], [daysOf(ctx), daysOf(ctx) > 1 ? "jours d'affilée" : "jour d'affilée"]].map(([v, l]) => VStack({ align: "leading", spacing: 6, ...LEFT }, t(v, 15, "semibold"), t(l, 13, "regular", { color: GRAY })))),
+    g.miss.a ? VStack({ align: "leading", spacing: 12, ...LEFT }, t("À relire", 15, "regular", { color: GRAY }), missed(g, 13, w)) : null, more, Spacer({ minLength: 0 }), VStack({ margin: OUT }, key("Nouvelle garde", "again", undefined, { height: 44 })));
+  const bad = open(q), sub = bad || q.lv === 1 ? q.tr : q.free ? "Garde libre" : q.grave ? "Compte double" : "Niveau " + LEVELS[q.lv], x = times(g.combo);
   const word = VStack({ align: "leading", spacing: 8, ...LEFT }, big(prompt(q), 34, [10, 18]), t(sub, 15, "regular", { color: GRAY, minScale: 0.8, ...LEFT }));
   return VStack({ ...root, align: "leading", spacing: 0 },
     HStack({ height: 22, ...WIDE }, t(q.grave ? "Cas grave" : "Patient " + Math.min(SHIFT, g.res.length + (bad ? 0 : 1)) + " sur " + SHIFT, 17, "semibold", LEFT), hearts(g.lives)),
@@ -177,41 +194,52 @@ function large(s, g, w, ctx) {
 
 widget = {
   layout: 2,
-  initialState: { count: 0, lv: {}, asked: 0, g: null, best: 0, days: [], last: "" },
+  initialState: { count: 0, lv: {}, rv: null, mix: {}, asked: 0, run: null, best: 0, days: [] },   // lv: [niveau]. rv: [palier, jour où la carte revient]. mix: la dernière confusion
   refreshMinutes: 360,
   async load(ctx) {
     const r = await fetch(SRC);
     if (!r.ok) throw new Error("HTTP " + r.status + " for lecons.json: " + (await r.text()).slice(0, 200));
     const data = await r.json(), s = ctx.state;
     if (!data || !Array.isArray(data.vocab)) throw new Error("bad shape of lecons.json");
-    const words = wordsOf(data, dayOf(ctx.now, ctx.timeZone));
-    storage.set("words", words); s.count = words.length;
-    if (!s.g || (!s.g.q && !s.g.over)) newShift(s);
+    const today = dayOf(ctx.now, ctx.timeZone), words = wordsOf(data, today);
+    storage.set("words", words); s.count = cardsOf(words).length;
+    if (!s.rv) { s.rv = {}; Object.keys(s.lv).forEach((id, i) => { s.rv[id] = [0, s.lv[id][0] > 2 ? today + 1 + i % 3 : today]; }); }   // les mots déjà joués gardent leur niveau. Les mots sus attendent 1 à 3 jours
+    if (!s.run || (!s.run.q && !s.run.over)) newShift(s, today);
   },
   timeline(ctx) { return midnights(ctx.now); },
   actions: {
     answer(ctx, { k, n } = {}) {
-      const s = ctx.state, g = s.g, q = g && g.q;
-      if (!q || g.over || q.bad >= 0 || q.n !== n) return;   // un 2e tap sur une ancienne image ne compte pas
-      const ok = k === 0, today = dayOf(ctx.now, ctx.timeZone);
+      const s = ctx.state, g = s.run, q = g && g.q;
+      if (!q || g.over || open(q) || q.n !== n) return;   // un 2e tap sur une ancienne image ne compte pas
+      const ok = k === 0, today = dayOf(ctx.now, ctx.timeZone), old = s.rv[q.id] || [0, 0];
       if (!s.days.includes(today)) s.days = [...s.days, today].slice(-400);
-      s.asked++; g.res.push(ok ? 1 : 0);
-      if (!q.grave) { const lv = ok ? Math.min(4, q.lv + 1) : Math.max(1, q.lv - 1); s.lv[q.id] = [lv, s.asked + (ok ? WAIT[lv] * (q.lv === 4 ? 2 : 1) : WAIT[1])]; }
-      if (ok) { g.combo++; g.pts += 10 * q.lv * times(g.combo) * (q.grave ? 2 : 1); } else { g.combo = 0; g.lives--; q.bad = k; }
+      g.res.push(ok ? 1 : 0);
+      if (!q.free) {
+        s.lv[q.id] = [ok && q.lv === 4 ? 4 : step(q.lv, ok, q.x)];
+        s.rv[q.id] = !ok ? [0, today] : q.lv < 4 ? [0, today + 1] : [Math.min(3, old[0] + 1), today + GAP[old[0]]];
+        g.again = g.again.filter(id => id !== q.id); if (!ok) g.again.push(q.id);
+      }
+      if (ok) { g.combo++; g.pts += 10 * q.lv * times(g.combo) * (q.grave ? 2 : 1); delete s.mix[q.id]; q.show = q.none; }
+      else {
+        const bad = choices(q).find(o => o.k === k), free = ["a", "b", "c"].find(c => !g.miss[c]);
+        g.combo = 0; g.lives--; q.bad = k;
+        if (bad && bad.id) { s.mix[q.id] = bad.id; s.mix[bad.id] = q.id; }   // la prochaine fois, face à face
+        if (free && !Object.values(g.miss).some(m => m.fr === q.fr)) g.miss[free] = { he: q.plain, fr: q.fr };
+      }
       s.best = Math.max(s.best, g.pts);
-      if (ok) { if (g.res.length >= SHIFT) g.over = true; else ask(s); }
+      if (!open(q)) { if (g.res.length >= SHIFT) g.over = true; else ask(s, today); }
     },
-    next(ctx) { const g = ctx.state.g; if (!g || g.over || !g.q || g.q.bad < 0) return; if (g.lives <= 0 || g.res.length >= SHIFT) g.over = true; else ask(ctx.state); },
-    async again(ctx) { if (!lexicon().length) await widget.load(ctx); newShift(ctx.state); },
+    next(ctx) { const g = ctx.state.run; if (!g || g.over || !g.q || !open(g.q)) return; if (g.lives <= 0 || g.res.length >= SHIFT) g.over = true; else ask(ctx.state, dayOf(ctx.now, ctx.timeZone)); },
+    async again(ctx) { if (!lexicon().length || !ctx.state.rv) await widget.load(ctx); newShift(ctx.state, dayOf(ctx.now, ctx.timeZone)); },
   },
   render(ctx) {
-    const s = ctx.state, g = s.g, w = ctx.width - 40;
+    const s = ctx.state, g = s.run, w = ctx.width - 40;
     if (!g || (!g.q && !g.over)) return VStack({ ...root, spacing: 8 }, Spacer({ minLength: 0 }), face("wait", ctx.family === "small" ? 52 : 64), Spacer({ minLength: 0 }), VStack({ margin: OUT }, key("Commencer", "again")));
     return ctx.family === "small" ? small(s, g) : ctx.family === "medium" ? medium(s, g, w, ctx) : large(s, g, w, ctx);
   },
   lockScreen: {   // la progression de la garde, jamais la réponse
-    circular: ctx => { const n = ctx.state.g ? ctx.state.g.res.length : 0; return Gauge({ value: n, max: SHIFT, valueLabel: String(n), label: "Patients", style: "circularCapacity" }); },
-    rectangular: ctx => { const g = ctx.state.g, n = g ? g.res.length : 0; return VStack({ align: "leading", spacing: 3, ...LEFT }, Text("La garde", { font: 15, weight: "semibold", lineLimit: 1 }), Text(n + " patients sur " + SHIFT, { font: 15, lineLimit: 1 }), Progress({ value: n, total: SHIFT })); },
-    inline: ctx => Text("Garde : " + (ctx.state.g ? ctx.state.g.res.length : 0) + " sur " + SHIFT),
+    circular: ctx => { const n = ctx.state.run ? ctx.state.run.res.length : 0; return Gauge({ value: n, max: SHIFT, valueLabel: String(n), label: "Patients", style: "circularCapacity" }); },
+    rectangular: ctx => { const g = ctx.state.run, n = g ? g.res.length : 0; return VStack({ align: "leading", spacing: 3, ...LEFT }, Text("La garde", { font: 15, weight: "semibold", lineLimit: 1 }), Text(n + " patients sur " + SHIFT, { font: 15, lineLimit: 1 }), Progress({ value: n, total: SHIFT })); },
+    inline: ctx => Text("Garde : " + (ctx.state.run ? ctx.state.run.res.length : 0) + " sur " + SHIFT),
   },
 };

@@ -1,8 +1,8 @@
 {
  "harness": "1.1",
- "skill": "0c962cd2.a5a62d60",
+ "skill": "0c962cd2.9a1543b3",
  "name": "La garde",
- "prompt": "Un widget à partir de ma webapp de cours d'hébreu (hébreu médical), pour jouer en passant et apprendre : « La garde », un quiz à un tap avec 10 patients, 4 réponses, 4 niveaux de difficulté par mot (translittération, sans translittération, sans voyelles, français vers hébreu), 3 erreurs maximum, un cas grave en 10e patient et une série qui multiplie les points.",
+ "prompt": "Un widget à partir de ma webapp de cours d'hébreu (hébreu médical), pour jouer en passant et apprendre : « La garde », un quiz à un tap avec 10 patients, 4 réponses, 4 niveaux de difficulté par mot (translittération, sans translittération, sans voyelles, français vers hébreu), 3 erreurs maximum, un cas grave en 10e patient et une série qui multiplie les points ; plus difficile et moins redondant : nouvelles cartes au niveau le plus haut, révisions espacées en jours, expressions des leçons, « Aucune de ces réponses », mots confondus remis face à face, bilan des mots ratés.",
  "look": {
   "level": 4,
   "style": "Patient and monitor",
