@@ -1,1 +1,33 @@
-{"skill": "ed2b0485.32d514e9", "harness": "1.1", "name": "Hébreu médical", "prompt": "Un widget à partir de ma webapp de cours d'hébreu (hébreu médical) : le vocabulaire des leçons, avec la traduction à révéler.", "look": {"level": 2, "style": "Flip flashcard", "idea": "Un mot d'hébreu médical à réviser maintenant", "hero": "Le mot en hébreu, grand, avec sa translittération", "archetype": "headline", "palette": "lavande claire, encre violet nuit ; violet profond en mode sombre", "type": "default, mot en gras"}, "hosts": ["raw.githubusercontent.com"], "location": false, "settings": [], "connector": null, "updates": [{"kind": "poll", "origin": "inferred", "minutes": 360}, {"kind": "clock", "origin": "inferred", "every": 1440}]}
+{
+ "harness": "1.1",
+ "skill": "0c962cd2.a5a62d60",
+ "name": "La garde",
+ "prompt": "Un widget à partir de ma webapp de cours d'hébreu (hébreu médical), pour jouer en passant et apprendre : « La garde », un quiz à un tap avec 10 patients, 4 réponses, 4 niveaux de difficulté par mot (translittération, sans translittération, sans voyelles, français vers hébreu), 3 erreurs maximum, un cas grave en 10e patient et une série qui multiplie les points.",
+ "look": {
+  "level": 4,
+  "style": "Patient and monitor",
+  "idea": "Le mot à deviner pour soigner le patient",
+  "hero": "Le mot hébreu à côté du visage du patient",
+  "archetype": "board",
+  "palette": "vert hôpital profond, touches blanches, jaune vif pour le patient et le moniteur",
+  "type": "rounded, mot en gras"
+ },
+ "hosts": [
+  "raw.githubusercontent.com"
+ ],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 360
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}
