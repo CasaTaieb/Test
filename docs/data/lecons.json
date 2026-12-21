@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "themes": [
     "Organes et anatomie",
     "Symptômes",
@@ -1253,6 +1253,48 @@
           "sans traitement chronique (dossier)"
         ]
       ]
+    },
+    {
+      "id": "ayefut",
+      "he": "עֲיֵפוּת",
+      "tr": "ayefut",
+      "fr": "fatigue",
+      "note": "f., racine ע-י-ף",
+      "theme": null,
+      "added": "2026-12-21",
+      "ex": [
+        [
+          "עֲיֵפוּת כְּרוֹנִית",
+          "ayefut khronit",
+          "fatigue chronique"
+        ],
+        [
+          "מִתְלוֹנֵן עַל עֲיֵפוּת וְחֻלְשָׁה",
+          "mitlonen al ayefut ve-hulsha",
+          "se plaint de fatigue et de faiblesse"
+        ]
+      ]
+    },
+    {
+      "id": "iruy",
+      "he": "עֵרוּי",
+      "tr": "iruy",
+      "fr": "perfusion intraveineuse",
+      "note": "m., pl. עֵרוּיִים, racine ע-ר-ה",
+      "theme": null,
+      "added": "2026-12-21",
+      "ex": [
+        [
+          "עֵרוּי נוֹזְלִים",
+          "iruy nozlim",
+          "perfusion de solutés"
+        ],
+        [
+          "עֵרוּי דָּם",
+          "iruy dam",
+          "transfusion sanguine"
+        ]
+      ]
     }
   ],
   "grammar": [
@@ -1490,6 +1532,16 @@
         "לְאַחַר שֶׁנִּשְׁלַל שֶׁבֶר, שֻׁחְרַר לְבֵיתוֹ (le-akhar she-nishlal shever, shuhrar le-veito) : après exclusion d'une fracture, retour à domicile ; קַח אֶת הַכַּדּוּר לִפְנֵי שֶׁתֵּלֵךְ לִישֹׁן (kakh et ha-kadur lifnei she-telekh lishon) : prenez le comprimé avant d'aller dormir.",
         "טֶרֶם + passé = « pas encore » (écrit) : הַמְּטֻפָּל טֶרֶם נִבְדַּק עַל יְדֵי אוֹרְתּוֹפֵּד (ha-metupal terem nivdak al yedei ortoped) : pas encore vu par l'orthopédiste. Ne pas confondre avec בְּטֶרֶם = avant que."
       ]
+    },
+    {
+      "id": "copule-pronominale",
+      "title": "Copule pronominale (אוֹגֵד) : הוּא / הִיא / הֵם dans la phrase nominale",
+      "added": "2026-12-21",
+      "body": [
+        "Sujet défini + attribut nominal : l'écrit insère הוּא / הִיא / הֵם / הֵן, accordé avec le sujet. הָאַבְחָנָה הַסְּבִירָה הִיא דַּלֶּקֶת רֵאוֹת (ha-avhana ha-svira hi daleket reot) : le diagnostic le plus probable est une pneumonie. הַסִּבָּה לָאִשְׁפּוּז הִיא חֹם גָּבוֹהַּ (ha-siba la-ishpuz hi hom gavoha) : le motif d'hospitalisation est une fièvre élevée.",
+        "Attribut adjectif : en général pas de copule. הַמְּטֻפָּל יַצִּיב (ha-metupal yatsiv) : le patient est stable.",
+        "À l'oral, זֶה invariable remplace la copule : הַבְּעָיָה זֶה הַלַּחַץ דָּם. Dans un compte-rendu : הַבְּעָיָה הִיא לַחַץ הַדָּם."
+      ]
     }
   ],
   "lessons": [
@@ -1652,6 +1704,14 @@
         "trufot-kvuot"
       ],
       "grammar": "subordonnees-temporelles"
+    },
+    {
+      "date": "2026-12-21",
+      "words": [
+        "ayefut",
+        "iruy"
+      ],
+      "grammar": "copule-pronominale"
     }
   ],
   "quizzes": [
