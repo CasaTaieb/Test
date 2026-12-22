@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "themes": [
     "Organes et anatomie",
     "Symptômes",
@@ -1295,6 +1295,48 @@
           "transfusion sanguine"
         ]
       ]
+    },
+    {
+      "id": "kis-mara",
+      "he": "כִּיס מָרָה",
+      "tr": "kis mara",
+      "fr": "vésicule biliaire",
+      "note": "m., avec article : כִּיס הַמָּרָה ; מָרָה = bile",
+      "theme": null,
+      "added": "2026-12-22",
+      "ex": [
+        [
+          "אֲבָנִים בְּכִיס הַמָּרָה",
+          "avanim be-khis ha-mara",
+          "lithiase vésiculaire"
+        ],
+        [
+          "דַּלֶּקֶת חֲרִיפָה בְּכִיס הַמָּרָה",
+          "daleket harifa be-khis ha-mara",
+          "cholécystite aiguë"
+        ]
+      ]
+    },
+    {
+      "id": "bituah-leumi",
+      "he": "בִּטּוּחַ לְאֻמִּי",
+      "tr": "bituah le'umi",
+      "fr": "assurance nationale : invalidité, accidents du travail, maternité",
+      "note": "m., racine ב-ט-ח",
+      "theme": null,
+      "added": "2026-12-22",
+      "ex": [
+        [
+          "וַעֲדָה רְפוּאִית שֶׁל בִּטּוּחַ לְאֻמִּי",
+          "va'ada refu'it shel bituah le'umi",
+          "commission médicale de l'assurance nationale"
+        ],
+        [
+          "קִצְבַּת נָכוּת",
+          "kitsbat nakhut",
+          "pension d'invalidité"
+        ]
+      ]
     }
   ],
   "grammar": [
@@ -1542,6 +1584,16 @@
         "Attribut adjectif : en général pas de copule. הַמְּטֻפָּל יַצִּיב (ha-metupal yatsiv) : le patient est stable.",
         "À l'oral, זֶה invariable remplace la copule : הַבְּעָיָה זֶה הַלַּחַץ דָּם. Dans un compte-rendu : הַבְּעָיָה הִיא לַחַץ הַדָּם."
       ]
+    },
+    {
+      "id": "exception-restriction",
+      "title": "Exception et restriction : פְּרָט לְ־, לְמַעֵט, בִּלְבַד, לֹא… אֶלָּא",
+      "added": "2026-12-22",
+      "body": [
+        "« Sauf » à l'écrit = פְּרָט לְ־ ou לְמַעֵט (sans préposition après) ; à l'oral, חוּץ מִ־. הַבְּדִיקָה הַגּוּפָנִית תְּקִינָה, פְּרָט לִרְגִישׁוּת בָּרְבִיעַ הַיְּמָנִי הָעֶלְיוֹן (ha-bdika ha-gufanit tkina, prat li-rgishut ba-revia ha-yemani ha-elyon) : examen normal, hormis une sensibilité de l'hypochondre droit. כָּל הַתְּרוּפוֹת לְמַעֵט אַסְפִּירִין (kol ha-trufot lema'et aspirin) : tous les médicaments sauf l'aspirine.",
+        "« Seulement » : בִּלְבַד se place après le groupe, רַק avant. לְשִׁמּוּשׁ חִיצוֹנִי בִּלְבַד (le-shimush hitsoni bilvad) : usage externe uniquement.",
+        "« Non pas X mais Y » = לֹא X אֶלָּא Y, jamais אֲבָל : לֹא מְדֻבָּר בְּשָׁבָץ אֶלָּא בְּמִיגְרֶנָה (lo medubar be-shavats ela be-migrena) : il ne s'agit pas d'un AVC mais d'une migraine."
+      ]
     }
   ],
   "lessons": [
@@ -1712,6 +1764,14 @@
         "iruy"
       ],
       "grammar": "copule-pronominale"
+    },
+    {
+      "date": "2026-12-22",
+      "words": [
+        "kis-mara",
+        "bituah-leumi"
+      ],
+      "grammar": "exception-restriction"
     }
   ],
   "quizzes": [
