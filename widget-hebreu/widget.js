@@ -135,7 +135,7 @@ const lesson = (q, ...kids) => Link(APP + "#/mot/" + encodeURIComponent(rootOf(q
 // Après une erreur : la bonne réponse, puis le sens de celle qui a été touchée
 function mended(q, font) {
   const bad = choices(q).find(o => o.k === q.bad), line = (icon, s, weight, color) => HStack({ spacing: 6, align: "top", ...LEFT }, Icon(icon, { font: 17, style: "bold", color }), t(s, font, weight, { lineLimit: 2, lineGap: 0, ...LEFT }));
-  return VStack({ align: "leading", spacing: 4, ...LEFT }, line("check", q.fr, "bold", SUN), bad && bad.id ? line("x", (bad.fr + bad.plain).length <= 30 ? bad.fr + " = " + bad.plain : q.lv === 4 ? bad.fr : bad.plain, "regular", GRAY) : null);
+  return VStack({ align: "leading", spacing: 2, ...LEFT }, line("check", q.fr, "bold", SUN), bad && bad.id ? line("x", (bad.fr + bad.plain).length <= 30 && q.fr.length <= 20 ? bad.fr + " = " + bad.plain : q.lv === 4 ? bad.fr : bad.plain, "regular", GRAY) : null);
 }
 // Le bilan : les cartes ratées, 3 au plus
 const missed = (g, font, w) => VStack({ align: "leading", spacing: 6, width: w, frameAlign: "leading" }, ["a", "b", "c"].map(k => g.miss[k]).filter(Boolean).map(m => t(m.fr + " = " + m.he, font, "semibold", { minScale: 0.85, ...LEFT })));
@@ -151,6 +151,37 @@ function levelsBlock(s, w) {   // toutes les cartes, 1 point chacune : plus il e
     HStack({ spacing: 8, ...WIDE }, [1, 2, 3, 4].map(k => VStack({ align: "leading", spacing: 6, ...LEFT }, t(lv.filter(x => x === k).length, 15, "semibold"), t(LEVELS[k], 13, "regular", { color: GRAY })))));
 }
 
+// ---------- Mes stats. log[jour] = questions par niveau (4), réussites par niveau (4), gardes, gardes réussies. La garde libre n'y compte que comme garde
+const bump = (s, day, i) => { const row = s.log[day] || Array(10).fill(0); row[i]++; s.log[day] = row; const days = Object.keys(s.log); if (days.length > 400) delete s.log[days.sort((a, b) => a - b)[0]]; };
+const finish = (s, day) => { s.run.over = true; bump(s, day, 8); if (s.run.lives > 0) bump(s, day, 9); };
+const sum = list => list.reduce((a, b) => a + b, 0);
+const rate = (ok, n) => (n ? Math.round(100 * ok / n) + "\u00A0%" : "–");
+const quiet = (label, action, args, o = {}) => key(label, action, args, { color: INK, background: undefined, border: { color: { color: INK, opacity: 0.35 }, width: 1 }, ...o });
+const glyph = (icon, label, action, args, o = {}) => Button({ action, args }, Icon(icon, { label, font: 17, style: "bold", color: INK, width: 36, height: 36, cornerRadius: 12, border: { color: { color: INK, opacity: 0.35 }, width: 1 }, ...o }));
+const figures = pairs => HStack({ spacing: 8, ...WIDE }, pairs.map(([v, l]) => VStack({ align: "leading", spacing: 6, ...LEFT }, t(v, 15, "bold"), t(l, 13, "regular", { color: GRAY }))));
+function week(s, today, w, h) {   // la réussite des 7 derniers jours. Un jour sans partie : un point pâle
+  const cell = w / 7;
+  return HStack({ spacing: 0, width: w }, [6, 5, 4, 3, 2, 1, 0].map(back => { const day = today - back, row = s.log[day] || Array(10).fill(0), n = sum(row.slice(0, 4)), ok = sum(row.slice(4, 8)), name = formatOf("fr-FR", { weekday: "narrow", timeZone: "UTC" }).format(new Date(day * DAY));
+    return VStack({ spacing: 4, width: cell }, t(n ? rate(ok, n) : " ", 13, "semibold"), VStack({ spacing: 0, width: 14, height: h, label: n ? rate(ok, n) + " de réussite" : "Pas de partie" }, Spacer({ minLength: 0 }), Capsule({ fill: n ? SUN : TRACK, width: 14, height: n ? Math.max(14, ok / n * h) : 14 })), t(name, 13, back ? "regular" : "bold", { color: back ? GRAY : INK })); }));
+}
+function stats(s, w, ctx) {
+  const f = ctx.family, med = f === "medium", xl = f === "extraLarge", today = dayOf(ctx.now, ctx.timeZone), rows = Object.values(s.log), col = i => sum(rows.map(x => x[i]));
+  const worst = Object.values(s.fails).sort((a, b) => b[0] - a[0]).slice(0, 5), pages = xl ? 1 : med ? (worst.length > 3 ? 4 : 3) : 2, page = Math.min(s.page[f], pages - 1);
+  const asked = [0, 1, 2, 3].map(col), right = [4, 5, 6, 7].map(col), dues = Object.values(s.rv || {}).map(x => x[1]), later = dues.filter(d => d === today + 1).length, now = dues.filter(d => d <= today).length;
+  const known = Object.keys(s.rv || {}).filter(id => s.rv[id][0] >= 2).length;   // réussies au niveau 4 à plusieurs jours d'écart
+  const main = figures([[col(9) + " sur " + col(8), col(8) > 1 ? "gardes tenues" : "garde tenue"], [rate(sum(right), sum(asked)), "réussite"], [known + " sur " + s.count, "cartes sues"]]);
+  const due = t("À revoir : " + now + " aujourd'hui, " + later + " demain", 15, "regular", { minScale: 0.87, ...LEFT }), levels = figures([1, 2, 3, 4].map(k => [rate(right[k - 1], asked[k - 1]), LEVELS[k]]));
+  const line = m => t(m[1] + " = " + m[2], 13, "semibold", { minScale: 0.85, ...LEFT });
+  const none = t("Aucune carte ratée pour l'instant", 15, "regular", { color: GRAY, ...LEFT }), title = (page === 0 ? "Mes stats" : med && page === 1 ? "Réussite sur 7 jours" : "Les plus ratées");
+  const head = HStack({ spacing: 8, height: 36, margin: { top: -4, trailing: -4 } }, face("well", 28), t(title, 17, "semibold", LEFT), pages > 1 ? glyph("caret-right", "Page suivante", "turn", { p: (page + 1) % pages }) : null, glyph("x", "Fermer", "back"));
+  if (med) return VStack({ ...root, align: "leading", spacing: 0 }, head, Spacer({ minLength: 8 }), page === 0 ? [main, Spacer({ minLength: 8 }), due] : page === 1 ? week(s, today, w, 36) : worst.length ? VStack({ align: "leading", spacing: 12, ...LEFT }, (page === 2 ? worst.slice(0, 3) : worst.slice(-3)).map(line)) : none, Spacer({ minLength: 0 }));
+  const again = VStack({ margin: OUT }, key("Nouvelle garde", "again", undefined, { height: 40 })), label = x => t(x, 15, "regular", { color: GRAY });
+  const block = [main, due, VStack({ align: "leading", spacing: 12, ...LEFT }, label("Réussite par niveau"), levels), week(s, today, w, xl ? 40 : 26)];
+  const f2 = worst.length > 3 ? 13 : 15, two = m => VStack({ align: "leading", spacing: f2 > 13 ? 8 : 4, ...LEFT }, t(m[1], f2, "semibold", LEFT), t(m[0] + " fois · " + m[2], f2, "regular", { color: GRAY, ...LEFT }));
+  if (xl) return VStack({ ...root, align: "leading", spacing: 12 }, head, block, VStack({ align: "leading", spacing: 12, ...LEFT }, label("Les plus ratées"), worst.length ? VStack({ align: "leading", spacing: 8, ...LEFT }, worst.map(line)) : none), Spacer({ minLength: 0 }), again);
+  return VStack({ ...root, align: "leading", spacing: 8 }, head, page === 0 ? block : worst.length ? VStack({ align: "leading", spacing: worst.length > 3 ? 8 : 20, ...LEFT }, worst.map(two)) : none, Spacer({ minLength: 0 }), again);
+}
+
 function small(s, g) {
   const q = g.q;
   if (g.over) return VStack({ ...root, align: "leading", spacing: 4 }, HStack({ spacing: 8, ...LEFT }, face(g.lives > 0 ? "well" : "ill", 40), t("Garde finie", 13, "semibold")), t(healed(g) + "/" + g.res.length, 28, "bold", { accentable: true }), Spacer({ minLength: 0 }), VStack({ margin: OUT }, key("Rejouer", "again")));
@@ -162,11 +193,11 @@ function small(s, g) {
 function medium(s, g, w, ctx) {
   const q = g.q, side = 118;
   if (g.over && g.miss.a) return VStack({ ...root, align: "leading", spacing: 0 },
-    HStack({ spacing: 12, margin: { trailing: -4 } }, face(g.lives > 0 ? "well" : "ill", 40), VStack({ align: "leading", spacing: 6, ...LEFT }, t(healed(g) + " sur " + g.res.length, 20, "bold", { accentable: true }), t(g.pts + " points", 15, "regular", { color: GRAY })), key("Rejouer", "again", undefined, { width: 104, maxWidth: undefined })),
+    HStack({ spacing: 12, margin: { trailing: -4 } }, face(g.lives > 0 ? "well" : "ill", 40), VStack({ align: "leading", spacing: 6, ...LEFT }, t(healed(g) + " sur " + g.res.length, 20, "bold", { accentable: true }), t(g.pts + " points", 15, "regular", { color: GRAY })), HStack({ spacing: 8 }, glyph("chart-bar", "Mes stats", "stats", { p: 0 }), key("Rejouer", "again", undefined, { width: 92, maxWidth: undefined }))),
     Spacer({ minLength: 8 }), missed(g, 13, w));
   if (g.over) return VStack({ ...root, align: "leading", spacing: 0 },
     HStack({ spacing: 12, ...WIDE }, face(g.lives > 0 ? "well" : "ill", 56), VStack({ align: "leading", spacing: 6, ...LEFT }, t(healed(g) + " soignés sur " + g.res.length, 20, "bold", { accentable: true }), t(g.pts + " points · record " + s.best, 15, "regular", { color: GRAY }), t(plural(daysOf(ctx), "jour") + " d'affilée", 15, "regular", { color: GRAY }))),
-    Spacer({ minLength: 8 }), HStack({ spacing: 16, margin: { trailing: -4, bottom: -4 } }, monitor(g, w - 150, 36), key("Nouvelle garde", "again")));
+    Spacer({ minLength: 8 }), HStack({ spacing: 16, margin: { trailing: -4, bottom: -4 } }, monitor(g, w - 194, 36), HStack({ spacing: 8 }, glyph("chart-bar", "Mes stats", "stats", { p: 0 }), key("Nouvelle garde", "again"))));
   const status = VStack({ align: "trailing", spacing: 4, width: side }, monitor(g, side, 20), HStack({ spacing: 6, width: side }, t(q.grave ? "Cas grave" : q.free ? "Libre" : LEVELS[q.lv], 13, "semibold", LEFT), life(g.lives)));
   if (open(q)) return VStack({ ...root, align: "leading", spacing: 0 },
     HStack({ spacing: 10, height: 50, ...WIDE }, face(moodOf(g), 40), lesson(q, VStack({ align: "leading", spacing: 8, height: 50, ...LEFT }, big(q.he, 20, [14, 14], { lineLimit: 1 }), t(q.tr, 15, "regular", { color: GRAY, minScale: 0.7, ...LEFT }))), life(g.lives)),
@@ -180,7 +211,7 @@ function large(s, g, w, ctx) {
   if (g.over) return VStack({ ...root, align: "leading", spacing: xl || g.miss.a ? 12 : 16 }, HStack({ ...WIDE }, t("Garde terminée", 17, "semibold", LEFT), hearts(g.lives)),
     HStack({ spacing: 16, ...WIDE }, face(g.lives > 0 ? "well" : "ill", g.miss.a ? 64 : 84), VStack({ align: "leading", spacing: 4, ...LEFT }, t(healed(g) + " sur " + g.res.length, 34, "bold", { accentable: true }), t("patients soignés", 15, "regular", { color: GRAY }))),
     g.miss.a ? null : monitor(g, w, 52), HStack({ spacing: 8, ...WIDE }, [[g.pts, "points"], [s.best, "record"], [daysOf(ctx), daysOf(ctx) > 1 ? "jours d'affilée" : "jour d'affilée"]].map(([v, l]) => VStack({ align: "leading", spacing: 6, ...LEFT }, t(v, 15, "semibold"), t(l, 13, "regular", { color: GRAY })))),
-    g.miss.a ? VStack({ align: "leading", spacing: 12, ...LEFT }, t("À relire", 15, "regular", { color: GRAY }), missed(g, 13, w)) : null, more, Spacer({ minLength: 0 }), VStack({ margin: OUT }, key("Nouvelle garde", "again", undefined, { height: 44 })));
+    g.miss.a ? VStack({ align: "leading", spacing: 12, ...LEFT }, t("À relire", 15, "regular", { color: GRAY }), missed(g, 13, w)) : null, more, Spacer({ minLength: 0 }), HStack({ spacing: 8, margin: OUT }, quiet("Mes stats", "stats", { p: 0 }, { height: 44 }), key("Nouvelle garde", "again", undefined, { height: 44 })));
   const bad = open(q), sub = bad || q.lv === 1 ? q.tr : q.free ? "Garde libre" : q.grave ? "Compte double" : "Niveau " + LEVELS[q.lv], x = times(g.combo);
   const word = VStack({ align: "leading", spacing: 8, ...LEFT }, big(prompt(q), 34, [10, 18]), t(sub, 15, "regular", { color: GRAY, minScale: 0.8, ...LEFT }));
   return VStack({ ...root, align: "leading", spacing: 0 },
@@ -194,7 +225,7 @@ function large(s, g, w, ctx) {
 
 widget = {
   layout: 2,
-  initialState: { count: 0, lv: {}, rv: null, mix: {}, asked: 0, run: null, best: 0, days: [] },   // lv: [niveau]. rv: [palier, jour où la carte revient]. mix: la dernière confusion
+  initialState: { count: 0, lv: {}, rv: null, mix: {}, asked: 0, run: null, best: 0, days: [], log: {}, fails: {}, page: {} },   // lv: [niveau]. rv: [palier, jour où la carte revient]. mix: la dernière confusion. fails: [fois, français, hébreu]. page: les stats ouvertes, par format
   refreshMinutes: 360,
   async load(ctx) {
     const r = await fetch(SRC);
@@ -214,7 +245,9 @@ widget = {
       const ok = k === 0, today = dayOf(ctx.now, ctx.timeZone), old = s.rv[q.id] || [0, 0];
       if (!s.days.includes(today)) s.days = [...s.days, today].slice(-400);
       g.res.push(ok ? 1 : 0);
+      if (!ok) s.fails[q.id] = [((s.fails[q.id] || [0])[0]) + 1, q.fr, q.plain];
       if (!q.free) {
+        bump(s, today, q.lv - 1); if (ok) bump(s, today, q.lv + 3);
         s.lv[q.id] = [ok && q.lv === 4 ? 4 : step(q.lv, ok, q.x)];
         s.rv[q.id] = !ok ? [0, today] : q.lv < 4 ? [0, today + 1] : [Math.min(3, old[0] + 1), today + GAP[old[0]]];
         g.again = g.again.filter(id => id !== q.id); if (!ok) g.again.push(q.id);
@@ -227,14 +260,19 @@ widget = {
         if (free && !Object.values(g.miss).some(m => m.fr === q.fr)) g.miss[free] = { he: q.plain, fr: q.fr };
       }
       s.best = Math.max(s.best, g.pts);
-      if (!open(q)) { if (g.res.length >= SHIFT) g.over = true; else ask(s, today); }
+      if (!open(q)) { if (g.res.length >= SHIFT) finish(s, today); else ask(s, today); }
     },
-    next(ctx) { const g = ctx.state.run; if (!g || g.over || !g.q || !open(g.q)) return; if (g.lives <= 0 || g.res.length >= SHIFT) g.over = true; else ask(ctx.state, dayOf(ctx.now, ctx.timeZone)); },
-    async again(ctx) { if (!lexicon().length || !ctx.state.rv) await widget.load(ctx); newShift(ctx.state, dayOf(ctx.now, ctx.timeZone)); },
+    next(ctx) { const g = ctx.state.run; if (!g || g.over || !g.q || !open(g.q)) return; const today = dayOf(ctx.now, ctx.timeZone); if (g.lives <= 0 || g.res.length >= SHIFT) finish(ctx.state, today); else ask(ctx.state, today); },
+    stats(ctx, { p = 0 } = {}) { ctx.state.page[ctx.family] = p; },
+    turn(ctx, { p = 0 } = {}) { ctx.state.page[ctx.family] = p; },
+    back(ctx) { ctx.state.page = {}; },
+    async again(ctx) { if (!lexicon().length || !ctx.state.rv) await widget.load(ctx); ctx.state.page = {}; newShift(ctx.state, dayOf(ctx.now, ctx.timeZone)); },
   },
+  leftOut: { small: ["stats", "turn", "back"], extraLarge: ["turn"] },
   render(ctx) {
     const s = ctx.state, g = s.run, w = ctx.width - 40;
     if (!g || (!g.q && !g.over)) return VStack({ ...root, spacing: 8 }, Spacer({ minLength: 0 }), face("wait", ctx.family === "small" ? 52 : 64), Spacer({ minLength: 0 }), VStack({ margin: OUT }, key("Commencer", "again")));
+    if (g.over && ctx.family !== "small" && s.page[ctx.family] != null) return stats(s, w, ctx);
     return ctx.family === "small" ? small(s, g) : ctx.family === "medium" ? medium(s, g, w, ctx) : large(s, g, w, ctx);
   },
   lockScreen: {   // la progression de la garde, jamais la réponse
