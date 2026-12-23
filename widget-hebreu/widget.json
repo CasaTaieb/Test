@@ -1,0 +1,33 @@
+{
+ "harness": "1.1",
+ "skill": "0c962cd2.9a1543b3",
+ "name": "La garde",
+ "prompt": "Un widget à partir de ma webapp de cours d'hébreu (hébreu médical), pour jouer en passant et apprendre : « La garde », un quiz à un tap avec 10 patients, 4 réponses, 4 niveaux de difficulté par mot (translittération, sans translittération, sans voyelles, français vers hébreu), 3 erreurs maximum, un cas grave en 10e patient et une série qui multiplie les points ; plus difficile et moins redondant : nouvelles cartes au niveau le plus haut, révisions espacées en jours, expressions des leçons, « Aucune de ces réponses », mots confondus remis face à face, bilan des mots ratés.",
+ "look": {
+  "level": 4,
+  "style": "Patient and monitor",
+  "idea": "Le mot à deviner pour soigner le patient",
+  "hero": "Le mot hébreu à côté du visage du patient",
+  "archetype": "board",
+  "palette": "vert hôpital profond, touches blanches, jaune vif pour le patient et le moniteur",
+  "type": "rounded, mot en gras"
+ },
+ "hosts": [
+  "raw.githubusercontent.com"
+ ],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 360
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}

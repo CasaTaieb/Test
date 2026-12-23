@@ -1,0 +1,8 @@
+{"level": 4, "use": "personal", "core": "a quiz game: 1 Hebrew medical word, 4 answers in 1 tap, patient n of 10, 3 lives, level of the word (4 levels), score; correction after a mistake", "asked": "more playful, inviting, brighter colors, a drawn patient whose expression changes with the answer", "theme": true, "build": "pet",
+"things": ["heart monitor trace", "patient face", "triage wristband", "hospital bed", "on-call pager", "plaster"],
+"ideas": [
+{"name": "Patient and monitor", "body": "a round patient face, happy or sick, beside a heart monitor line in 10 beats", "holds": "each beat is a patient: a tall peak when cured, flat when missed; the face shows the last answer", "detail": "no body, no room, no scene", "own": false, "ground": "#0E7C6B #FFFFFF #FFD166 #073B33 / dark #06302A", "type": "rounded", "rows": "no rows, 2 x 2 answer keys", "fit": 5, "calm": false},
+{"name": "Triage tags", "body": "4 large tags with a hole, one per answer", "holds": "each tag holds an answer, the color of the hole its state", "detail": "no face", "own": false, "ground": "#FFE3DC #5A1505 #FF6B4A / dark #3A120A", "type": "rounded", "rows": "tags", "fit": 3, "calm": false},
+{"name": "Ward corridor", "body": "10 doors as rounded tiles, lit when the patient is cured", "holds": "a door is a patient, the lit one is now", "detail": "no perspective", "own": false, "ground": "#DCEBFF #0B2A5B #2B6BFF / dark #0A1F44", "type": "rounded", "rows": "tiles", "fit": 3, "calm": false},
+{"name": "White quiz card", "body": "white card, black Hebrew word, 4 quiet keys", "holds": "a row of 10 dots holds the shift", "detail": "no face", "own": false, "ground": "#FFFFFF #111111 #6B7280 #0F766E / dark #121212", "type": "default", "rows": "keys", "fit": 3, "calm": true}
+]}
