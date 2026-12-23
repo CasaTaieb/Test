@@ -1,8 +1,8 @@
 {
  "harness": "1.1",
- "skill": "f20da9d1.7aaab264",
+ "skill": "f20da9d1.e8f28c2c",
  "name": "La garde",
- "prompt": "Un widget à partir de ma webapp de cours d'hébreu (hébreu médical), pour jouer en passant et apprendre : « La garde », un quiz à un tap avec 10 patients, 4 réponses, 4 niveaux de difficulté par mot (translittération, sans translittération, sans voyelles, français vers hébreu), 3 erreurs maximum, un cas grave en 10e patient et une série qui multiplie les points ; plus difficile et moins redondant : nouvelles cartes au niveau le plus haut, révisions espacées en jours, expressions des leçons, « Aucune de ces réponses », mots confondus remis face à face, bilan des mots ratés ; un écran Mes stats en fin de garde : gardes jouées et réussies, réussite par niveau et sur 7 jours, cartes acquises, 5 cartes les plus ratées, cartes à revoir aujourd'hui et demain.",
+ "prompt": "Un widget à partir de ma webapp de cours d'hébreu (hébreu médical), pour jouer en passant et apprendre : « La garde », un quiz à un tap avec 10 patients, 4 réponses, 4 niveaux de difficulté par mot (translittération, sans translittération, sans voyelles, français vers hébreu), 3 erreurs maximum, un cas grave en 10e patient et une série qui multiplie les points ; plus difficile et moins redondant : nouvelles cartes au niveau le plus haut, révisions espacées en jours, expressions des leçons, « Aucune de ces réponses », mots confondus remis face à face, bilan des mots ratés ; un écran Mes stats en fin de garde : gardes jouées et réussies, réussite par niveau et sur 7 jours, cartes acquises, 5 cartes les plus ratées, cartes à revoir aujourd'hui et demain ; un 5e niveau, Sans filet : composer le mot hébreu lettre par lettre avec des lettres pièges, une erreur coûte une vie, toujours 10 patients par garde.",
  "look": {
   "level": 4,
   "style": "Patient and monitor",
