@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "themes": [
     "Organes et anatomie",
     "Symptômes",
@@ -1337,6 +1337,48 @@
           "pension d'invalidité"
         ]
       ]
+    },
+    {
+      "id": "shapaat",
+      "he": "שַׁפַּעַת",
+      "tr": "shapa'at",
+      "fr": "grippe",
+      "note": "f., racine שׁ-פ-ע",
+      "theme": null,
+      "added": "2026-12-23",
+      "ex": [
+        [
+          "תַּסְמִינִים דְּמוּיֵי שַׁפַּעַת",
+          "tasminim dmuyei shapa'at",
+          "syndrome grippal"
+        ],
+        [
+          "סִבּוּכֵי שַׁפַּעַת",
+          "sibukhei shapa'at",
+          "complications de la grippe"
+        ]
+      ]
+    },
+    {
+      "id": "meshakekh-keevim",
+      "he": "מְשַׁכֵּךְ כְּאֵבִים",
+      "tr": "meshakekh ke'evim",
+      "fr": "antalgique",
+      "note": "m., pl. מְשַׁכְּכֵי כְּאֵבִים, racine שׁ-כ-כ",
+      "theme": null,
+      "added": "2026-12-23",
+      "ex": [
+        [
+          "לָקַחְתָּ מְשַׁכֵּךְ כְּאֵבִים?",
+          "lakahta meshakekh ke'evim",
+          "avez-vous pris un antalgique ?"
+        ],
+        [
+          "מְשַׁכְּכֵי כְּאֵבִים לְפִי הַצֹּרֶךְ",
+          "meshakekhei ke'evim lefi ha-tsorekh",
+          "antalgiques si besoin"
+        ]
+      ]
     }
   ],
   "grammar": [
@@ -1594,6 +1636,16 @@
         "« Seulement » : בִּלְבַד se place après le groupe, רַק avant. לְשִׁמּוּשׁ חִיצוֹנִי בִּלְבַד (le-shimush hitsoni bilvad) : usage externe uniquement.",
         "« Non pas X mais Y » = לֹא X אֶלָּא Y, jamais אֲבָל : לֹא מְדֻבָּר בְּשָׁבָץ אֶלָּא בְּמִיגְרֶנָה (lo medubar be-shavats ela be-migrena) : il ne s'agit pas d'un AVC mais d'une migraine."
       ]
+    },
+    {
+      "id": "comparaison-correlation",
+      "title": "Comparaison et corrélation : מֵאֲשֶׁר, בְּיוֹתֵר, כְּכָל שֶׁ… כָּךְ",
+      "added": "2026-12-23",
+      "body": [
+        "« Plus que » : מִ־ devant un nom, מֵאֲשֶׁר devant une préposition ou une proposition. לַחַץ הַדָּם גָּבוֹהַּ מֵהָרָגִיל (lahats ha-dam gavoha meha-ragil) : la tension est plus haute que d'habitude. הַכְּאֵב חָזָק יוֹתֵר בַּלַּיְלָה מֵאֲשֶׁר בַּיּוֹם (ha-ke'ev hazak yoter ba-layla me'asher ba-yom) : la douleur est plus forte la nuit que le jour.",
+        "Superlatif écrit = article + adjectif + בְּיוֹתֵר : הַטִּפּוּל הַיָּעִיל בְּיוֹתֵר (ha-tipul ha-ya'il be-yoter), le traitement le plus efficace ; à l'oral, הַטִּפּוּל הֲכִי יָעִיל. Sans article, יָעִיל בְּיוֹתֵר = « extrêmement efficace ».",
+        "« Plus… plus… » = כְּכָל שֶׁ… כָּךְ : כְּכָל שֶׁהַטִּפּוּל מַתְחִיל מֻקְדָּם יוֹתֵר, כָּךְ הַפְּרוֹגְנוֹזָה טוֹבָה יוֹתֵר (kekhol she-ha-tipul mathil mukdam yoter, kakh ha-prognoza tova yoter) : plus le traitement commence tôt, meilleur est le pronostic. Dans les courriers, כְּכָל שֶׁ + futur signifie aussi « si, dans la mesure où » : כְּכָל שֶׁיִּהְיֶה צֹרֶךְ (kekhol she-yihye tsorekh), si besoin."
+      ]
     }
   ],
   "lessons": [
@@ -1772,6 +1824,14 @@
         "bituah-leumi"
       ],
       "grammar": "exception-restriction"
+    },
+    {
+      "date": "2026-12-23",
+      "words": [
+        "shapaat",
+        "meshakekh-keevim"
+      ],
+      "grammar": "comparaison-correlation"
     }
   ],
   "quizzes": [
