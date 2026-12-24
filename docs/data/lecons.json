@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "themes": [
     "Organes et anatomie",
     "Symptômes",
@@ -1379,6 +1379,48 @@
           "antalgiques si besoin"
         ]
       ]
+    },
+    {
+      "id": "mishtah-garon",
+      "he": "מִשְׁטַח גָּרוֹן",
+      "tr": "mishtah garon",
+      "fr": "prélèvement de gorge",
+      "note": "m., pl. מִשְׁטְחֵי גָּרוֹן, racine שׁ-ט-ח",
+      "theme": null,
+      "added": "2026-12-24",
+      "ex": [
+        [
+          "מִשְׁטַח גָּרוֹן חִיּוּבִי / שְׁלִילִי",
+          "mishtah garon hiyuvi / shlili",
+          "prélèvement de gorge positif / négatif"
+        ],
+        [
+          "לָקַחְנוּ מִשְׁטַח גָּרוֹן לְתַרְבִּית",
+          "lakahnu mishtah garon le-tarbit",
+          "nous avons fait un prélèvement de gorge pour culture"
+        ]
+      ]
+    },
+    {
+      "id": "ha-keev-makrin",
+      "he": "הַכְּאֵב מַקְרִין לְמָקוֹם אַחֵר?",
+      "tr": "ha-ke'ev makrin le-makom aher?",
+      "fr": "la douleur irradie-t-elle ailleurs ?",
+      "note": "hif'il, racine ק-ר-נ",
+      "theme": null,
+      "added": "2026-12-24",
+      "ex": [
+        [
+          "כְּאֵב בֶּחָזֶה הַמַּקְרִין לְיָד שְׂמֹאל",
+          "ke'ev be-haze ha-makrin le-yad smol",
+          "douleur thoracique irradiant au bras gauche"
+        ],
+        [
+          "כְּאֵב גַּב תַּחְתּוֹן עִם הַקְרָנָה לָרֶגֶל",
+          "ke'ev gav tahton im hakrana la-regel",
+          "lombalgie avec irradiation dans la jambe"
+        ]
+      ]
     }
   ],
   "grammar": [
@@ -1646,6 +1688,16 @@
         "Superlatif écrit = article + adjectif + בְּיוֹתֵר : הַטִּפּוּל הַיָּעִיל בְּיוֹתֵר (ha-tipul ha-ya'il be-yoter), le traitement le plus efficace ; à l'oral, הַטִּפּוּל הֲכִי יָעִיל. Sans article, יָעִיל בְּיוֹתֵר = « extrêmement efficace ».",
         "« Plus… plus… » = כְּכָל שֶׁ… כָּךְ : כְּכָל שֶׁהַטִּפּוּל מַתְחִיל מֻקְדָּם יוֹתֵר, כָּךְ הַפְּרוֹגְנוֹזָה טוֹבָה יוֹתֵר (kekhol she-ha-tipul mathil mukdam yoter, kakh ha-prognoza tova yoter) : plus le traitement commence tôt, meilleur est le pronostic. Dans les courriers, כְּכָל שֶׁ + futur signifie aussi « si, dans la mesure où » : כְּכָל שֶׁיִּהְיֶה צֹרֶךְ (kekhol she-yihye tsorekh), si besoin."
       ]
+    },
+    {
+      "id": "duree-delai",
+      "title": "Durée et délai : מִזֶּה, כְּבָר, בְּמֶשֶׁךְ, לְמֶשֶׁךְ, תּוֹךְ, בְּעוֹד",
+      "added": "2026-12-24",
+      "body": [
+        "« Depuis » + durée, l'état continue = présent + מִזֶּה (écrit) ou כְּבָר (oral). סוֹבֵל מִכְּאֵבֵי בֶּטֶן מִזֶּה שְׁלוֹשָׁה שָׁבוּעוֹת (sovel mi-ke'evei beten mi-ze shlosha shavu'ot) : souffre de douleurs abdominales depuis trois semaines. Avec un point de départ, מֵאָז : מֵאָז הַנִּתּוּחַ (me'az ha-nituah), depuis l'opération.",
+        "« Pendant » : בְּמֶשֶׁךְ pour une durée écoulée, לְמֶשֶׁךְ pour une durée prévue ; l'usage les confond souvent. אַנְטִיבְּיוֹטִיקָה לְמֶשֶׁךְ שִׁבְעָה יָמִים (antibiyotika le-meshekh shiv'a yamim) : antibiotiques pendant sept jours.",
+        "תּוֹךְ = délai maximal, בְּעוֹד = échéance, לִפְנֵי = « il y a ». לַחֲזֹר לְבִקֹּרֶת תּוֹךְ שְׁבוּעַיִם (lahzor le-vikoret tokh shvu'ayim) : revenir en contrôle sous deux semaines ; בְּעוֹד שְׁבוּעַיִם (be'od shvu'ayim) : dans deux semaines."
+      ]
     }
   ],
   "lessons": [
@@ -1832,6 +1884,14 @@
         "meshakekh-keevim"
       ],
       "grammar": "comparaison-correlation"
+    },
+    {
+      "date": "2026-12-24",
+      "words": [
+        "mishtah-garon",
+        "ha-keev-makrin"
+      ],
+      "grammar": "duree-delai"
     }
   ],
   "quizzes": [
