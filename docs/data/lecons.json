@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "themes": [
     "Organes et anatomie",
     "Symptômes",
@@ -1260,7 +1260,7 @@
       "tr": "ayefut",
       "fr": "fatigue",
       "note": "f., racine ע-י-ף",
-      "theme": null,
+      "theme": "Symptômes",
       "added": "2026-12-21",
       "ex": [
         [
@@ -1281,7 +1281,7 @@
       "tr": "iruy",
       "fr": "perfusion intraveineuse",
       "note": "m., pl. עֵרוּיִים, racine ע-ר-ה",
-      "theme": null,
+      "theme": "Soignants, patients, traitements",
       "added": "2026-12-21",
       "ex": [
         [
@@ -1302,7 +1302,7 @@
       "tr": "kis mara",
       "fr": "vésicule biliaire",
       "note": "m., avec article : כִּיס הַמָּרָה ; מָרָה = bile",
-      "theme": null,
+      "theme": "Organes et anatomie",
       "added": "2026-12-22",
       "ex": [
         [
@@ -1323,7 +1323,7 @@
       "tr": "bituah le'umi",
       "fr": "assurance nationale : invalidité, accidents du travail, maternité",
       "note": "m., racine ב-ט-ח",
-      "theme": null,
+      "theme": "Système de santé israélien",
       "added": "2026-12-22",
       "ex": [
         [
@@ -1344,7 +1344,7 @@
       "tr": "shapa'at",
       "fr": "grippe",
       "note": "f., racine שׁ-פ-ע",
-      "theme": null,
+      "theme": "Maladies et diagnostics",
       "added": "2026-12-23",
       "ex": [
         [
@@ -1365,7 +1365,7 @@
       "tr": "meshakekh ke'evim",
       "fr": "antalgique",
       "note": "m., pl. מְשַׁכְּכֵי כְּאֵבִים, racine שׁ-כ-כ",
-      "theme": null,
+      "theme": "Soignants, patients, traitements",
       "added": "2026-12-23",
       "ex": [
         [
@@ -1386,7 +1386,7 @@
       "tr": "mishtah garon",
       "fr": "prélèvement de gorge",
       "note": "m., pl. מִשְׁטְחֵי גָּרוֹן, racine שׁ-ט-ח",
-      "theme": null,
+      "theme": "Examens",
       "added": "2026-12-24",
       "ex": [
         [
@@ -1407,7 +1407,7 @@
       "tr": "ha-ke'ev makrin le-makom aher?",
       "fr": "la douleur irradie-t-elle ailleurs ?",
       "note": "hif'il, racine ק-ר-נ",
-      "theme": null,
+      "theme": "En consultation",
       "added": "2026-12-24",
       "ex": [
         [
@@ -1419,6 +1419,48 @@
           "כְּאֵב גַּב תַּחְתּוֹן עִם הַקְרָנָה לָרֶגֶל",
           "ke'ev gav tahton im hakrana la-regel",
           "lombalgie avec irradiation dans la jambe"
+        ]
+      ]
+    },
+    {
+      "id": "anemya",
+      "he": "אֲנֶמְיָה",
+      "tr": "anemya",
+      "fr": "anémie",
+      "note": "f.",
+      "theme": "Maladies et diagnostics",
+      "added": "2026-12-25",
+      "ex": [
+        [
+          "אֲנֶמְיָה מֵחֹסֶר בַּרְזֶל",
+          "anemya me-hoser barzel",
+          "anémie ferriprive"
+        ],
+        [
+          "הֻפְנָה לְבֵרוּר אֲנֶמְיָה",
+          "hufna le-verur anemya",
+          "adressé pour bilan d'anémie"
+        ]
+      ]
+    },
+    {
+      "id": "herayon",
+      "he": "הֵרָיוֹן",
+      "tr": "herayon",
+      "fr": "grossesse",
+      "note": "m., pl. הֵרְיוֹנוֹת, racine ה-ר-ה",
+      "theme": "Antécédents et terrain",
+      "added": "2026-12-25",
+      "ex": [
+        [
+          "יֵשׁ אֶפְשָׁרוּת שֶׁאַתְּ בְּהֵרָיוֹן?",
+          "yesh efsharut she-at be-herayon?",
+          "est-il possible que vous soyez enceinte ?"
+        ],
+        [
+          "בְּדִיקַת הֵרָיוֹן",
+          "bdikat herayon",
+          "test de grossesse"
         ]
       ]
     }
@@ -1698,6 +1740,16 @@
         "« Pendant » : בְּמֶשֶׁךְ pour une durée écoulée, לְמֶשֶׁךְ pour une durée prévue ; l'usage les confond souvent. אַנְטִיבְּיוֹטִיקָה לְמֶשֶׁךְ שִׁבְעָה יָמִים (antibiyotika le-meshekh shiv'a yamim) : antibiotiques pendant sept jours.",
         "תּוֹךְ = délai maximal, בְּעוֹד = échéance, לִפְנֵי = « il y a ». לַחֲזֹר לְבִקֹּרֶת תּוֹךְ שְׁבוּעַיִם (lahzor le-vikoret tokh shvu'ayim) : revenir en contrôle sous deux semaines ; בְּעוֹד שְׁבוּעַיִם (be'od shvu'ayim) : dans deux semaines."
       ]
+    },
+    {
+      "id": "possibilite",
+      "title": "Possibilité : נִתָּן לְ־, forme קָטִיל (הָפִיךְ), בַּר־ / בַּת־",
+      "added": "2026-12-25",
+      "body": [
+        "« On peut » écrit et impersonnel = נִתָּן לְ־ + infinitif, invariable ; négation לֹא נִתָּן. לֹא נִתָּן לִשְׁלֹל שֶׁבֶר (lo nitan lishlol shever) : on ne peut pas exclure une fracture. À l'oral : אִי אֶפְשָׁר לִשְׁלֹל שֶׁבֶר.",
+        "« -able, -ible » = forme קָטִיל, accordée avec le nom ; le contraire se fait avec בִּלְתִּי. נֵזֶק בִּלְתִּי הָפִיךְ (nezek bilti hafikh) : lésion irréversible ; גִּדּוּל נָתִיחַ (gidul natiah) : tumeur opérable.",
+        "בַּר־ (m.) / בַּת־ (f.) + nom d'action = « susceptible de » : מַחֲלָה בַּת־רִפּוּי (mahala bat-ripuy), maladie curable. Le genre suit le nom qualifié, donc pas ~~מַחֲלָה בַּר־רִפּוּי~~."
+      ]
     }
   ],
   "lessons": [
@@ -1892,6 +1944,14 @@
         "ha-keev-makrin"
       ],
       "grammar": "duree-delai"
+    },
+    {
+      "date": "2026-12-25",
+      "words": [
+        "anemya",
+        "herayon"
+      ],
+      "grammar": "possibilite"
     }
   ],
   "quizzes": [
@@ -2574,6 +2634,143 @@
           ],
           "a": 0,
           "x": "תְּרִיס = bouclier : la « glande bouclier ». Surrénale = בַּלּוּטַת הָאַדְרֶנָל."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "questions": [
+        {
+          "k": "QCM hébreu → français",
+          "p": "Que signifie :",
+          "he": "קִצְבַּת נָכוּת",
+          "o": [
+            "pension d'invalidité",
+            "arrêt maladie",
+            "congé maternité",
+            "engagement de prise en charge"
+          ],
+          "a": 0,
+          "x": "קִצְבָּה = allocation, pension ; נָכוּת = invalidité. Elle est versée par בִּטּוּחַ לְאֻמִּי."
+        },
+        {
+          "k": "QCM français → hébreu",
+          "p": "Comment dit-on « antalgique » ?",
+          "o": [
+            "מְשַׁכֵּךְ כְּאֵבִים",
+            "עֵרוּי נוֹזְלִים",
+            "אַנְטִיבְּיוֹטִיקָה",
+            "מִשְׁחָה"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "מְשַׁכֵּךְ כְּאֵבִים = « qui apaise les douleurs » (racine שׁ־כ־כ). Les autres : perfusion, antibiotiques, pommade."
+        },
+        {
+          "k": "Compléter la smikhout",
+          "p": "« Complications de la grippe » :",
+          "he": "___ שַׁפַּעַת",
+          "o": [
+            "סִבּוּכֵי",
+            "סִבּוּכִים",
+            "הַסִּבּוּכִים",
+            "סִבּוּכוֹת"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "Au pluriel construit, ־ִים devient ־ֵי : סִבּוּכִים → סִבּוּכֵי שַׁפַּעַת. Pas d'article sur le premier terme."
+        },
+        {
+          "k": "Repérer la phrase correcte",
+          "p": "« Il ne s'agit pas d'un AVC mais d'une migraine » :",
+          "o": [
+            "לֹא מְדֻבָּר בְּשָׁבָץ אֶלָּא בְּמִיגְרֶנָה",
+            "לֹא מְדֻבָּר בְּשָׁבָץ אֲבָל בְּמִיגְרֶנָה",
+            "לֹא מְדֻבָּר בְּשָׁבָץ לְמַעֵט מִיגְרֶנָה",
+            "לֹא מְדֻבָּר בְּשָׁבָץ פְּרָט לְמִיגְרֶנָה"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "« Non pas X mais Y » = לֹא X אֶלָּא Y. לְמַעֵט et פְּרָט לְ־ veulent dire « sauf »."
+        },
+        {
+          "k": "Compléter",
+          "p": "« Souffre de douleurs abdominales depuis trois semaines » :",
+          "he": "סוֹבֵל מִכְּאֵבֵי בֶּטֶן ___ שְׁלוֹשָׁה שָׁבוּעוֹת",
+          "o": [
+            "מִזֶּה",
+            "מֵאָז",
+            "תּוֹךְ",
+            "בְּעוֹד"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "Durée d'un état qui continue : présent + מִזֶּה. מֵאָז veut un point de départ (מֵאָז הַנִּתּוּחַ) ; תּוֹךְ = sous, בְּעוֹד = dans."
+        },
+        {
+          "k": "Traduire une phrase de consultation",
+          "p": "« La douleur irradie-t-elle ailleurs ? » :",
+          "o": [
+            "הַכְּאֵב מַקְרִין לְמָקוֹם אַחֵר?",
+            "הַכְּאֵב מַקְרִינָה לְמָקוֹם אַחֵר?",
+            "הַכְּאֵב מַקְרִין לְמָקוֹם אַחֶרֶת?",
+            "הַכְּאֵב מִתְלוֹנֵן לְמָקוֹם אַחֵר?"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "כְּאֵב et מָקוֹם sont masculins : מַקְרִין, אַחֵר. מִתְלוֹנֵן = se plaint : c'est le patient, pas la douleur."
+        },
+        {
+          "k": "Style compte-rendu",
+          "p": "« On ne peut pas exclure une fracture » :",
+          "o": [
+            "לֹא נִתָּן לִשְׁלֹל שֶׁבֶר",
+            "לֹא נִתֶּנֶת לִשְׁלֹל שֶׁבֶר",
+            "לֹא נִתָּן שׁוֹלֵל שֶׁבֶר",
+            "לֹא נִתָּן נִשְׁלַל שֶׁבֶר"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "נִתָּן לְ־ + infinitif est impersonnel, donc invariable. À l'oral : אִי אֶפְשָׁר לִשְׁלֹל."
+        },
+        {
+          "k": "QCM hébreu → français",
+          "p": "Dans un dossier :",
+          "he": "שְׁנוֹת קֻפְסָה",
+          "o": [
+            "paquets-années",
+            "années de sevrage",
+            "cigarettes par jour",
+            "âge de début du tabagisme"
+          ],
+          "a": 0,
+          "x": "קֻפְסָה = paquet ; שְׁנוֹת = état construit pluriel de שָׁנָה. Tabagisme = עִשּׁוּן."
+        },
+        {
+          "k": "QCM français → hébreu",
+          "p": "Comment dit-on « panier de soins » ?",
+          "o": [
+            "סַל הַבְּרִיאוּת",
+            "קֻפַּת חוֹלִים",
+            "בִּטּוּחַ לְאֻמִּי",
+            "הִתְחַיְּבוּת"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "סַל = panier, בְּרִיאוּת = santé. Les autres : caisse maladie, assurance nationale, engagement de prise en charge."
+        },
+        {
+          "k": "Repérer la forme correcte",
+          "p": "« À son arrivée aux urgences » (un homme, style écrit) :",
+          "o": [
+            "בְּהַגִּיעוֹ לַמִּיּוּן",
+            "בְּהַגִּיעָהּ לַמִּיּוּן",
+            "בִּלְהַגִּיעַ לַמִּיּוּן",
+            "כְּשֶׁהַגִּיעוֹ לַמִּיּוּן"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "Préposition + infinitif sans לְ + suffixe : בְּהַגִּיעוֹ (lui), בְּהַגִּיעָהּ (elle). À l'oral : כְּשֶׁהִגִּיעַ."
         }
       ]
     }
