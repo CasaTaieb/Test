@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-25",
+  "updated": "2026-12-28",
   "themes": [
     "Organes et anatomie",
     "Symptômes",
@@ -1463,6 +1463,48 @@
           "test de grossesse"
         ]
       ]
+    },
+    {
+      "id": "dfikot-lev",
+      "he": "דְּפִיקוֹת לֵב",
+      "tr": "dfikot lev",
+      "fr": "palpitations",
+      "note": "f. pl., racine ד-פ-ק, comme דֹּפֶק",
+      "theme": null,
+      "added": "2026-12-28",
+      "ex": [
+        [
+          "אַתָּה מַרְגִּישׁ דְּפִיקוֹת לֵב?",
+          "ata margish dfikot lev?",
+          "ressentez-vous des palpitations ?"
+        ],
+        [
+          "דְּפִיקוֹת לֵב בִּמְנוּחָה",
+          "dfikot lev bi-mnuha",
+          "palpitations au repos"
+        ]
+      ]
+    },
+    {
+      "id": "mirpaa",
+      "he": "מִרְפָּאָה",
+      "tr": "mirpa'a",
+      "fr": "centre de consultation, dispensaire",
+      "note": "f., pl. מִרְפָּאוֹת, smikhout מִרְפְּאַת, racine ר-פ-א",
+      "theme": null,
+      "added": "2026-12-28",
+      "ex": [
+        [
+          "מִרְפְּאוֹת חוּץ",
+          "mirpe'ot huts",
+          "consultations externes de l'hôpital"
+        ],
+        [
+          "הֻזְמַן לְבִקֹּרֶת בְּמִרְפְּאַת קַרְדְּיוֹלוֹגְיָה",
+          "huzman le-vikoret be-mirpe'at kardiologya",
+          "convoqué en contrôle à la consultation de cardiologie"
+        ]
+      ]
     }
   ],
   "grammar": [
@@ -1750,6 +1792,16 @@
         "« -able, -ible » = forme קָטִיל, accordée avec le nom ; le contraire se fait avec בִּלְתִּי. נֵזֶק בִּלְתִּי הָפִיךְ (nezek bilti hafikh) : lésion irréversible ; גִּדּוּל נָתִיחַ (gidul natiah) : tumeur opérable.",
         "בַּר־ (m.) / בַּת־ (f.) + nom d'action = « susceptible de » : מַחֲלָה בַּת־רִפּוּי (mahala bat-ripuy), maladie curable. Le genre suit le nom qualifié, donc pas ~~מַחֲלָה בַּר־רִפּוּי~~."
       ]
+    },
+    {
+      "id": "probabilite-risque",
+      "title": "Probabilité et risque : עָשׂוּי לְ־, עָלוּל לְ־, צָפוּי לְ־",
+      "added": "2026-12-28",
+      "body": [
+        "« Peut, pourrait » + infinitif, accordé avec le sujet. עָלוּל = risque, effet indésirable : הַתְּרוּפָה עֲלוּלָה לִגְרֹם לִבְחִילָה (ha-trufa alula ligrom li-vhila) : le médicament peut provoquer des nausées. עָשׂוּי = neutre ou favorable : הַטִּפּוּל עָשׂוּי לְהָקֵל עַל הַכְּאֵב (ha-tipul asuy lehakel al ha-ke'ev) : le traitement peut soulager la douleur.",
+        "La norme soignée évite donc ~~הַטִּפּוּל עָלוּל לַעֲזֹר~~ pour un effet souhaité. À l'oral, יָכוֹל לְ־ couvre les deux : זֶה יָכוֹל לִגְרֹם לִבְחִילָה.",
+        "צָפוּי = attendu, prévu : הַמְּטֻפֶּלֶת צְפוּיָה לְהִשְׁתַּחְרֵר מָחָר (ha-metupelet tsfuya lehishtahrer mahar) : la sortie de la patiente est prévue demain."
+      ]
     }
   ],
   "lessons": [
@@ -1952,6 +2004,14 @@
         "herayon"
       ],
       "grammar": "possibilite"
+    },
+    {
+      "date": "2026-12-28",
+      "words": [
+        "dfikot-lev",
+        "mirpaa"
+      ],
+      "grammar": "probabilite-risque"
     }
   ],
   "quizzes": [
