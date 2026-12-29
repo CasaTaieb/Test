@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "themes": [
     "Organes et anatomie",
     "Symptômes",
@@ -1505,6 +1505,48 @@
           "convoqué en contrôle à la consultation de cardiologie"
         ]
       ]
+    },
+    {
+      "id": "mivhan-maamats",
+      "he": "מִבְחַן מַאֲמָץ",
+      "tr": "mivhan ma'amats",
+      "fr": "épreuve d'effort",
+      "note": "m., pl. מִבְחֲנֵי מַאֲמָץ, syn. אֶרְגּוֹמֶטְרִיָּה",
+      "theme": null,
+      "added": "2026-12-29",
+      "ex": [
+        [
+          "הֻפְנָה לְמִבְחַן מַאֲמָץ",
+          "hufna le-mivhan ma'amats",
+          "adressé pour une épreuve d'effort"
+        ],
+        [
+          "כְּאֵבִים בֶּחָזֶה בְּמַאֲמָץ",
+          "ke'evim be-haze be-ma'amats",
+          "douleurs thoraciques à l'effort"
+        ]
+      ]
+    },
+    {
+      "id": "mashef",
+      "he": "מַשְׁאֵף",
+      "tr": "mash'ef",
+      "fr": "inhalateur",
+      "note": "m., pl. מַשְׁאֲפִים, racine שׁ-א-פ",
+      "theme": null,
+      "added": "2026-12-29",
+      "ex": [
+        [
+          "אֵיךְ אַתָּה מִשְׁתַּמֵּשׁ בַּמַּשְׁאֵף?",
+          "eikh ata mishtamesh ba-mash'ef?",
+          "comment utilisez-vous l'inhalateur ?"
+        ],
+        [
+          "שְׁתֵּי שְׁאִיפוֹת פַּעֲמַיִם בְּיוֹם",
+          "shtei she'ifot pa'amayim be-yom",
+          "deux bouffées deux fois par jour"
+        ]
+      ]
     }
   ],
   "grammar": [
@@ -1802,6 +1844,16 @@
         "La norme soignée évite donc ~~הַטִּפּוּל עָלוּל לַעֲזֹר~~ pour un effet souhaité. À l'oral, יָכוֹל לְ־ couvre les deux : זֶה יָכוֹל לִגְרֹם לִבְחִילָה.",
         "צָפוּי = attendu, prévu : הַמְּטֻפֶּלֶת צְפוּיָה לְהִשְׁתַּחְרֵר מָחָר (ha-metupelet tsfuya lehishtahrer mahar) : la sortie de la patiente est prévue demain."
       ]
+    },
+    {
+      "id": "circonstanciel-etat",
+      "title": "Circonstanciel d'état (תֵּאוּר מַצָּב) : כְּשֶׁהוּא + participe, בְּ־ + nom, תּוֹךְ כְּדֵי",
+      "added": "2026-12-29",
+      "body": [
+        "Pour l'état du patient au moment de l'action, l'écrit emploie כְּשֶׁ + pronom + participe ou adjectif, accordés avec le patient : הִגִּיעַ לַמִּיּוּן כְּשֶׁהוּא מְבֻלְבָּל (higi'a la-miyun kshe-hu mevulbal) : arrivé aux urgences confus. Au féminin : הִגִּיעָה כְּשֶׁהִיא מִתְקַשָּׁה לִנְשֹׁם (higi'a kshe-hi mitkasha linshom) : arrivée avec une gêne respiratoire. Pas de הָיָה, même dans un récit au passé.",
+        "Avec un nom, בְּ־ suffit : הִתְקַבֵּל בְּהַכָּרָה מְלֵאָה (hitkabel be-hakara mele'a) : admis pleinement conscient ; שֻׁחְרַר בְּמַצָּב כְּלָלִי טוֹב (shuhrar be-matsav klali tov) : sorti en bon état général.",
+        "תּוֹךְ כְּדֵי + nom d'action = « pendant, en faisant » : הַכְּאֵב מוֹפִיעַ תּוֹךְ כְּדֵי הֲלִיכָה (ha-ke'ev mofi'a tokh kdei halikha) : la douleur apparaît à la marche."
+      ]
     }
   ],
   "lessons": [
@@ -2012,6 +2064,14 @@
         "mirpaa"
       ],
       "grammar": "probabilite-risque"
+    },
+    {
+      "date": "2026-12-29",
+      "words": [
+        "mivhan-maamats",
+        "mashef"
+      ],
+      "grammar": "circonstanciel-etat"
     }
   ],
   "quizzes": [
