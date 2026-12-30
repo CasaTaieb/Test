@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "themes": [
     "Organes et anatomie",
     "Symptômes",
@@ -1547,6 +1547,48 @@
           "deux bouffées deux fois par jour"
         ]
       ]
+    },
+    {
+      "id": "lavlav",
+      "he": "לַבְלָב",
+      "tr": "lavlav",
+      "fr": "pancréas",
+      "note": "m.",
+      "theme": null,
+      "added": "2026-12-30",
+      "ex": [
+        [
+          "דַּלֶּקֶת לַבְלָב חֲרִיפָה",
+          "daleket lavlav harifa",
+          "pancréatite aiguë"
+        ],
+        [
+          "סַרְטַן הַלַּבְלָב",
+          "sartan ha-lavlav",
+          "cancer du pancréas"
+        ]
+      ]
+    },
+    {
+      "id": "torid-et-ha-hultsa",
+      "he": "תּוֹרִיד / תּוֹרִידִי אֶת הַחֻלְצָה",
+      "tr": "torid / toridi et ha-hultsa",
+      "fr": "enlevez votre haut (m. / f.)",
+      "note": "hif'il, racine י-ר-ד",
+      "theme": null,
+      "added": "2026-12-30",
+      "ex": [
+        [
+          "אֲנִי רוֹצֶה לְהַקְשִׁיב לָרֵאוֹת",
+          "ani rotse lehakshiv la-re'ot",
+          "je veux écouter vos poumons"
+        ],
+        [
+          "אֶפְשָׁר לְהִתְלַבֵּשׁ",
+          "efshar lehitlabesh",
+          "vous pouvez vous rhabiller"
+        ]
+      ]
     }
   ],
   "grammar": [
@@ -1854,6 +1896,16 @@
         "Avec un nom, בְּ־ suffit : הִתְקַבֵּל בְּהַכָּרָה מְלֵאָה (hitkabel be-hakara mele'a) : admis pleinement conscient ; שֻׁחְרַר בְּמַצָּב כְּלָלִי טוֹב (shuhrar be-matsav klali tov) : sorti en bon état général.",
         "תּוֹךְ כְּדֵי + nom d'action = « pendant, en faisant » : הַכְּאֵב מוֹפִיעַ תּוֹךְ כְּדֵי הֲלִיכָה (ha-ke'ev mofi'a tokh kdei halikha) : la douleur apparaît à la marche."
       ]
+    },
+    {
+      "id": "nombre-nom-defini",
+      "title": "Nombre + nom défini : שְׁלֹשֶׁת הַיָּמִים, שְׁתֵּי הָרַגְלַיִם, שְׁנֵיהֶם",
+      "added": "2026-12-30",
+      "body": [
+        "Devant un nom défini, le nombre passe à l'état construit et l'article va sur le nom seul. Masculin : שְׁלֹשָׁה יָמִים → שְׁלֹשֶׁת הַיָּמִים ; de même שְׁנֵי, אַרְבַּעַת, חֲמֵשֶׁת. כְּאֵבֵי בֶּטֶן בִּשְׁלֹשֶׁת הַיָּמִים הָאַחֲרוֹנִים (ke'evei beten bi-shloshet ha-yamim ha-aharonim) : douleurs abdominales ces trois derniers jours. À l'oral, on entend ~~הַשְּׁלֹשָׁה יָמִים~~ : à éviter à l'écrit.",
+        "Féminin : שְׁתַּיִם → שְׁתֵּי ; à partir de trois, la forme courante ne change pas. נְפִיחוּת בִּשְׁתֵּי הָרַגְלַיִם (nefihut bi-shtei ha-raglayim) : gonflement des deux jambes ; בְּאַרְבַּע הַשָּׁעוֹת הָאַחֲרוֹנוֹת (be-arba ha-sha'ot ha-aharonot) : ces quatre dernières heures.",
+        "« Tous les deux » = שְׁנֵיהֶם / שְׁתֵּיהֶן : שְׁנֵי הַהוֹרִים סוֹבְלִים מִסֻּכֶּרֶת, שְׁנֵיהֶם מְטֻפָּלִים בְּאִינְסוּלִין (shnei ha-horim sovlim mi-sukeret, shneihem metupalim be-insulin) : les deux parents sont diabétiques, tous deux sous insuline."
+      ]
     }
   ],
   "lessons": [
@@ -2072,6 +2124,14 @@
         "mashef"
       ],
       "grammar": "circonstanciel-etat"
+    },
+    {
+      "date": "2026-12-30",
+      "words": [
+        "lavlav",
+        "torid-et-ha-hultsa"
+      ],
+      "grammar": "nombre-nom-defini"
     }
   ],
   "quizzes": [
