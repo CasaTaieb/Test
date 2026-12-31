@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "themes": [
     "Organes et anatomie",
     "Symptômes",
@@ -1589,6 +1589,48 @@
           "vous pouvez vous rhabiller"
         ]
       ]
+    },
+    {
+      "id": "batseket",
+      "he": "בַּצֶּקֶת",
+      "tr": "batseket",
+      "fr": "œdème",
+      "note": "f., pl. בַּצָּקוֹת, racine ב-צ-ק, comme בָּצֵק, la pâte",
+      "theme": null,
+      "added": "2026-12-31",
+      "ex": [
+        [
+          "בַּצֶּקֶת רֵאוֹת",
+          "batseket re'ot",
+          "œdème pulmonaire"
+        ],
+        [
+          "יֵשׁ לְךָ בַּצָּקוֹת בָּרַגְלַיִם?",
+          "yesh lekha batsakot ba-raglayim?",
+          "avez-vous des œdèmes des jambes ?"
+        ]
+      ]
+    },
+    {
+      "id": "hishtatfut-atsmit",
+      "he": "הִשְׁתַּתְּפוּת עַצְמִית",
+      "tr": "hishtatfut atsmit",
+      "fr": "ticket modérateur, reste à charge",
+      "note": "f., racine שׁ-ת-ף",
+      "theme": null,
+      "added": "2026-12-31",
+      "ex": [
+        [
+          "פְּטוֹר מֵהִשְׁתַּתְּפוּת עַצְמִית",
+          "ptor me-hishtatfut atsmit",
+          "exonération du ticket modérateur"
+        ],
+        [
+          "תִּקְרַת תַּשְׁלוּם רִבְעוֹנִית",
+          "tikrat tashlum riv'onit",
+          "plafond de paiement trimestriel"
+        ]
+      ]
     }
   ],
   "grammar": [
@@ -1906,6 +1948,16 @@
         "Féminin : שְׁתַּיִם → שְׁתֵּי ; à partir de trois, la forme courante ne change pas. נְפִיחוּת בִּשְׁתֵּי הָרַגְלַיִם (nefihut bi-shtei ha-raglayim) : gonflement des deux jambes ; בְּאַרְבַּע הַשָּׁעוֹת הָאַחֲרוֹנוֹת (be-arba ha-sha'ot ha-aharonot) : ces quatre dernières heures.",
         "« Tous les deux » = שְׁנֵיהֶם / שְׁתֵּיהֶן : שְׁנֵי הַהוֹרִים סוֹבְלִים מִסֻּכֶּרֶת, שְׁנֵיהֶם מְטֻפָּלִים בְּאִינְסוּלִין (shnei ha-horim sovlim mi-sukeret, shneihem metupalim be-insulin) : les deux parents sont diabétiques, tous deux sous insuline."
       ]
+    },
+    {
+      "id": "inversion-verbe-sujet",
+      "title": "Inversion verbe-sujet à l'écrit : בַּבְּדִיקָה נִמְצְאָה רְגִישׁוּת",
+      "added": "2026-12-31",
+      "body": [
+        "Quand un complément ouvre la phrase, l'écrit place volontiers le verbe avant le sujet, et le verbe s'accorde avec ce sujet qui suit. בִּבְדִיקַת הַבֶּטֶן נִמְצְאָה רְגִישׁוּת מְפֻשֶּׁטֶת (bi-vdikat ha-beten nimtse'a rgishut mefushetet) : à l'examen de l'abdomen, sensibilité diffuse. בְּצִלּוּם הֶחָזֶה נִרְאֲתָה בַּצֶּקֶת רֵאוֹת (be-tsilum he-haze nir'ata batseket re'ot) : la radio thoracique montre un œdème pulmonaire.",
+        "Le piège : laisser le verbe au masculin singulier parce que le sujet n'est pas encore dit. ~~הָיָה לוֹ בְּחִילוֹת~~ s'entend à l'oral ; la forme correcte est הָיוּ לוֹ בְּחִילוֹת (hayu lo bhilot) : il a eu des nausées.",
+        "Si le sujet est un pronom, pas d'inversion : לְאַחַר הַטִּפּוּל הוּא הִשְׁתַּחְרֵר לְבֵיתוֹ (le-ahar ha-tipul hu hishtahrer le-veito) : après le traitement, il est rentré à domicile."
+      ]
     }
   ],
   "lessons": [
@@ -2132,6 +2184,14 @@
         "torid-et-ha-hultsa"
       ],
       "grammar": "nombre-nom-defini"
+    },
+    {
+      "date": "2026-12-31",
+      "words": [
+        "batseket",
+        "hishtatfut-atsmit"
+      ],
+      "grammar": "inversion-verbe-sujet"
     }
   ],
   "quizzes": [
