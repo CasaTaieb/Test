@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "themes": [
     "Organes et anatomie",
     "Symptômes",
@@ -1470,7 +1470,7 @@
       "tr": "dfikot lev",
       "fr": "palpitations",
       "note": "f. pl., racine ד-פ-ק, comme דֹּפֶק",
-      "theme": null,
+      "theme": "Symptômes",
       "added": "2026-12-28",
       "ex": [
         [
@@ -1491,7 +1491,7 @@
       "tr": "mirpa'a",
       "fr": "centre de consultation, dispensaire",
       "note": "f., pl. מִרְפָּאוֹת, smikhout מִרְפְּאַת, racine ר-פ-א",
-      "theme": null,
+      "theme": "Système de santé israélien",
       "added": "2026-12-28",
       "ex": [
         [
@@ -1512,7 +1512,7 @@
       "tr": "mivhan ma'amats",
       "fr": "épreuve d'effort",
       "note": "m., pl. מִבְחֲנֵי מַאֲמָץ, syn. אֶרְגּוֹמֶטְרִיָּה",
-      "theme": null,
+      "theme": "Examens",
       "added": "2026-12-29",
       "ex": [
         [
@@ -1533,7 +1533,7 @@
       "tr": "mash'ef",
       "fr": "inhalateur",
       "note": "m., pl. מַשְׁאֲפִים, racine שׁ-א-פ",
-      "theme": null,
+      "theme": "Soignants, patients, traitements",
       "added": "2026-12-29",
       "ex": [
         [
@@ -1554,7 +1554,7 @@
       "tr": "lavlav",
       "fr": "pancréas",
       "note": "m.",
-      "theme": null,
+      "theme": "Organes et anatomie",
       "added": "2026-12-30",
       "ex": [
         [
@@ -1575,7 +1575,7 @@
       "tr": "torid / toridi et ha-hultsa",
       "fr": "enlevez votre haut (m. / f.)",
       "note": "hif'il, racine י-ר-ד",
-      "theme": null,
+      "theme": "En consultation",
       "added": "2026-12-30",
       "ex": [
         [
@@ -1596,7 +1596,7 @@
       "tr": "batseket",
       "fr": "œdème",
       "note": "f., pl. בַּצָּקוֹת, racine ב-צ-ק, comme בָּצֵק, la pâte",
-      "theme": null,
+      "theme": "Symptômes",
       "added": "2026-12-31",
       "ex": [
         [
@@ -1617,7 +1617,7 @@
       "tr": "hishtatfut atsmit",
       "fr": "ticket modérateur, reste à charge",
       "note": "f., racine שׁ-ת-ף",
-      "theme": null,
+      "theme": "Système de santé israélien",
       "added": "2026-12-31",
       "ex": [
         [
@@ -1629,6 +1629,48 @@
           "תִּקְרַת תַּשְׁלוּם רִבְעוֹנִית",
           "tikrat tashlum riv'onit",
           "plafond de paiement trimestriel"
+        ]
+      ]
+    },
+    {
+      "id": "tsahevet",
+      "he": "צַהֶבֶת",
+      "tr": "tsahevet",
+      "fr": "ictère, jaunisse",
+      "note": "f., racine צ-ה-ב, comme צָהֹב, jaune",
+      "theme": "Maladies et diagnostics",
+      "added": "2027-01-01",
+      "ex": [
+        [
+          "צַהֶבֶת יִלּוֹדִים",
+          "tsahevet yilodim",
+          "ictère du nouveau-né"
+        ],
+        [
+          "הָעֵינַיִם שֶׁלְּךָ הִצְהִיבוּ?",
+          "ha-einayim shelkha hits'hivu?",
+          "vos yeux ont-ils jauni ?"
+        ]
+      ]
+    },
+    {
+      "id": "tefer",
+      "he": "תֶּפֶר",
+      "tr": "tefer",
+      "fr": "point de suture, fil",
+      "note": "m., pl. תְּפָרִים, racine ת-פ-ר, coudre",
+      "theme": "Soignants, patients, traitements",
+      "added": "2027-01-01",
+      "ex": [
+        [
+          "הוֹצָאַת תְּפָרִים בְּעוֹד עֲשָׂרָה יָמִים",
+          "hotsa'at tfarim be'od asara yamim",
+          "ablation des fils dans dix jours"
+        ],
+        [
+          "תְּפָרִים נְמַסִּים",
+          "tfarim nemasim",
+          "fils résorbables"
         ]
       ]
     }
@@ -1958,6 +2000,16 @@
         "Le piège : laisser le verbe au masculin singulier parce que le sujet n'est pas encore dit. ~~הָיָה לוֹ בְּחִילוֹת~~ s'entend à l'oral ; la forme correcte est הָיוּ לוֹ בְּחִילוֹת (hayu lo bhilot) : il a eu des nausées.",
         "Si le sujet est un pronom, pas d'inversion : לְאַחַר הַטִּפּוּל הוּא הִשְׁתַּחְרֵר לְבֵיתוֹ (le-ahar ha-tipul hu hishtahrer le-veito) : après le traitement, il est rentré à domicile."
       ]
+    },
+    {
+      "id": "double-smikhout",
+      "title": "Double smikhout (סְמִיכוּת כְּפוּלָה) : מַצָּבָהּ שֶׁל הַמְּטֻפֶּלֶת",
+      "added": "2027-01-01",
+      "body": [
+        "Registre soigné : un suffixe sur le nom annonce le possesseur, puis שֶׁל le nomme. מַצָּבָהּ שֶׁל הַמְּטֻפֶּלֶת יַצִּיב (matsavah shel ha-metupelet yatsiv) : l'état de la patiente est stable. À l'oral : הַמַּצָּב שֶׁל הַמְּטֻפֶּלֶת.",
+        "Le suffixe s'accorde avec le possesseur, pas avec la chose possédée : גִּילוֹ שֶׁל הַחוֹלֶה (gilo shel ha-hole), l'âge du malade ; תְּלוּנוֹתֶיהָ שֶׁל הַחוֹלָה (tlunoteha shel ha-hola), les plaintes de la malade. Avec la famille, la tournure est courante même à l'oral : אִשְׁתּוֹ שֶׁל הַמְּטֻפָּל (ishto shel ha-metupal), la femme du patient.",
+        "Le nom suffixé est déjà défini, donc jamais d'article devant : ~~הַמַּצָּבוֹ שֶׁל הַחוֹלֶה~~. Dans un titre ou une note brève, la smikhout simple suffit : מַצַּב הַחוֹלֶה (matsav ha-hole)."
+      ]
     }
   ],
   "lessons": [
@@ -2192,6 +2244,14 @@
         "hishtatfut-atsmit"
       ],
       "grammar": "inversion-verbe-sujet"
+    },
+    {
+      "date": "2027-01-01",
+      "words": [
+        "tsahevet",
+        "tefer"
+      ],
+      "grammar": "double-smikhout"
     }
   ],
   "quizzes": [
@@ -3011,6 +3071,143 @@
           "a": 0,
           "r": true,
           "x": "Préposition + infinitif sans לְ + suffixe : בְּהַגִּיעוֹ (lui), בְּהַגִּיעָהּ (elle). À l'oral : כְּשֶׁהִגִּיעַ."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "questions": [
+        {
+          "k": "QCM hébreu → français",
+          "p": "Que signifie :",
+          "he": "דַּלֶּקֶת לַבְלָב חֲרִיפָה",
+          "o": [
+            "pancréatite aiguë",
+            "cholécystite aiguë",
+            "hépatite aiguë",
+            "gastrite aiguë"
+          ],
+          "a": 0,
+          "x": "לַבְלָב = pancréas. Les autres : vésicule = כִּיס מָרָה, foie = כָּבֵד, estomac = קֵבָה."
+        },
+        {
+          "k": "QCM français → hébreu",
+          "p": "Comment dit-on « œdème pulmonaire » ?",
+          "o": [
+            "בַּצֶּקֶת רֵאוֹת",
+            "דַּלֶּקֶת רֵאוֹת",
+            "קֹצֶר נְשִׁימָה",
+            "צִלּוּם חָזֶה"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "בַּצֶּקֶת = œdème. דַּלֶּקֶת רֵאוֹת = pneumonie : une consonne d'écart, pas le même traitement."
+        },
+        {
+          "k": "Compléter la smikhout",
+          "p": "« Consultations externes » (au pluriel) :",
+          "he": "___ חוּץ",
+          "o": [
+            "מִרְפְּאוֹת",
+            "מִרְפָּאוֹת",
+            "הַמִּרְפָּאוֹת",
+            "מִרְפָּאָה"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "Pluriel absolu מִרְפָּאוֹת → construit מִרְפְּאוֹת : la voyelle se réduit. Jamais d'article sur le premier terme."
+        },
+        {
+          "k": "Compléter",
+          "p": "« Le médicament peut provoquer des nausées » :",
+          "he": "הַתְּרוּפָה ___ לִגְרֹם לִבְחִילָה",
+          "o": [
+            "עֲלוּלָה",
+            "עָלוּל",
+            "עָשׂוּי",
+            "עֲלוּלוֹת"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "Effet indésirable = עָלוּל, accordé avec le sujet : תְּרוּפָה est féminin singulier, donc עֲלוּלָה."
+        },
+        {
+          "k": "Style compte-rendu",
+          "p": "« Arrivée aux urgences confuse » (une femme) :",
+          "o": [
+            "הִגִּיעָה לַמִּיּוּן כְּשֶׁהִיא מְבֻלְבֶּלֶת",
+            "הִגִּיעָה לַמִּיּוּן כְּשֶׁהִיא מְבֻלְבָּל",
+            "הִגִּיעָה לַמִּיּוּן כְּשֶׁהוּא מְבֻלְבֶּלֶת",
+            "הִגִּיעָה לַמִּיּוּן תּוֹךְ כְּדֵי מְבֻלְבֶּלֶת"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "כְּשֶׁ + pronom + adjectif, tous accordés avec la patiente. תּוֹךְ כְּדֵי veut un nom d'action : תּוֹךְ כְּדֵי הֲלִיכָה."
+        },
+        {
+          "k": "Repérer la forme correcte",
+          "p": "« Ces trois derniers jours », à l'écrit :",
+          "o": [
+            "בִּשְׁלֹשֶׁת הַיָּמִים הָאַחֲרוֹנִים",
+            "בַּשְּׁלֹשָׁה יָמִים הָאַחֲרוֹנִים",
+            "בִּשְׁלֹשׁ הַיָּמִים הָאַחֲרוֹנִים",
+            "בִּשְׁלֹשֶׁת יָמִים הָאַחֲרוֹנִים"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "Nom défini : nombre à l'état construit (שְׁלֹשֶׁת, masculin comme יוֹם) et article sur le nom seul."
+        },
+        {
+          "k": "Traduire une phrase de consultation",
+          "p": "« Enlevez votre haut » (à une femme) :",
+          "o": [
+            "תּוֹרִידִי אֶת הַחֻלְצָה",
+            "תּוֹרִיד אֶת הַחֻלְצָה",
+            "תִּלְבְּשִׁי אֶת הַחֻלְצָה",
+            "תּוֹרִידִי הַחֻלְצָה"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "Féminin : תּוֹרִידִי. Objet défini : אֶת obligatoire. תִּלְבְּשִׁי = mettez."
+        },
+        {
+          "k": "QCM hébreu → français",
+          "p": "Que signifie :",
+          "he": "פִּנְקַס חִסּוּנִים",
+          "o": [
+            "carnet de vaccination",
+            "rappel de vaccin",
+            "calendrier vaccinal",
+            "refus de vaccination"
+          ],
+          "a": 0,
+          "x": "פִּנְקָס = carnet, ici à l'état construit ; חִסּוּנִים = vaccins (racine ח-ס-ן)."
+        },
+        {
+          "k": "QCM français → hébreu",
+          "p": "Comment dit-on « pension d'invalidité » ?",
+          "o": [
+            "קִצְבַּת נָכוּת",
+            "וַעֲדָה רְפוּאִית",
+            "הִשְׁתַּתְּפוּת עַצְמִית",
+            "אִשּׁוּר מַחֲלָה"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "Les autres : commission médicale, ticket modérateur, arrêt maladie."
+        },
+        {
+          "k": "Repérer la phrase correcte",
+          "p": "« Il se plaint de douleurs abdominales » :",
+          "o": [
+            "הוּא מִתְלוֹנֵן עַל כְּאֵבֵי בֶּטֶן",
+            "הוּא מִתְלוֹנֵן מִכְּאֵבֵי בֶּטֶן",
+            "הוּא מִתְלוֹנֵן אֶת כְּאֵבֵי בֶּטֶן",
+            "הוּא מִתְלוֹנֵן עַל כְּאֵבִים בֶּטֶן"
+          ],
+          "a": 0,
+          "r": true,
+          "x": "מִתְלוֹנֵן עַל, mais סוֹבֵל מִ־. Et כְּאֵבִים devient כְּאֵבֵי devant un autre nom."
         }
       ]
     }
